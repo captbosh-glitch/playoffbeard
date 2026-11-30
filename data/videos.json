@@ -1,5 +1,39 @@
 [
 {
+"id": "VLs4E2ttvL8",
+"league": "nhl",
+"source": "NHL",
+"title": "Senators vs. Predators | NHL Highlights | Nov 30, 2026",
+"published": "2026-11-30T21:05:26Z",
+"teams": [
+"ott",
+"nsh"
+],
+"game": "Senators vs. Predators"
+},
+{
+"id": "xJXxxQA5-ok",
+"league": "ufc",
+"source": "UFC",
+"title": "Israel Adesanya vs Kelvin Gastelum | FULL FIGHT | UFC Saudi Arabia",
+"published": "2026-11-30T17:30:24Z",
+"teams": [
+"middleweight"
+],
+"game": "Israel Adesanya vs Kelvin Gastelum"
+},
+{
+"id": "bLiqIyPasu8",
+"league": "ufc",
+"source": "UFC",
+"title": "Diego Lopes vs Steve Garcia | FULL FIGHT | UFC 335",
+"published": "2026-11-30T15:30:18Z",
+"teams": [
+"featherweight"
+],
+"game": "Diego Lopes vs Steve Garcia"
+},
+{
 "id": "zjQTltMC81E",
 "league": "nfl",
 "source": "NFL",
