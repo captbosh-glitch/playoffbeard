@@ -1,5 +1,231 @@
 [
 {
+"id": "ZGDjOJXQ2Zg",
+"league": "nba",
+"source": "NBA",
+"title": "TIMBERWOLVES at TRAIL BLAZERS | FULL GAME HIGHLIGHTS | December 1, 2026",
+"published": "2026-12-02T06:52:55Z",
+"teams": [
+"min",
+"por"
+],
+"game": "Timberwolves at Trail Blazers"
+},
+{
+"id": "zKc77a4SDOE",
+"league": "nhl",
+"source": "NHL",
+"title": "Golden Knights vs. Kings | NHL Highlights | Dec 1, 2026",
+"published": "2026-12-02T06:35:38Z",
+"teams": [
+"vgk",
+"la"
+],
+"game": "Golden Knights vs. Kings"
+},
+{
+"id": "ITkIBIvzrG4",
+"league": "nhl",
+"source": "NHL",
+"title": "Wild vs. Ducks | NHL Highlights | Dec 1, 2026",
+"published": "2026-12-02T06:24:10Z",
+"teams": [
+"min",
+"anh"
+],
+"game": "Wild vs. Ducks"
+},
+{
+"id": "zF6viuXMwn4",
+"league": "nhl",
+"source": "NHL",
+"title": "Stars vs. Kraken | NHL Highlights | Dec 1, 2026",
+"published": "2026-12-02T06:05:13Z",
+"teams": [
+"dal",
+"sea"
+],
+"game": "Stars vs. Kraken"
+},
+{
+"id": "d1-ZX420MVc",
+"league": "nba",
+"source": "NBA",
+"title": "JAZZ at WARRIORS | FULL GAME HIGHLIGHTS | December 1, 2026",
+"published": "2026-12-02T05:56:43Z",
+"teams": [
+"utah",
+"gs"
+],
+"game": "Jazz at Warriors"
+},
+{
+"id": "IzgxFRaXyvw",
+"league": "nba",
+"source": "NBA",
+"title": "CLIPPERS at SUNS | FULL GAME HIGHLIGHTS | December 1, 2026",
+"published": "2026-12-02T04:56:16Z",
+"teams": [
+"lac",
+"phx"
+],
+"game": "Clippers at Suns"
+},
+{
+"id": "5-uuyvhKT4c",
+"league": "nba",
+"source": "NBA",
+"title": "RAPTORS at ROCKETS | FULL GAME HIGHLIGHTS | December 1, 2026",
+"published": "2026-12-02T04:26:54Z",
+"teams": [
+"tor",
+"hou"
+],
+"game": "Raptors at Rockets"
+},
+{
+"id": "JvjCq4irwg8",
+"league": "nhl",
+"source": "NHL",
+"title": "Sabres vs. Oilers | NHL Highlights | Dec 1, 2026",
+"published": "2026-12-02T04:18:43Z",
+"teams": [
+"buf",
+"edm"
+],
+"game": "Sabres vs. Oilers"
+},
+{
+"id": "wGPsAKrJp1g",
+"league": "nhl",
+"source": "NHL",
+"title": "Avalanche vs. Bruins | NHL Highlights | Dec 1, 2026",
+"published": "2026-12-02T03:57:48Z",
+"teams": [
+"col",
+"bos"
+],
+"game": "Avalanche vs. Bruins"
+},
+{
+"id": "X8zDVlSpFbE",
+"league": "nba",
+"source": "NBA",
+"title": "KNICKS at BULLS | FULL GAME HIGHLIGHTS | December 1, 2026",
+"published": "2026-12-02T03:55:40Z",
+"teams": [
+"ny",
+"chi"
+],
+"game": "Knicks at Bulls"
+},
+{
+"id": "TXWn9UsRIw8",
+"league": "nba",
+"source": "NBA",
+"title": "HAWKS at HEAT | FULL GAME HIGHLIGHTS | December 1, 2026",
+"published": "2026-12-02T03:42:13Z",
+"teams": [
+"atl",
+"mia"
+],
+"game": "Hawks at Heat"
+},
+{
+"id": "9-1zxpddhmw",
+"league": "nhl",
+"source": "NHL",
+"title": "Sharks vs. Devils | NHL Highlights | Dec 1, 2026",
+"published": "2026-12-02T03:27:38Z",
+"teams": [
+"sj",
+"nj"
+],
+"game": "Sharks vs. Devils"
+},
+{
+"id": "HdoI4DYTa_c",
+"league": "nhl",
+"source": "NHL",
+"title": "Flames vs. Red Wings | NHL Highlights | Dec 1, 2026",
+"published": "2026-12-02T02:58:14Z",
+"teams": [
+"cgy",
+"det"
+],
+"game": "Flames vs. Red Wings"
+},
+{
+"id": "362UDh1cl6A",
+"league": "nhl",
+"source": "NHL",
+"title": "Panthers vs. Islanders | NHL Highlights | Dec 1, 2026",
+"published": "2026-12-02T02:54:28Z",
+"teams": [
+"fla",
+"nyi"
+],
+"game": "Panthers vs. Islanders"
+},
+{
+"id": "BVOriLON_cM",
+"league": "nhl",
+"source": "NHL",
+"title": "Canucks vs. Capitals | NHL Highlights | Dec 1, 2026",
+"published": "2026-12-02T02:50:51Z",
+"teams": [
+"van",
+"wsh"
+],
+"game": "Canucks vs. Capitals"
+},
+{
+"id": "sTB7e_D5V48",
+"league": "nba",
+"source": "NBA",
+"title": "GRIZZLIES at 76ERS | FULL GAME HIGHLIGHTS | December 1, 2026",
+"published": "2026-12-02T02:40:05Z",
+"teams": [
+"mem",
+"phi"
+],
+"game": "Grizzlies at 76ers"
+},
+{
+"id": "N2wlTLvjpUk",
+"league": "nba",
+"source": "NBA",
+"title": "PACERS at CAVALIERS | FULL GAME HIGHLIGHTS | December 1, 2026",
+"published": "2026-12-02T02:36:42Z",
+"teams": [
+"ind",
+"cle"
+],
+"game": "Pacers at Cavaliers"
+},
+{
+"id": "p-y-X7HK9WI",
+"league": "ufc",
+"source": "UFC",
+"title": "Shara Magomedov vs Marc-Andre Barriault | FULL FIGHT | UFC Saudi Arabia",
+"published": "2026-12-01T17:30:34Z",
+"teams": [
+"middleweight"
+],
+"game": "Shara Magomedov vs Marc-Andre Barriault"
+},
+{
+"id": "jPlpLb_6Nfo",
+"league": "ufc",
+"source": "UFC",
+"title": "Alex Pereira vs Khalil Rountree Jr | FULL FIGHT | UFC 335",
+"published": "2026-12-01T15:00:33Z",
+"teams": [
+"light-heavyweight"
+],
+"game": "Alex Pereira vs Khalil Rountree Jr"
+},
+{
 "id": "62pxrkvwH-I",
 "league": "nba",
 "source": "NBA",
@@ -2307,208 +2533,5 @@
 "light-heavyweight"
 ],
 "game": "Navajo Stirling vs Jan Blachowicz"
-},
-{
-"id": "3Glb4WcCasw",
-"league": "nba",
-"source": "NBA",
-"title": "HORNETS at LAKERS | FULL GAME HIGHLIGHTS | November 17, 2026",
-"published": "2026-11-18T07:22:17Z",
-"teams": [
-"cha",
-"lal"
-],
-"game": "Hornets at Lakers"
-},
-{
-"id": "ybKc5eEz0No",
-"league": "nhl",
-"source": "NHL",
-"title": "Stars vs. Golden Knights | NHL Highlights | Nov 17, 2026",
-"published": "2026-11-18T06:12:21Z",
-"teams": [
-"dal",
-"vgk"
-],
-"game": "Stars vs. Golden Knights"
-},
-{
-"id": "syohEge7c5o",
-"league": "nba",
-"source": "NBA",
-"title": "JAZZ at CLIPPERS | FULL GAME HIGHLIGHTS | November 17, 2026",
-"published": "2026-11-18T06:10:11Z",
-"teams": [
-"utah",
-"lac"
-],
-"game": "Jazz at Clippers"
-},
-{
-"id": "UeR9Pqs3sjk",
-"league": "nhl",
-"source": "NHL",
-"title": "Flames vs. Sharks | NHL Highlights | Nov 17, 2026",
-"published": "2026-11-18T05:52:10Z",
-"teams": [
-"cgy",
-"sj"
-],
-"game": "Flames vs. Sharks"
-},
-{
-"id": "d91Hd6wz5ls",
-"league": "nba",
-"source": "NBA",
-"title": "TRAIL BLAZERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | November 17, 2026",
-"published": "2026-11-18T04:18:03Z",
-"teams": [
-"por",
-"min"
-],
-"game": "Trail Blazers at Timberwolves"
-},
-{
-"id": "377fj-GpUmQ",
-"league": "nhl",
-"source": "NHL",
-"title": "Ducks vs. Blues | NHL Highlights | Nov 17, 2026",
-"published": "2026-11-18T04:02:02Z",
-"teams": [
-"anh",
-"stl"
-],
-"game": "Ducks vs. Blues"
-},
-{
-"id": "SLdoWI6-2tU",
-"league": "nhl",
-"source": "NHL",
-"title": "Predators vs. Wild | NHL Highlights | Nov 17, 2026",
-"published": "2026-11-18T03:58:07Z",
-"teams": [
-"nsh",
-"min"
-],
-"game": "Predators vs. Wild"
-},
-{
-"id": "ZagtmnXswv4",
-"league": "nba",
-"source": "NBA",
-"title": "PISTONS at SPURS | FULL GAME HIGHLIGHTS | November 17, 2026",
-"published": "2026-11-18T03:52:46Z",
-"teams": [
-"det",
-"sa"
-],
-"game": "Pistons at Spurs"
-},
-{
-"id": "D3vb7u7knag",
-"league": "nhl",
-"source": "NHL",
-"title": "Maple Leafs vs. Blackhawks | NHL Highlights | Nov 17, 2026",
-"published": "2026-11-18T03:39:34Z",
-"teams": [
-"tor",
-"chi"
-],
-"game": "Maple Leafs vs. Blackhawks"
-},
-{
-"id": "JbYrWjaljI8",
-"league": "nhl",
-"source": "NHL",
-"title": "Capitals vs. Lightning | NHL Highlights | Nov 17, 2026",
-"published": "2026-11-18T03:29:17Z",
-"teams": [
-"wsh",
-"tb"
-],
-"game": "Capitals vs. Lightning"
-},
-{
-"id": "ZAVq6pBW_DE",
-"league": "nba",
-"source": "NBA",
-"title": "KNICKS at RAPTORS | FULL GAME HIGHLIGHTS | November 17, 2026",
-"published": "2026-11-18T03:11:14Z",
-"teams": [
-"ny",
-"tor"
-],
-"game": "Knicks at Raptors"
-},
-{
-"id": "eQjUwXh2s7I",
-"league": "nhl",
-"source": "NHL",
-"title": "Oilers vs. Panthers | NHL Highlights | Nov 17, 2026",
-"published": "2026-11-18T03:02:33Z",
-"teams": [
-"edm",
-"fla"
-],
-"game": "Oilers vs. Panthers"
-},
-{
-"id": "5WX98zBbdkw",
-"league": "nhl",
-"source": "NHL",
-"title": "Kings vs. Bruins | NHL Highlights | Nov 17, 2026",
-"published": "2026-11-18T03:01:15Z",
-"teams": [
-"la",
-"bos"
-],
-"game": "Kings vs. Bruins"
-},
-{
-"id": "_ot-c1Y3rjI",
-"league": "nhl",
-"source": "NHL",
-"title": "Senators vs. Jets | NHL Highlights | Nov 17, 2026",
-"published": "2026-11-18T02:57:02Z",
-"teams": [
-"ott",
-"wpg"
-],
-"game": "Senators vs. Jets"
-},
-{
-"id": "MMDX9LNiq8o",
-"league": "nhl",
-"source": "NHL",
-"title": "Blue Jackets vs. Islanders | NHL Highlights | Nov 17, 2026",
-"published": "2026-11-18T02:54:45Z",
-"teams": [
-"cbj",
-"nyi"
-],
-"game": "Blue Jackets vs. Islanders"
-},
-{
-"id": "ihfyfiU616g",
-"league": "nhl",
-"source": "NHL",
-"title": "Sabres vs. Flyers | NHL Highlights | Nov 17, 2026",
-"published": "2026-11-18T02:51:52Z",
-"teams": [
-"buf",
-"phi"
-],
-"game": "Sabres vs. Flyers"
-},
-{
-"id": "cDP604urgHg",
-"league": "ufc",
-"source": "UFC",
-"title": "Jiri Prochazka vs Khalil Rountree Jr | FULL FIGHT | UFC Qatar",
-"published": "2026-11-17T16:29:28Z",
-"teams": [
-"light-heavyweight"
-],
-"game": "Jiri Prochazka vs Khalil Rountree Jr"
 }
 ]
