@@ -1,5 +1,206 @@
 [
 {
+"id": "RG6nbyi6xPM",
+"league": "nhl",
+"source": "NHL",
+"title": "Wild vs. Kings | NHL Highlights | Dec 3, 2026",
+"published": "2026-12-04T06:26:53Z",
+"teams": [
+"min",
+"la"
+],
+"game": "Wild vs. Kings"
+},
+{
+"id": "I9eAfrKr4aU",
+"league": "nhl",
+"source": "NHL",
+"title": "Mammoth vs. Golden Knights | NHL Highlights | Dec 3, 2026",
+"published": "2026-12-04T06:14:37Z",
+"teams": [
+"uta",
+"vgk"
+],
+"game": "Mammoth vs. Golden Knights"
+},
+{
+"id": "Kt70QNYDiDw",
+"league": "nhl",
+"source": "NHL",
+"title": "Stars vs. Kraken | NHL Highlights | Dec 3, 2026",
+"published": "2026-12-04T06:07:17Z",
+"teams": [
+"dal",
+"sea"
+],
+"game": "Stars vs. Kraken"
+},
+{
+"id": "KDT-_WL_TK8",
+"league": "nba",
+"source": "NBA",
+"title": "JAZZ at TRAIL BLAZERS | FULL GAME HIGHLIGHTS | December 3, 2026",
+"published": "2026-12-04T05:44:37Z",
+"teams": [
+"utah",
+"por"
+],
+"game": "Jazz at Trail Blazers"
+},
+{
+"id": "Aqp5ymHFC0o",
+"league": "nfl",
+"source": "NFL",
+"title": "Kansas City Chiefs vs Los Angeles Rams Game Highlights | 2026 NFL Season Week 13",
+"published": "2026-12-04T04:16:20Z",
+"teams": [
+"kc",
+"lar"
+],
+"game": "Chiefs vs. Rams"
+},
+{
+"id": "QXea4_71CcA",
+"league": "nhl",
+"source": "NHL",
+"title": "Capitals vs. Oilers | NHL Highlights | Dec 3, 2026",
+"published": "2026-12-04T04:07:54Z",
+"teams": [
+"wsh",
+"edm"
+],
+"game": "Capitals vs. Oilers"
+},
+{
+"id": "oLqmG3t1LSg",
+"league": "nhl",
+"source": "NHL",
+"title": "Blackhawks vs. Predators | NHL Highlights | Dec 3, 2026",
+"published": "2026-12-04T04:00:15Z",
+"teams": [
+"chi",
+"nsh"
+],
+"game": "Blackhawks vs. Predators"
+},
+{
+"id": "NxadrP6MkYI",
+"league": "nhl",
+"source": "NHL",
+"title": "Sabres vs. Flames | NHL Highlights | Dec 3, 2026",
+"published": "2026-12-04T03:52:32Z",
+"teams": [
+"buf",
+"cgy"
+],
+"game": "Sabres vs. Flames"
+},
+{
+"id": "buvwyeLqkQw",
+"league": "nba",
+"source": "NBA",
+"title": "CAVALIERS at BULLS | FULL GAME HIGHLIGHTS | December 3, 2026",
+"published": "2026-12-04T03:47:14Z",
+"teams": [
+"cle",
+"chi"
+],
+"game": "Cavaliers at Bulls"
+},
+{
+"id": "cRisdLtVM0k",
+"league": "nba",
+"source": "NBA",
+"title": "WIZARDS at HEAT | FULL GAME HIGHLIGHTS | December 3, 2026",
+"published": "2026-12-04T03:23:29Z",
+"teams": [
+"wsh",
+"mia"
+],
+"game": "Wizards at Heat"
+},
+{
+"id": "qmqo8b28lTk",
+"league": "nhl",
+"source": "NHL",
+"title": "Islanders vs. Flyers | NHL Highlights | Dec 3, 2026",
+"published": "2026-12-04T03:18:07Z",
+"teams": [
+"nyi",
+"phi"
+],
+"game": "Islanders vs. Flyers"
+},
+{
+"id": "B8n1LhR0bcY",
+"league": "nhl",
+"source": "NHL",
+"title": "Sharks vs. Rangers | NHL Highlights | Dec 3, 2026",
+"published": "2026-12-04T03:04:35Z",
+"teams": [
+"sj",
+"nyr"
+],
+"game": "Sharks vs. Rangers"
+},
+{
+"id": "4XmkwymRNq8",
+"league": "nhl",
+"source": "NHL",
+"title": "Blue Jackets vs. Hurricanes | NHL Highlights | Dec 3, 2026",
+"published": "2026-12-04T03:00:45Z",
+"teams": [
+"cbj",
+"car"
+],
+"game": "Blue Jackets vs. Hurricanes"
+},
+{
+"id": "1GVP6e63oxU",
+"league": "nhl",
+"source": "NHL",
+"title": "Panthers vs. Maple Leafs | NHL Highlights | Dec 3, 2026",
+"published": "2026-12-04T02:58:48Z",
+"teams": [
+"fla",
+"tor"
+],
+"game": "Panthers vs. Maple Leafs"
+},
+{
+"id": "5d4MKMGsfSA",
+"league": "nhl",
+"source": "NHL",
+"title": "Avalanche vs. Red Wings | NHL Highlights | Dec 3, 2026",
+"published": "2026-12-04T02:57:16Z",
+"teams": [
+"col",
+"det"
+],
+"game": "Avalanche vs. Red Wings"
+},
+{
+"id": "_tl2cmJ8hGI",
+"league": "nhl",
+"source": "NHL",
+"title": "Devils vs. Senators | NHL Highlights | Dec 3, 2026",
+"published": "2026-12-04T02:56:47Z",
+"teams": [
+"nj",
+"ott"
+],
+"game": "Devils vs. Senators"
+},
+{
+"id": "q61zEIMNHoY",
+"league": "ufc",
+"source": "UFC",
+"title": "Roman Kopylov vs Ateba Gautier | FULL FIGHT | UFC Saudi Arabia",
+"published": "2026-12-03T17:10:02Z",
+"teams": [],
+"game": "Roman Kopylov vs Ateba Gautier"
+},
+{
 "id": "3C1q0M6AMNs",
 "league": "nba",
 "source": "NBA",
@@ -2235,219 +2436,5 @@
 "chi"
 ],
 "game": "Wizards at Bulls"
-},
-{
-"id": "DnuHhrcPb6U",
-"league": "nhl",
-"source": "NHL",
-"title": "Stars vs. Knights | NHL Highlights | Nov 19, 2026",
-"published": "2026-11-20T06:09:13Z",
-"teams": [
-"vgk"
-],
-"game": "Stars vs. Knights"
-},
-{
-"id": "njKlHTneJr0",
-"league": "nhl",
-"source": "NHL",
-"title": "Canucks vs. Kraken | NHL Highlights | Nov 19, 2026",
-"published": "2026-11-20T05:48:42Z",
-"teams": [
-"van",
-"sea"
-],
-"game": "Canucks vs. Kraken"
-},
-{
-"id": "zkje-nYvIR8",
-"league": "nhl",
-"source": "NHL",
-"title": "Ducks vs. Avalanche | NHL Highlights | Nov 19, 2026",
-"published": "2026-11-20T04:59:57Z",
-"teams": [
-"anh",
-"col"
-],
-"game": "Ducks vs. Avalanche"
-},
-{
-"id": "E4M4HIAfJl4",
-"league": "nfl",
-"source": "NFL",
-"title": "Indianapolis Colts vs Houston Texans Game Highlights | 2026 NFL Season Week 11",
-"published": "2026-11-20T04:22:26Z",
-"teams": [
-"ind",
-"hou"
-],
-"game": "Colts vs. Texans"
-},
-{
-"id": "0mXMgoNZKvQ",
-"league": "nhl",
-"source": "NHL",
-"title": "Kings vs. Maple Leafs | NHL Highlights | Nov 19, 2026",
-"published": "2026-11-20T03:59:18Z",
-"teams": [
-"la",
-"tor"
-],
-"game": "Kings vs. Maple Leafs"
-},
-{
-"id": "paWPQA70oSo",
-"league": "nhl",
-"source": "NHL",
-"title": "Blue Jackets vs. Blackhawks | NHL Highlights | Nov 19, 2026",
-"published": "2026-11-20T03:58:13Z",
-"teams": [
-"cbj",
-"chi"
-],
-"game": "Blue Jackets vs. Blackhawks"
-},
-{
-"id": "wSv_WEGBiBE",
-"league": "nba",
-"source": "NBA",
-"title": "KNICKS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | November 19, 2026",
-"published": "2026-11-20T03:57:27Z",
-"teams": [
-"ny",
-"min"
-],
-"game": "Knicks at Timberwolves"
-},
-{
-"id": "cE67QJTwYEU",
-"league": "nhl",
-"source": "NHL",
-"title": "Wild vs. Flames | NHL Highlights | Nov 19, 2026",
-"published": "2026-11-20T03:57:04Z",
-"teams": [
-"min",
-"cgy"
-],
-"game": "Wild vs. Flames"
-},
-{
-"id": "e1h0kBJPKz4",
-"league": "nba",
-"source": "NBA",
-"title": "TRAIL BLAZERS at BUCKS | FULL GAME HIGHLIGHTS | November 19, 2026",
-"published": "2026-11-20T03:55:23Z",
-"teams": [
-"por",
-"mil"
-],
-"game": "Trail Blazers at Bucks"
-},
-{
-"id": "Xi_8YW2tez8",
-"league": "nhl",
-"source": "NHL",
-"title": "Flyers vs. Senators | NHL Highlights | Nov 19, 2026",
-"published": "2026-11-20T03:50:38Z",
-"teams": [
-"phi",
-"ott"
-],
-"game": "Flyers vs. Senators"
-},
-{
-"id": "kldOvV4O2Zg",
-"league": "nba",
-"source": "NBA",
-"title": "WARRIORS at GRIZZLIES | FULL GAME HIGHLIGHTS | November 19, 2026",
-"published": "2026-11-20T03:50:22Z",
-"teams": [
-"gs",
-"mem"
-],
-"game": "Warriors at Grizzlies"
-},
-{
-"id": "LH2Y8iaa7Nk",
-"league": "nba",
-"source": "NBA",
-"title": "CLIPPERS at SPURS | FULL GAME HIGHLIGHTS | November 19, 2026",
-"published": "2026-11-20T03:48:59Z",
-"teams": [
-"lac",
-"sa"
-],
-"game": "Clippers at Spurs"
-},
-{
-"id": "n44Uod7iDPQ",
-"league": "nhl",
-"source": "NHL",
-"title": "Blues vs. Penguins | NHL Highlights | Nov 19, 2026",
-"published": "2026-11-20T03:46:11Z",
-"teams": [
-"stl",
-"pit"
-],
-"game": "Blues vs. Penguins"
-},
-{
-"id": "OkA_m8pVcbw",
-"league": "nhl",
-"source": "NHL",
-"title": "Oilers vs. Lightning | NHL Highlights | Nov 19, 2026",
-"published": "2026-11-20T03:26:13Z",
-"teams": [
-"edm",
-"tb"
-],
-"game": "Oilers vs. Lightning"
-},
-{
-"id": "q8rSHWCR0R0",
-"league": "nhl",
-"source": "NHL",
-"title": "Canadiens vs. Hurricanes | NHL Highlights | Nov 19, 2026",
-"published": "2026-11-20T03:14:42Z",
-"teams": [
-"mon",
-"car"
-],
-"game": "Canadiens vs. Hurricanes"
-},
-{
-"id": "WtvF5AiSVAw",
-"league": "nhl",
-"source": "NHL",
-"title": "Sabres vs. Capitals | NHL Highlights | Nov 19, 2026",
-"published": "2026-11-20T03:06:13Z",
-"teams": [
-"buf",
-"wsh"
-],
-"game": "Sabres vs. Capitals"
-},
-{
-"id": "NPoQeDFOw6I",
-"league": "nhl",
-"source": "NHL",
-"title": "Islanders vs. Jets | NHL Highlights | Nov 19, 2026",
-"published": "2026-11-20T03:01:43Z",
-"teams": [
-"nyi",
-"wpg"
-],
-"game": "Islanders vs. Jets"
-},
-{
-"id": "L6bstnDzK7Q",
-"league": "ufc",
-"source": "UFC",
-"title": "Aleksandre Topuria vs Bekzat Almakhan | FULL FIGHT | UFC Qatar",
-"published": "2026-11-19T12:45:04Z",
-"teams": [
-"lightweight"
-],
-"game": "Aleksandre Topuria vs Bekzat Almakhan"
 }
 ]
