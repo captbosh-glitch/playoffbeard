@@ -1,5 +1,53 @@
 [
 {
+"id": "-l8VDlYU1fk",
+"league": "nhl",
+"source": "NHL",
+"title": "Devils vs. Penguins | NHL Highlights | Dec 5, 2026",
+"published": "2026-12-05T23:09:59Z",
+"teams": [
+"nj",
+"pit"
+],
+"game": "Devils vs. Penguins"
+},
+{
+"id": "OUtR_nUjnVE",
+"league": "nhl",
+"source": "NHL",
+"title": "Blue Jackets vs. Predators | NHL Highlights | Dec 5, 2026",
+"published": "2026-12-05T21:47:24Z",
+"teams": [
+"cbj",
+"nsh"
+],
+"game": "Blue Jackets vs. Predators"
+},
+{
+"id": "Taq34ruEL7o",
+"league": "nhl",
+"source": "NHL",
+"title": "Red Wings vs. Bruins | NHL Highlights | Dec 5, 2026",
+"published": "2026-12-05T21:11:09Z",
+"teams": [
+"det",
+"bos"
+],
+"game": "Red Wings vs. Bruins"
+},
+{
+"id": "pNaYb-G0p4I",
+"league": "nhl",
+"source": "NHL",
+"title": "Panthers vs. Canadiens | NHL Highlights | Dec 5, 2026",
+"published": "2026-12-05T21:01:55Z",
+"teams": [
+"fla",
+"mon"
+],
+"game": "Panthers vs. Canadiens"
+},
+{
 "id": "SRx98pKNVpU",
 "league": "nhl",
 "source": "NHL",
@@ -2424,29 +2472,5 @@
 "cgy"
 ],
 "game": "Blackhawks vs. Flames"
-},
-{
-"id": "DE4IEUQgBbI",
-"league": "nhl",
-"source": "NHL",
-"title": "Oilers vs. Hurricanes | NHL Highlights | Nov 21, 2026",
-"published": "2026-11-21T21:17:42Z",
-"teams": [
-"edm",
-"car"
-],
-"game": "Oilers vs. Hurricanes"
-},
-{
-"id": "Kyw8c2ComZ0",
-"league": "nba",
-"source": "NBA",
-"title": "BUCKS at 76ERS | FULL GAME HIGHLIGHTS | November 21, 2026",
-"published": "2026-11-21T20:53:11Z",
-"teams": [
-"mil",
-"phi"
-],
-"game": "Bucks at 76ers"
 }
 ]
