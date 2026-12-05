@@ -1,5 +1,65 @@
 [
 {
+"id": "SRx98pKNVpU",
+"league": "nhl",
+"source": "NHL",
+"title": "Kraken vs. Ducks | NHL Highlights | Dec 4, 2026",
+"published": "2026-12-05T05:52:25Z",
+"teams": [
+"sea",
+"anh"
+],
+"game": "Kraken vs. Ducks"
+},
+{
+"id": "XLQDBzvx-cs",
+"league": "nhl",
+"source": "NHL",
+"title": "Sabres vs. Canucks | NHL Highlights | Dec 4, 2026",
+"published": "2026-12-05T04:56:03Z",
+"teams": [
+"buf",
+"van"
+],
+"game": "Sabres vs. Canucks"
+},
+{
+"id": "aDbXSDUxtQ0",
+"league": "nhl",
+"source": "NHL",
+"title": "Blackhawks vs. Blues | NHL Highlights | Dec 4, 2026",
+"published": "2026-12-05T04:03:30Z",
+"teams": [
+"chi",
+"stl"
+],
+"game": "Blackhawks vs. Blues"
+},
+{
+"id": "5uLQZjNOxnw",
+"league": "nba",
+"source": "NBA",
+"title": "76ERS at HAWKS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 4, 2026",
+"published": "2026-12-05T03:12:10Z",
+"teams": [
+"phi",
+"atl"
+],
+"game": "76ers at Hawks"
+},
+{
+"id": "JzthHtSdth0",
+"league": "nhl",
+"source": "NHL",
+"title": "Sharks vs. Islanders | NHL Highlights | Dec 4, 2026",
+"published": "2026-12-05T03:01:24Z",
+"teams": [
+"sj",
+"nyi"
+],
+"game": "Sharks vs. Islanders"
+},
+{
 "id": "RG6nbyi6xPM",
 "league": "nhl",
 "source": "NHL",
@@ -2376,65 +2436,5 @@
 "phi"
 ],
 "game": "Bucks at 76ers"
-},
-{
-"id": "FMHdRbySu54",
-"league": "nba",
-"source": "NBA",
-"title": "ROCKETS AT NUGGETS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | November 20, 2026",
-"published": "2026-11-21T05:56:51Z",
-"teams": [
-"hou",
-"den"
-],
-"game": "Rockets at Nuggets"
-},
-{
-"id": "UpC7NWUo0Mg",
-"league": "nba",
-"source": "NBA",
-"title": "KINGS AT LAKERS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | November 20, 2026",
-"published": "2026-11-21T05:46:38Z",
-"teams": [
-"sac",
-"lal"
-],
-"game": "Kings at Lakers"
-},
-{
-"id": "AR4TUrUkkzo",
-"league": "nba",
-"source": "NBA",
-"title": "SUNS AT JAZZ | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | November 20, 2026",
-"published": "2026-11-21T05:35:54Z",
-"teams": [
-"phx",
-"utah"
-],
-"game": "Suns at Jazz"
-},
-{
-"id": "NXnXlEQ-FRo",
-"league": "nba",
-"source": "NBA",
-"title": "PELICANS AT THUNDER | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | November 20, 2026",
-"published": "2026-11-21T03:57:02Z",
-"teams": [
-"no",
-"okc"
-],
-"game": "Pelicans at Thunder"
-},
-{
-"id": "NOu53JEXhJs",
-"league": "nba",
-"source": "NBA",
-"title": "WIZARDS AT BULLS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | November 20, 2026",
-"published": "2026-11-21T03:56:03Z",
-"teams": [
-"wsh",
-"chi"
-],
-"game": "Wizards at Bulls"
 }
 ]
