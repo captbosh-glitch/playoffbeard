@@ -1,5 +1,41 @@
 [
 {
+"id": "LgGY5njqefQ",
+"league": "nhl",
+"source": "NHL",
+"title": "Mammoth vs. Kings | NHL Highlights | Dec 5, 2026",
+"published": "2026-12-06T06:08:40Z",
+"teams": [
+"uta",
+"la"
+],
+"game": "Mammoth vs. Kings"
+},
+{
+"id": "d4u1PckRBNI",
+"league": "nhl",
+"source": "NHL",
+"title": "Stars vs. Canucks | NHL Highlights | Dec 5, 2026",
+"published": "2026-12-06T06:04:04Z",
+"teams": [
+"dal",
+"van"
+],
+"game": "Stars vs. Canucks"
+},
+{
+"id": "Ygn13xWQnp0",
+"league": "nba",
+"source": "NBA",
+"title": "GRIZZLIES at TRAIL BLAZERS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 5, 2026",
+"published": "2026-12-06T05:37:48Z",
+"teams": [
+"mem",
+"por"
+],
+"game": "Grizzlies at Trail Blazers"
+},
+{
 "id": "OkxlGnoTco4",
 "league": "nhl",
 "source": "NHL",
@@ -2340,65 +2376,5 @@
 "nyr"
 ],
 "game": "Hurricanes vs. Rangers"
-},
-{
-"id": "dbz_yuAaZMg",
-"league": "nhl",
-"source": "NHL",
-"title": "Wild vs. Canucks | NHL Highlights | Nov 21, 2026",
-"published": "2026-11-22T06:27:01Z",
-"teams": [
-"min",
-"van"
-],
-"game": "Wild vs. Canucks"
-},
-{
-"id": "bsYEG5AraBA",
-"league": "nhl",
-"source": "NHL",
-"title": "Kraken vs. Sharks | NHL Highlights | Nov 21, 2026",
-"published": "2026-11-22T06:21:27Z",
-"teams": [
-"sea",
-"sj"
-],
-"game": "Kraken vs. Sharks"
-},
-{
-"id": "m04w-QZ48rQ",
-"league": "nba",
-"source": "NBA",
-"title": "CELTICS at KINGS | FULL GAME HIGHLIGHTS | November 21, 2026",
-"published": "2026-11-22T05:47:55Z",
-"teams": [
-"bos",
-"sac"
-],
-"game": "Celtics at Kings"
-},
-{
-"id": "Yj-3KgHgPWM",
-"league": "nba",
-"source": "NBA",
-"title": "PELICANS at SPURS | FULL GAME HIGHLIGHTS | November 21, 2026",
-"published": "2026-11-22T05:29:42Z",
-"teams": [
-"no",
-"sa"
-],
-"game": "Pelicans at Spurs"
-},
-{
-"id": "zQ7ZT6QqPio",
-"league": "nhl",
-"source": "NHL",
-"title": "Ducks vs. Mammoth | NHL Highlights | Nov 21, 2026",
-"published": "2026-11-22T05:13:54Z",
-"teams": [
-"anh",
-"uta"
-],
-"game": "Ducks vs. Mammoth"
 }
 ]
