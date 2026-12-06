@@ -1,5 +1,29 @@
 [
 {
+"id": "JeCHKnM9n0k",
+"league": "nfl",
+"source": "NFL",
+"title": "Jacksonville Jaguars vs Chicago Bears Game Highlights | 2026 NFL Season Week 13",
+"published": "2026-12-06T21:42:38Z",
+"teams": [
+"jax",
+"chi"
+],
+"game": "Jaguars vs. Bears"
+},
+{
+"id": "R_bnzX7wLgg",
+"league": "nfl",
+"source": "NFL",
+"title": "Washington Commanders vs Tennessee Titans Game Highlights | 2026 NFL Season Week 13",
+"published": "2026-12-06T21:42:34Z",
+"teams": [
+"wsh",
+"ten"
+],
+"game": "Commanders vs. Titans"
+},
+{
 "id": "LgGY5njqefQ",
 "league": "nhl",
 "source": "NHL",
@@ -2364,17 +2388,5 @@
 "atl"
 ],
 "game": "Pistons at Hawks"
-},
-{
-"id": "YBjA6BP4DMM",
-"league": "nhl",
-"source": "NHL",
-"title": "Hurricanes vs. Rangers | NHL Highlights | Nov 22, 2026",
-"published": "2026-11-22T20:30:10Z",
-"teams": [
-"car",
-"nyr"
-],
-"game": "Hurricanes vs. Rangers"
 }
 ]
