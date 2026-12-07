@@ -1,5 +1,53 @@
 [
 {
+"id": "1cYzpBJIACA",
+"league": "nba",
+"source": "NBA",
+"title": "KINGS at NUGGETS | FULL GAME HIGHLIGHTS | December 6, 2026",
+"published": "2026-12-07T04:36:43Z",
+"teams": [
+"sac",
+"den"
+],
+"game": "Kings at Nuggets"
+},
+{
+"id": "RwSes5_Izy8",
+"league": "nfl",
+"source": "NFL",
+"title": "Houston Texans vs Pittsburgh Steelers Game Highlights | 2026 NFL Season Week 13",
+"published": "2026-12-07T04:27:20Z",
+"teams": [
+"hou",
+"pit"
+],
+"game": "Texans vs. Steelers"
+},
+{
+"id": "BydM63XxsL4",
+"league": "nhl",
+"source": "NHL",
+"title": "Jets vs. Ducks | NHL Highlights | Dec 6, 2026",
+"published": "2026-12-07T04:09:49Z",
+"teams": [
+"wpg",
+"anh"
+],
+"game": "Jets vs. Ducks"
+},
+{
+"id": "FL9r5cr-gec",
+"league": "nhl",
+"source": "NHL",
+"title": "Sabres vs. Kraken | NHL Highlights | Dec 6, 2026",
+"published": "2026-12-07T04:06:22Z",
+"teams": [
+"buf",
+"sea"
+],
+"game": "Sabres vs. Kraken"
+},
+{
 "id": "bAbuucamfCk",
 "league": "nhl",
 "source": "NHL",
@@ -2388,53 +2436,5 @@
 "phi"
 ],
 "game": "Trail Blazers at 76ers"
-},
-{
-"id": "ceMTl2eqYDA",
-"league": "nfl",
-"source": "NFL",
-"title": "Minnesota Vikings vs San Francisco 49ers Game Highlights | 2026 NFL Season Week 11 Mexico City Game",
-"published": "2026-11-23T04:54:26Z",
-"teams": [
-"min",
-"sf"
-],
-"game": "Vikings vs. 49ers"
-},
-{
-"id": "CheW6PwsdoU",
-"league": "nba",
-"source": "NBA",
-"title": "CELTICS at WARRIORS | FULL GAME HIGHLIGHTS | November 22, 2026",
-"published": "2026-11-23T04:14:21Z",
-"teams": [
-"bos",
-"gs"
-],
-"game": "Celtics at Warriors"
-},
-{
-"id": "D8l6TRQ7xVU",
-"league": "nhl",
-"source": "NHL",
-"title": "Blackhawks vs. Canucks | NHL Highlights | Nov 22, 2026",
-"published": "2026-11-23T04:07:39Z",
-"teams": [
-"chi",
-"van"
-],
-"game": "Blackhawks vs. Canucks"
-},
-{
-"id": "sUFCZ146zk8",
-"league": "nba",
-"source": "NBA",
-"title": "PACERS at KNICKS | FULL GAME HIGHLIGHTS | November 22, 2026",
-"published": "2026-11-23T03:55:01Z",
-"teams": [
-"ind",
-"ny"
-],
-"game": "Pacers at Knicks"
 }
 ]
