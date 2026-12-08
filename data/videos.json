@@ -1,5 +1,29 @@
 [
 {
+"id": "nxfhQnwfNnY",
+"league": "nhl",
+"source": "NHL",
+"title": "Capitals vs. Canucks | NHL Highlights | Dec 7, 2026",
+"published": "2026-12-08T05:03:57Z",
+"teams": [
+"wsh",
+"van"
+],
+"game": "Capitals vs. Canucks"
+},
+{
+"id": "Oic-NnPrJcU",
+"league": "nfl",
+"source": "NFL",
+"title": "Dallas Cowboys vs Seattle Seahawks Game Highlights | 2026 NFL Season Week 13",
+"published": "2026-12-08T04:18:24Z",
+"teams": [
+"dal",
+"sea"
+],
+"game": "Cowboys vs. Seahawks"
+},
+{
 "id": "oLHYtRWG6XM",
 "league": "nba",
 "source": "NBA",
@@ -2305,65 +2329,5 @@
 "orl"
 ],
 "game": "Pistons at Magic"
-},
-{
-"id": "ql7bCMaZJuw",
-"league": "nhl",
-"source": "NHL",
-"title": "Wild vs. Sharks | NHL Highlights | Nov 23, 2026",
-"published": "2026-11-24T05:58:50Z",
-"teams": [
-"min",
-"sj"
-],
-"game": "Wild vs. Sharks"
-},
-{
-"id": "lMiV23pE1EE",
-"league": "nhl",
-"source": "NHL",
-"title": "Ducks vs. Kraken | NHL Highlights | Nov 23, 2026",
-"published": "2026-11-24T05:53:26Z",
-"teams": [
-"anh",
-"sea"
-],
-"game": "Ducks vs. Kraken"
-},
-{
-"id": "Iqsnel9aWHg",
-"league": "nba",
-"source": "NBA",
-"title": "JAZZ at LAKERS | FULL GAME HIGHLIGHTS | November 23, 2026",
-"published": "2026-11-24T05:53:19Z",
-"teams": [
-"utah",
-"lal"
-],
-"game": "Jazz at Lakers"
-},
-{
-"id": "UXfAWMZHGtc",
-"league": "nba",
-"source": "NBA",
-"title": "SPURS at KINGS | FULL GAME HIGHLIGHTS | November 23, 2026",
-"published": "2026-11-24T05:41:25Z",
-"teams": [
-"sa",
-"sac"
-],
-"game": "Spurs at Kings"
-},
-{
-"id": "C3ZJX7on7OE",
-"league": "nfl",
-"source": "NFL",
-"title": "Cincinnati Bengals vs Washington Commanders Game Highlights | 2026 NFL Season Week 11",
-"published": "2026-11-24T04:37:01Z",
-"teams": [
-"cin",
-"wsh"
-],
-"game": "Bengals vs. Commanders"
 }
 ]
