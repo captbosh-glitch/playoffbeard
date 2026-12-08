@@ -1,5 +1,89 @@
 [
 {
+"id": "oLHYtRWG6XM",
+"league": "nba",
+"source": "NBA",
+"title": "WARRIORS at PELICANS | FULL GAME HIGHLIGHTS | December 7, 2026",
+"published": "2026-12-08T04:05:52Z",
+"teams": [
+"gs",
+"no"
+],
+"game": "Warriors at Pelicans"
+},
+{
+"id": "sAGlSrFeAz4",
+"league": "nba",
+"source": "NBA",
+"title": "NETS at BULLS | FULL GAME HIGHLIGHTS | December 7, 2026",
+"published": "2026-12-08T03:41:29Z",
+"teams": [
+"bkn",
+"chi"
+],
+"game": "Nets at Bulls"
+},
+{
+"id": "2w1pwsbV7ug",
+"league": "nhl",
+"source": "NHL",
+"title": "Blue Jackets vs. Lightning | NHL Highlights | Dec 7, 2026",
+"published": "2026-12-08T03:34:33Z",
+"teams": [
+"cbj",
+"tb"
+],
+"game": "Blue Jackets vs. Lightning"
+},
+{
+"id": "13sbiplG3Zo",
+"league": "nba",
+"source": "NBA",
+"title": "HORNETS at RAPTORS | FULL GAME HIGHLIGHTS | December 7, 2026",
+"published": "2026-12-08T03:25:58Z",
+"teams": [
+"cha",
+"tor"
+],
+"game": "Hornets at Raptors"
+},
+{
+"id": "YH_V3IKcGfo",
+"league": "nhl",
+"source": "NHL",
+"title": "Devils vs. Rangers | NHL Highlights | Dec 7, 2026",
+"published": "2026-12-08T03:10:38Z",
+"teams": [
+"nj",
+"nyr"
+],
+"game": "Devils vs. Rangers"
+},
+{
+"id": "oguARreBiiw",
+"league": "nba",
+"source": "NBA",
+"title": "HEAT at PACERS | FULL GAME HIGHLIGHTS | December 7, 2026",
+"published": "2026-12-08T02:46:45Z",
+"teams": [
+"mia",
+"ind"
+],
+"game": "Heat at Pacers"
+},
+{
+"id": "kHJ_kInW_KA",
+"league": "nhl",
+"source": "NHL",
+"title": "Avalanche vs. Islanders | NHL Highlights | Dec 7, 2026",
+"published": "2026-12-07T21:18:28Z",
+"teams": [
+"col",
+"nyi"
+],
+"game": "Avalanche vs. Islanders"
+},
+{
 "id": "1cYzpBJIACA",
 "league": "nba",
 "source": "NBA",
@@ -2281,160 +2365,5 @@
 "wsh"
 ],
 "game": "Bengals vs. Commanders"
-},
-{
-"id": "qt_mU2YySHk",
-"league": "nba",
-"source": "NBA",
-"title": "CLIPPERS at ROCKETS | FULL GAME HIGHLIGHTS | November 23, 2026",
-"published": "2026-11-24T04:13:56Z",
-"teams": [
-"lac",
-"hou"
-],
-"game": "Clippers at Rockets"
-},
-{
-"id": "FsGwcxZGHCc",
-"league": "nba",
-"source": "NBA",
-"title": "SUNS at PELCIANS | FULL GAME HIGHLIGHTS | November 23, 2026",
-"published": "2026-11-24T04:05:44Z",
-"teams": [
-"phx"
-],
-"game": "SUNS at PELCIANS"
-},
-{
-"id": "fPuiys2IFmk",
-"league": "nba",
-"source": "NBA",
-"title": "CAVALIERS at BULLS | FULL GAME HIGHLIGHTS | November 23, 2026",
-"published": "2026-11-24T03:47:18Z",
-"teams": [
-"cle",
-"chi"
-],
-"game": "Cavaliers at Bulls"
-},
-{
-"id": "R2MWX8N1HO4",
-"league": "nba",
-"source": "NBA",
-"title": "BUCKS at RAPTORS | FULL GAME HIGHLIGHTS | November 23, 2026",
-"published": "2026-11-24T03:41:09Z",
-"teams": [
-"mil",
-"tor"
-],
-"game": "Bucks at Raptors"
-},
-{
-"id": "Z0XAxO992Rs",
-"league": "nhl",
-"source": "NHL",
-"title": "Flames vs. Senators | NHL Highlights | Nov 23, 2026",
-"published": "2026-11-24T03:40:55Z",
-"teams": [
-"cgy",
-"ott"
-],
-"game": "Flames vs. Senators"
-},
-{
-"id": "gh6CCHYSt9Q",
-"league": "nhl",
-"source": "NHL",
-"title": "Kings vs. Canadiens | NHL Highlights | Nov 23, 2026",
-"published": "2026-11-24T03:37:45Z",
-"teams": [
-"la",
-"mon"
-],
-"game": "Kings vs. Canadiens"
-},
-{
-"id": "t_chinm_mLI",
-"league": "nhl",
-"source": "NHL",
-"title": "Maple Leafs vs. Islanders | NHL Highlights | Nov 23, 2026",
-"published": "2026-11-24T03:29:23Z",
-"teams": [
-"tor",
-"nyi"
-],
-"game": "Maple Leafs vs. Islanders"
-},
-{
-"id": "pf25PfvOS98",
-"league": "nhl",
-"source": "NHL",
-"title": "Mammoth vs. Jets | NHL Highlights | Nov 23, 2026",
-"published": "2026-11-24T03:26:07Z",
-"teams": [
-"uta",
-"wpg"
-],
-"game": "Mammoth vs. Jets"
-},
-{
-"id": "PHx8pJV7Qss",
-"league": "nba",
-"source": "NBA",
-"title": "THUNDER at PACERS | FULL GAME HIGHLIGHTS | November 23, 2026",
-"published": "2026-11-24T03:21:53Z",
-"teams": [
-"okc",
-"ind"
-],
-"game": "Thunder at Pacers"
-},
-{
-"id": "vGau3yaLQ7s",
-"league": "nba",
-"source": "NBA",
-"title": "NETS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | November 23, 2026",
-"published": "2026-11-24T03:15:21Z",
-"teams": [
-"bkn",
-"min"
-],
-"game": "Nets at Timberwolves"
-},
-{
-"id": "gVFIS7Qn7Ig",
-"league": "nba",
-"source": "NBA",
-"title": "GRIZZLIES at HORNETS | FULL GAME HIGHLIGHTS | November 23, 2026",
-"published": "2026-11-24T02:47:29Z",
-"teams": [
-"mem",
-"cha"
-],
-"game": "Grizzlies at Hornets"
-},
-{
-"id": "wBpFTZGajqY",
-"league": "nhl",
-"source": "NHL",
-"title": "Blue Jackets vs. Devils | NHL Highlights | Nov 23, 2026",
-"published": "2026-11-24T02:43:14Z",
-"teams": [
-"cbj",
-"nj"
-],
-"game": "Blue Jackets vs. Devils"
-},
-{
-"id": "pBPOSWsVZU0",
-"league": "nba",
-"source": "NBA",
-"title": "TRAIL BLAZERS at 76ERS | FULL GAME HIGHLIGHTS | November 23, 2026",
-"published": "2026-11-24T02:34:59Z",
-"teams": [
-"por",
-"phi"
-],
-"game": "Trail Blazers at 76ers"
 }
 ]
