@@ -1,5 +1,137 @@
 [
 {
+"id": "xguG83qni7s",
+"league": "nhl",
+"source": "NHL",
+"title": "Kraken vs. Sharks | NHL Highlights | Dec 8, 2026",
+"published": "2026-12-09T06:15:20Z",
+"teams": [
+"sea",
+"sj"
+],
+"game": "Kraken vs. Sharks"
+},
+{
+"id": "CmpTWmwbljg",
+"league": "nhl",
+"source": "NHL",
+"title": "Predators vs. Flames | NHL Highlights | Dec 8, 2026",
+"published": "2026-12-09T06:13:07Z",
+"teams": [
+"nsh",
+"cgy"
+],
+"game": "Predators vs. Flames"
+},
+{
+"id": "HBWn3zu58jo",
+"league": "nba",
+"source": "NBA",
+"title": "SPURS at GRIZZLIES | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 8, 2026",
+"published": "2026-12-09T05:40:10Z",
+"teams": [
+"sa",
+"mem"
+],
+"game": "Spurs at Grizzlies"
+},
+{
+"id": "HzhsX4IEx3M",
+"league": "nhl",
+"source": "NHL",
+"title": "Avalanche vs. Blues | NHL Highlights | Dec 8, 2026",
+"published": "2026-12-09T04:11:01Z",
+"teams": [
+"col",
+"stl"
+],
+"game": "Avalanche vs. Blues"
+},
+{
+"id": "zAThlWEI9Pw",
+"league": "nhl",
+"source": "NHL",
+"title": "Oilers vs. Wild | NHL Highlights | Dec 8, 2026",
+"published": "2026-12-09T03:52:13Z",
+"teams": [
+"edm",
+"min"
+],
+"game": "Oilers vs. Wild"
+},
+{
+"id": "y6VctJtUiGU",
+"league": "nhl",
+"source": "NHL",
+"title": "Blackhawks vs. Penguins | NHL Highlights | Dec 8, 2026",
+"published": "2026-12-09T03:21:43Z",
+"teams": [
+"chi",
+"pit"
+],
+"game": "Blackhawks vs. Penguins"
+},
+{
+"id": "RrywTeR8nk8",
+"league": "nhl",
+"source": "NHL",
+"title": "Golden Knights vs. Canadiens | NHL Highlights | Dec 8, 2026",
+"published": "2026-12-09T03:17:34Z",
+"teams": [
+"vgk",
+"mon"
+],
+"game": "Golden Knights vs. Canadiens"
+},
+{
+"id": "5pZc_AimrXM",
+"league": "nhl",
+"source": "NHL",
+"title": "Rangers vs. Hurricanes | NHL Highlights | Dec 8, 2026",
+"published": "2026-12-09T03:12:51Z",
+"teams": [
+"nyr",
+"car"
+],
+"game": "Rangers vs. Hurricanes"
+},
+{
+"id": "AcQTiruicFo",
+"league": "nhl",
+"source": "NHL",
+"title": "Bruins vs. Panthers | NHL Highlights | Dec 8, 2026",
+"published": "2026-12-09T03:10:05Z",
+"teams": [
+"bos",
+"fla"
+],
+"game": "Bruins vs. Panthers"
+},
+{
+"id": "qB4e-ETPyfU",
+"league": "nhl",
+"source": "NHL",
+"title": "Flyers vs. Jets | NHL Highlights | Dec 8, 2026",
+"published": "2026-12-09T02:56:49Z",
+"teams": [
+"phi",
+"wpg"
+],
+"game": "Flyers vs. Jets"
+},
+{
+"id": "QxaZorP2dpg",
+"league": "nba",
+"source": "NBA",
+"title": "CELTICS at HAWKS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 8, 2026",
+"published": "2026-12-09T02:52:06Z",
+"teams": [
+"bos",
+"atl"
+],
+"game": "Celtics at Hawks"
+},
+{
 "id": "nxfhQnwfNnY",
 "league": "nhl",
 "source": "NHL",
@@ -2283,53 +2415,5 @@
 "phi"
 ],
 "game": "Heat at 76ers"
-},
-{
-"id": "If4w8S4lTFo",
-"league": "nhl",
-"source": "NHL",
-"title": "Knights vs. Oilers | NHL Highlights | Nov 24, 2026",
-"published": "2026-11-25T06:59:21Z",
-"teams": [
-"edm",
-"vgk"
-],
-"game": "Knights vs. Oilers"
-},
-{
-"id": "ZV_1v8zzUbw",
-"league": "nba",
-"source": "NBA",
-"title": "MAVERICKS at NUGGETS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | November 24, 2026",
-"published": "2026-11-25T06:02:25Z",
-"teams": [
-"dal",
-"den"
-],
-"game": "Mavericks at Nuggets"
-},
-{
-"id": "KTqVQ0JHdwk",
-"league": "nba",
-"source": "NBA",
-"title": "CELTICS at WIZARDS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | November 24, 2026",
-"published": "2026-11-25T03:56:53Z",
-"teams": [
-"bos",
-"wsh"
-],
-"game": "Celtics at Wizards"
-},
-{
-"id": "K4gN0RJ1Ghs",
-"league": "nba",
-"source": "NBA",
-"title": "PISTONS at MAGIC | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | November 24, 2026",
-"published": "2026-11-25T02:51:59Z",
-"teams": [
-"det",
-"orl"
-],
-"game": "Pistons at Magic"
 }
 ]
