@@ -1,6 +1,6 @@
 {
  "sport": "ufc",
- "updated": "2026-12-10T06:52:33+00:00",
+ "updated": "2026-12-11T15:01:39+00:00",
  "teams": [
   {
    "code": "FLW",
@@ -22,12 +22,12 @@
     "Amir Albazi",
     "Ramazan Temirov",
     "Tim Elliott",
-    "Sumudaerji",
     "Steve Erceg",
+    "Sumudaerji",
     "Charles Johnson",
     "Tagir Ulanbekov"
    ],
-   "pattern": "(?<!\\w)((?<!women's )(?<!women’s )(?<!womens )flyweight|joshua\\ van|pantoja|alexandre\\ pantoja|manel\\ kape|brandon\\ royval|royval|taira|tatsuro\\ taira|kyoji\\ horiguchi|horiguchi|kavanagh|lone’er\\ kavanagh|loneer\\ kavanagh|almabayev|asu\\ almabayev|moreno|brandon\\ moreno|amir\\ albazi|albazi|temirov|ramazan\\ temirov|tim\\ elliott|elliott|sumudaerji|erceg|steve\\ erceg|charles\\ johnson|johnson|ulanbekov|tagir\\ ulanbekov)(?!\\w)"
+   "pattern": "(?<!\\w)((?<!women's )(?<!women’s )(?<!womens )flyweight|joshua\\ van|pantoja|alexandre\\ pantoja|manel\\ kape|royval|brandon\\ royval|taira|tatsuro\\ taira|horiguchi|kyoji\\ horiguchi|kavanagh|loneer\\ kavanagh|lone’er\\ kavanagh|asu\\ almabayev|almabayev|brandon\\ moreno|moreno|albazi|amir\\ albazi|temirov|ramazan\\ temirov|tim\\ elliott|elliott|steve\\ erceg|erceg|sumudaerji|johnson|charles\\ johnson|tagir\\ ulanbekov|ulanbekov)(?!\\w)"
   },
   {
    "code": "BW",
@@ -54,7 +54,7 @@
     "Raoni Barcelos",
     "Bryce Mitchell"
    ],
-   "pattern": "(?<!\\w)((?<!women's )(?<!women’s )(?<!womens )bantamweight|petr\\ yan|dvalishvili|merab\\ dvalishvili|sean\\ o'malley|o'malley|yadong|song\\ yadong|umar\\ nurmagomedov|nurmagomedov|mario\\ bautista|bautista|sandhagen|cory\\ sandhagen|talbott|payton\\ talbott|david\\ martinez|martinez|aiemann\\ zahabi|zahabi|raul\\ rosas\\ jr\\.|rosas\\ jr\\.|marlon\\ vera|figueiredo|deiveson\\ figueiredo|mcghee|marcus\\ mcghee|raoni\\ barcelos|barcelos|bryce\\ mitchell|mitchell)(?!\\w)"
+   "pattern": "(?<!\\w)((?<!women's )(?<!women’s )(?<!womens )bantamweight|petr\\ yan|merab\\ dvalishvili|dvalishvili|sean\\ o'malley|o'malley|song\\ yadong|yadong|nurmagomedov|umar\\ nurmagomedov|bautista|mario\\ bautista|cory\\ sandhagen|sandhagen|payton\\ talbott|talbott|martinez|david\\ martinez|zahabi|aiemann\\ zahabi|raul\\ rosas\\ jr\\.|rosas\\ jr\\.|marlon\\ vera|deiveson\\ figueiredo|figueiredo|mcghee|marcus\\ mcghee|raoni\\ barcelos|barcelos|bryce\\ mitchell|mitchell)(?!\\w)"
   },
   {
    "code": "FW",
@@ -65,8 +65,8 @@
    "conference": "Up to 145 lb",
    "champion": "Alexander Volkanovski",
    "ranked": [
-    "Movsar Evloev",
     "Diego Lopes",
+    "Movsar Evloev",
     "Lerone Murphy",
     "Jean Silva",
     "Kevin Vallejos",
@@ -81,7 +81,7 @@
     "David Onama",
     "Josh Emmett"
    ],
-   "pattern": "(?<!\\w)((?<!women's )(?<!women’s )(?<!womens )featherweight|alexander\\ volkanovski|volkanovski|movsar\\ evloev|evloev|diego\\ lopes|lopes|murphy|lerone\\ murphy|jean\\ silva|vallejos|kevin\\ vallejos|aljamain\\ sterling|sterling|arnold\\ allen|yair\\ rodriguez|youssef\\ zalal|zalal|garcia|steve\\ garcia|aaron\\ pico|patricio\\ pitbull|pitbull|sabatini|pat\\ sabatini|david\\ onama|onama|josh\\ emmett|emmett)(?!\\w)"
+   "pattern": "(?<!\\w)((?<!women's )(?<!women’s )(?<!womens )featherweight|alexander\\ volkanovski|volkanovski|lopes|diego\\ lopes|evloev|movsar\\ evloev|lerone\\ murphy|murphy|jean\\ silva|kevin\\ vallejos|vallejos|sterling|aljamain\\ sterling|arnold\\ allen|yair\\ rodriguez|youssef\\ zalal|zalal|steve\\ garcia|garcia|aaron\\ pico|patricio\\ pitbull|pitbull|sabatini|pat\\ sabatini|onama|david\\ onama|josh\\ emmett|emmett)(?!\\w)"
   },
   {
    "code": "LW",
@@ -108,7 +108,7 @@
     "Dan Hooker",
     "Grant Dawson"
    ],
-   "pattern": "(?<!\\w)((?<!women's )(?<!women’s )(?<!womens )lightweight|gaethje|justin\\ gaethje|topuria|ilia\\ topuria|tsarukyan|arman\\ tsarukyan|oliveira|charles\\ oliveira|max\\ holloway|holloway|paddy\\ pimblett|pimblett|saint\\ denis|benoît\\ saint\\ denis|benoit\\ saint\\ denis|quillan\\ salkilld|salkilld|ruffy|mauricio\\ ruffy|salahdine\\ parnasse|parnasse|gamrot|mateusz\\ gamrot|fiziev|rafael\\ fiziev|nolan|tom\\ nolan|moicano|renato\\ moicano|hooker|dan\\ hooker|dawson|grant\\ dawson)(?!\\w)"
+   "pattern": "(?<!\\w)((?<!women's )(?<!women’s )(?<!womens )lightweight|gaethje|justin\\ gaethje|topuria|ilia\\ topuria|arman\\ tsarukyan|tsarukyan|charles\\ oliveira|oliveira|holloway|max\\ holloway|paddy\\ pimblett|pimblett|benoît\\ saint\\ denis|benoit\\ saint\\ denis|saint\\ denis|salkilld|quillan\\ salkilld|mauricio\\ ruffy|ruffy|parnasse|salahdine\\ parnasse|gamrot|mateusz\\ gamrot|rafael\\ fiziev|fiziev|tom\\ nolan|nolan|moicano|renato\\ moicano|dan\\ hooker|hooker|dawson|grant\\ dawson)(?!\\w)"
   },
   {
    "code": "WW",
@@ -135,7 +135,7 @@
     "Kevin Holland",
     "Daniel Rodriguez"
    ],
-   "pattern": "(?<!\\w)((?<!women's )(?<!women’s )(?<!womens )welterweight|islam\\ makhachev|makhachev|ian\\ machado\\ garry|machado\\ garry|prates|carlos\\ prates|morales|michael\\ morales|jack\\ della\\ maddalena|della\\ maddalena|bonfim|gabriel\\ bonfim|sean\\ brady|brady|belal\\ muhammad|muhammad|leon\\ edwards|malott|mike\\ malott|kamaru\\ usman|usman|uros\\ medic|uroš\\ medić|medić|medic|amosov|yaroslav\\ amosov|joaquin\\ buckley|buckley|holland|kevin\\ holland|daniel\\ rodriguez)(?!\\w)"
+   "pattern": "(?<!\\w)((?<!women's )(?<!women’s )(?<!womens )welterweight|islam\\ makhachev|makhachev|machado\\ garry|ian\\ machado\\ garry|carlos\\ prates|prates|michael\\ morales|morales|jack\\ della\\ maddalena|della\\ maddalena|bonfim|gabriel\\ bonfim|sean\\ brady|brady|belal\\ muhammad|muhammad|leon\\ edwards|malott|mike\\ malott|usman|kamaru\\ usman|medić|uroš\\ medić|uros\\ medic|medic|yaroslav\\ amosov|amosov|joaquin\\ buckley|buckley|holland|kevin\\ holland|daniel\\ rodriguez)(?!\\w)"
   },
   {
    "code": "MW",
@@ -162,7 +162,7 @@
     "Bo Nickal",
     "Shara Magomedov"
    ],
-   "pattern": "(?<!\\w)((?<!women's )(?<!women’s )(?<!womens )middleweight|sean\\ strickland|strickland|chimaev|khamzat\\ chimaev|dricus\\ du\\ plessis|du\\ plessis|nassourdine\\ imavov|imavov|brendan\\ allen|caio\\ borralho|borralho|joe\\ pyfer|pyfer|gregory\\ rodrigues|rodrigues|anthony\\ hernandez|hernandez|christian\\ leroy\\ duncan|leroy\\ duncan|roman\\ kopylov|kopylov|aliskerov|ikram\\ aliskerov|abus\\ magomedov|israel\\ adesanya|adesanya|nickal|bo\\ nickal|shara\\ magomedov)(?!\\w)"
+   "pattern": "(?<!\\w)((?<!women's )(?<!women’s )(?<!womens )middleweight|strickland|sean\\ strickland|chimaev|khamzat\\ chimaev|du\\ plessis|dricus\\ du\\ plessis|imavov|nassourdine\\ imavov|brendan\\ allen|borralho|caio\\ borralho|pyfer|joe\\ pyfer|gregory\\ rodrigues|rodrigues|hernandez|anthony\\ hernandez|leroy\\ duncan|christian\\ leroy\\ duncan|roman\\ kopylov|kopylov|ikram\\ aliskerov|aliskerov|abus\\ magomedov|adesanya|israel\\ adesanya|nickal|bo\\ nickal|shara\\ magomedov)(?!\\w)"
   },
   {
    "code": "LHW",
@@ -189,7 +189,7 @@
     "Reinier de Ridder",
     "Nikita Krylov"
    ],
-   "pattern": "(?<!\\w)((?<!women's )(?<!women’s )(?<!womens )light\\ heavyweight|carlos\\ ulberg|ulberg|ankalaev|magomed\\ ankalaev|navajo\\ stirling|stirling|jiri\\ prochazka|prochazka|jiří\\ procházka|procházka|alex\\ pereira|khalil\\ rountree\\ jr\\.|rountree\\ jr\\.|dominick\\ reyes|reyes|costa|paulo\\ costa|guskov|bogdan\\ guskov|azamat\\ murzakanov|murzakanov|whittaker|robert\\ whittaker|jan\\ bachowicz|błachowicz|jan\\ błachowicz|bachowicz|rakhman\\ yakhyaev|abdul\\ rakhman\\ yakhyaev|menifield|alonzo\\ menifield|de\\ ridder|reinier\\ de\\ ridder|krylov|nikita\\ krylov)(?!\\w)"
+   "pattern": "(?<!\\w)((?<!women's )(?<!women’s )(?<!womens )light\\ heavyweight|carlos\\ ulberg|ulberg|ankalaev|magomed\\ ankalaev|navajo\\ stirling|stirling|prochazka|jiří\\ procházka|jiri\\ prochazka|procházka|alex\\ pereira|khalil\\ rountree\\ jr\\.|rountree\\ jr\\.|dominick\\ reyes|reyes|costa|paulo\\ costa|guskov|bogdan\\ guskov|azamat\\ murzakanov|murzakanov|whittaker|robert\\ whittaker|bachowicz|jan\\ błachowicz|jan\\ bachowicz|błachowicz|abdul\\ rakhman\\ yakhyaev|rakhman\\ yakhyaev|menifield|alonzo\\ menifield|reinier\\ de\\ ridder|de\\ ridder|nikita\\ krylov|krylov)(?!\\w)"
   },
   {
    "code": "HW",
@@ -216,7 +216,7 @@
     "Derrick Lewis",
     "Aleksandar Rakić"
    ],
-   "pattern": "(?<!\\w)((?<!women's )(?<!women’s )(?<!womens )(?<!light )(?<!light-)heavyweight|ciryl\\ gane|aspinall|tom\\ aspinall|volkov|alexander\\ volkov|sergei\\ pavlovich|pavlovich|josh\\ hokit|hokit|blaydes|curtis\\ blaydes|johnny\\ walker|kuniev|rizvan\\ kuniev|waldo\\ cortes\\ acosta|cortes\\ acosta|petrino|vitor\\ petrino|spivac|serghei\\ spivac|ante\\ delija|delija|valter\\ walker|tyrell\\ fortune|fortune|derrick\\ lewis|lewis|aleksandar\\ rakic|aleksandar\\ rakić|rakic|rakić)(?!\\w)"
+   "pattern": "(?<!\\w)((?<!women's )(?<!women’s )(?<!womens )(?<!light )(?<!light-)heavyweight|ciryl\\ gane|aspinall|tom\\ aspinall|alexander\\ volkov|volkov|pavlovich|sergei\\ pavlovich|hokit|josh\\ hokit|curtis\\ blaydes|blaydes|johnny\\ walker|rizvan\\ kuniev|kuniev|cortes\\ acosta|waldo\\ cortes\\ acosta|petrino|vitor\\ petrino|serghei\\ spivac|spivac|delija|ante\\ delija|valter\\ walker|fortune|tyrell\\ fortune|derrick\\ lewis|lewis|rakić|aleksandar\\ rakić|rakic|aleksandar\\ rakic)(?!\\w)"
   },
   {
    "code": "W-SW",
@@ -243,7 +243,7 @@
     "Angela Hill",
     "Mizuki"
    ],
-   "pattern": "(?<!\\w)(women['’]?s strawweight|mackenzie\\ dern|weili|zhang\\ weili|tatiana\\ suarez|suarez|gomes|denise\\ gomes|gillian\\ robertson|robertson|fatima\\ kline|kline|xiaonan|yan\\ xiaonan|loopy\\ godinez|godinez|thainara|alexia\\ thainara|ricci|tabatha\\ ricci|amanda\\ lemos|lemos|andrade|jéssica\\ andrade|jessica\\ andrade|ribas|amanda\\ ribas|piera\\ rodriguez|angela\\ hill|mizuki)(?!\\w)"
+   "pattern": "(?<!\\w)(women['’]?s strawweight|mackenzie\\ dern|zhang\\ weili|weili|tatiana\\ suarez|suarez|gomes|denise\\ gomes|gillian\\ robertson|robertson|kline|fatima\\ kline|yan\\ xiaonan|xiaonan|loopy\\ godinez|godinez|alexia\\ thainara|thainara|ricci|tabatha\\ ricci|lemos|amanda\\ lemos|jéssica\\ andrade|jessica\\ andrade|andrade|ribas|amanda\\ ribas|piera\\ rodriguez|angela\\ hill|mizuki)(?!\\w)"
   },
   {
    "code": "W-FLW",
@@ -270,7 +270,7 @@
     "Regina Tarin",
     "Gabriella Fernandes"
    ],
-   "pattern": "(?<!\\w)(women['’]?s flyweight|natalia\\ silva|shevchenko|valentina\\ shevchenko|grasso|alexa\\ grasso|fiorot|manon\\ fiorot|jasmine\\ jasudavicius|jasudavicius|blanchfield|erin\\ blanchfield|namajunas|rose\\ namajunas|maycee\\ barber|barber|wang\\ cong|tracy\\ cortez|cortez|miranda\\ maverick|maverick|karine\\ silva|o'neill|casey\\ o'neill|moura|eduarda\\ moura|tarin|regina\\ tarin|gabriella\\ fernandes|fernandes)(?!\\w)"
+   "pattern": "(?<!\\w)(women['’]?s flyweight|natalia\\ silva|shevchenko|valentina\\ shevchenko|grasso|alexa\\ grasso|fiorot|manon\\ fiorot|jasmine\\ jasudavicius|jasudavicius|erin\\ blanchfield|blanchfield|rose\\ namajunas|namajunas|barber|maycee\\ barber|wang\\ cong|tracy\\ cortez|cortez|miranda\\ maverick|maverick|karine\\ silva|o'neill|casey\\ o'neill|moura|eduarda\\ moura|tarin|regina\\ tarin|fernandes|gabriella\\ fernandes)(?!\\w)"
   },
   {
    "code": "W-BW",
@@ -297,7 +297,7 @@
     "Chelsea Chandler",
     "Melissa Croden"
    ],
-   "pattern": "(?<!\\w)(women['’]?s bantamweight|kayla\\ harrison|harrison|amanda\\ nunes|nunes|joselyne\\ edwards|julianna\\ peña|julianna\\ pena|perez|ailin\\ perez|luana\\ santos|yana\\ santos|mesquita|bia\\ mesquita|pennington|raquel\\ pennington|cavalcanti|jacqueline\\ cavalcanti|karol\\ rosa|montague|michelle\\ montague|nora\\ cornolle|cornolle|alice\\ pereira|chandler|chelsea\\ chandler|croden|melissa\\ croden)(?!\\w)"
+   "pattern": "(?<!\\w)(women['’]?s bantamweight|harrison|kayla\\ harrison|amanda\\ nunes|nunes|joselyne\\ edwards|julianna\\ peña|julianna\\ pena|ailin\\ perez|perez|luana\\ santos|yana\\ santos|mesquita|bia\\ mesquita|pennington|raquel\\ pennington|cavalcanti|jacqueline\\ cavalcanti|karol\\ rosa|montague|michelle\\ montague|nora\\ cornolle|cornolle|alice\\ pereira|chelsea\\ chandler|chandler|croden|melissa\\ croden)(?!\\w)"
   }
  ]
 }
