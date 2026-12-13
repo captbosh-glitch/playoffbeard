@@ -1,5 +1,197 @@
 [
 {
+"id": "ffLGXJhiGJo",
+"league": "nhl",
+"source": "NHL",
+"title": "Canucks vs. Kings | NHL Highlights | Dec 12, 2026",
+"published": "2026-12-13T05:53:00Z",
+"teams": [
+"van",
+"la"
+],
+"game": "Canucks vs. Kings"
+},
+{
+"id": "GtInj3nu9Wc",
+"league": "nhl",
+"source": "NHL",
+"title": "Predators vs. Kraken | NHL Highlights | Dec 12, 2026",
+"published": "2026-12-13T05:48:27Z",
+"teams": [
+"nsh",
+"sea"
+],
+"game": "Predators vs. Kraken"
+},
+{
+"id": "YDaCXB3vdIU",
+"league": "nba",
+"source": "NBA",
+"title": "HAWKS at TRAIL BLAZERS | FULL GAME HIGHLIGHTS | December 12, 2026",
+"published": "2026-12-13T05:43:24Z",
+"teams": [
+"atl",
+"por"
+],
+"game": "Hawks at Trail Blazers"
+},
+{
+"id": "9lix-RnMVFc",
+"league": "nba",
+"source": "NBA",
+"title": "NUGGETS at JAZZ | FULL GAME HIGHLIGHTS | December 12, 2026",
+"published": "2026-12-13T05:19:04Z",
+"teams": [
+"den",
+"utah"
+],
+"game": "Nuggets at Jazz"
+},
+{
+"id": "mRCkuCJoUTY",
+"league": "nba",
+"source": "NBA",
+"title": "TIMBERWOLVES at SUNS | FULL GAME HIGHLIGHTS | December 12, 2026",
+"published": "2026-12-13T05:07:14Z",
+"teams": [
+"min",
+"phx"
+],
+"game": "Timberwolves at Suns"
+},
+{
+"id": "vYxMkMY9jrM",
+"league": "nhl",
+"source": "NHL",
+"title": "Capitals vs. Avalanche | NHL Highlights | Dec 12, 2026",
+"published": "2026-12-13T05:00:21Z",
+"teams": [
+"wsh",
+"col"
+],
+"game": "Capitals vs. Avalanche"
+},
+{
+"id": "OfIhY8rOPZ4",
+"league": "nba",
+"source": "NBA",
+"title": "KNICKS at HEAT | FULL GAME HIGHLIGHTS | December 12, 2026",
+"published": "2026-12-13T04:21:30Z",
+"teams": [
+"ny",
+"mia"
+],
+"game": "Knicks at Heat"
+},
+{
+"id": "MsXASkSLH9c",
+"league": "nhl",
+"source": "NHL",
+"title": "Blues vs. Stars | NHL Highlights | Dec 12, 2026",
+"published": "2026-12-13T04:06:58Z",
+"teams": [
+"stl",
+"dal"
+],
+"game": "Blues vs. Stars"
+},
+{
+"id": "LVqHyaGPKBs",
+"league": "nba",
+"source": "NBA",
+"title": "WARRIORS at CAVALIERS | FULL GAME HIGHLIGHTS | December 12, 2026",
+"published": "2026-12-13T03:41:54Z",
+"teams": [
+"gs",
+"cle"
+],
+"game": "Warriors at Cavaliers"
+},
+{
+"id": "H_-FT7taRK4",
+"league": "nhl",
+"source": "NHL",
+"title": "Golden Knights vs. Maple Leafs | NHL Highlights | Dec 12, 2026",
+"published": "2026-12-13T03:39:41Z",
+"teams": [
+"vgk",
+"tor"
+],
+"game": "Golden Knights vs. Maple Leafs"
+},
+{
+"id": "IEBLCIoFWio",
+"league": "nba",
+"source": "NBA",
+"title": "MAGIC at 76ERS | FULL GAME HIGHLIGHTS | December 12, 2026",
+"published": "2026-12-13T03:33:31Z",
+"teams": [
+"orl",
+"phi"
+],
+"game": "Magic at 76ers"
+},
+{
+"id": "oS--X58mh90",
+"league": "nhl",
+"source": "NHL",
+"title": "Panthers vs. Red Wings | NHL Highlights | Dec 12, 2026",
+"published": "2026-12-13T03:20:24Z",
+"teams": [
+"fla",
+"det"
+],
+"game": "Panthers vs. Red Wings"
+},
+{
+"id": "-_for-uQo8o",
+"league": "nhl",
+"source": "NHL",
+"title": "Ducks vs. Sabres | NHL Highlights | Dec 12, 2026",
+"published": "2026-12-13T03:01:58Z",
+"teams": [
+"anh",
+"buf"
+],
+"game": "Ducks vs. Sabres"
+},
+{
+"id": "VDguAUje8Lw",
+"league": "nhl",
+"source": "NHL",
+"title": "Oilers vs. Senators | NHL Highlights | Dec 12, 2026",
+"published": "2026-12-13T03:01:17Z",
+"teams": [
+"edm",
+"ott"
+],
+"game": "Oilers vs. Senators"
+},
+{
+"id": "h0GkujhGVkQ",
+"league": "nba",
+"source": "NBA",
+"title": "HORNETS at WIZARDS | FULL GAME HIGHLIGHTS | December 12, 2026",
+"published": "2026-12-13T02:55:50Z",
+"teams": [
+"cha",
+"wsh"
+],
+"game": "Hornets at Wizards"
+},
+{
+"id": "ZWPXUXIILE0",
+"league": "nhl",
+"source": "NHL",
+"title": "Mammoth vs. Blackhawks | NHL Highlights | Dec 12, 2026",
+"published": "2026-12-13T02:55:49Z",
+"teams": [
+"uta",
+"chi"
+],
+"game": "Mammoth vs. Blackhawks"
+},
+{
 "id": "7kpOWGg2OuQ",
 "league": "nhl",
 "source": "NHL",
@@ -2008,220 +2200,5 @@
 "mia"
 ],
 "game": "Jets vs. Dolphins"
-},
-{
-"id": "1uNSMeZ0sCQ",
-"league": "ufc",
-"source": "UFC",
-"title": "Charles Oliveira vs Max Holloway 2 | FULL FIGHT | UFC 335",
-"published": "2026-11-29T12:45:16Z",
-"teams": [
-"lightweight"
-],
-"game": "Charles Oliveira vs Max Holloway 2"
-},
-{
-"id": "msAxO5Eb54Y",
-"league": "nhl",
-"source": "NHL",
-"title": "Oilers vs. Kraken | NHL Highlights | Nov 28, 2026",
-"published": "2026-11-29T06:12:09Z",
-"teams": [
-"edm",
-"sea"
-],
-"game": "Oilers vs. Kraken"
-},
-{
-"id": "efQgIbo_GOk",
-"league": "nhl",
-"source": "NHL",
-"title": "Ducks vs. Kings | NHL Highlights | Nov 28, 2026",
-"published": "2026-11-29T05:14:30Z",
-"teams": [
-"anh",
-"la"
-],
-"game": "Ducks vs. Kings"
-},
-{
-"id": "YBNVz-3In5E",
-"league": "nhl",
-"source": "NHL",
-"title": "Sharks vs. Avalanche | NHL Highlights | Nov 28, 2026",
-"published": "2026-11-29T05:13:44Z",
-"teams": [
-"sj",
-"col"
-],
-"game": "Sharks vs. Avalanche"
-},
-{
-"id": "NSE8WcQo0vs",
-"league": "nhl",
-"source": "NHL",
-"title": "Mammoth vs. Stars | NHL Highlights | Nov 28, 2026",
-"published": "2026-11-29T04:13:28Z",
-"teams": [
-"uta",
-"dal"
-],
-"game": "Mammoth vs. Stars"
-},
-{
-"id": "vNVDzx2JXSA",
-"league": "nba",
-"source": "NBA",
-"title": "76ERS at ROCKETS | FULL GAME HIGHLIGHTS | November 28, 2026",
-"published": "2026-11-29T04:00:50Z",
-"teams": [
-"phi",
-"hou"
-],
-"game": "76ers at Rockets"
-},
-{
-"id": "eURJSBqBp-0",
-"league": "nba",
-"source": "NBA",
-"title": "PACERS at BULLS | FULL GAME HIGHLIGHTS | November 28, 2026",
-"published": "2026-11-29T03:55:01Z",
-"teams": [
-"ind",
-"chi"
-],
-"game": "Pacers at Bulls"
-},
-{
-"id": "muGvqw-3fmY",
-"league": "nba",
-"source": "NBA",
-"title": "THUNDER at BUCKS | FULL GAME HIGHLIGHTS | November 28, 2026",
-"published": "2026-11-29T03:44:58Z",
-"teams": [
-"okc",
-"mil"
-],
-"game": "Thunder at Bucks"
-},
-{
-"id": "sZ0h0GSwa2E",
-"league": "nhl",
-"source": "NHL",
-"title": "Islanders vs. Flyers | NHL Highlights | Nov 28, 2026",
-"published": "2026-11-29T03:26:22Z",
-"teams": [
-"nyi",
-"phi"
-],
-"game": "Islanders vs. Flyers"
-},
-{
-"id": "uL0D7IH9Usk",
-"league": "nhl",
-"source": "NHL",
-"title": "Capitals vs. Blues | NHL Highlights | Nov 28, 2026",
-"published": "2026-11-29T03:15:11Z",
-"teams": [
-"wsh",
-"stl"
-],
-"game": "Capitals vs. Blues"
-},
-{
-"id": "qze-MFeQG7M",
-"league": "nhl",
-"source": "NHL",
-"title": "Jets vs. Devils | NHL Highlights | Nov 28, 2026",
-"published": "2026-11-29T03:13:04Z",
-"teams": [
-"wpg",
-"nj"
-],
-"game": "Jets vs. Devils"
-},
-{
-"id": "s3aDLwuhUvI",
-"league": "nhl",
-"source": "NHL",
-"title": "Maple Leafs vs. Penguins | NHL Highlights | Nov 28, 2026",
-"published": "2026-11-29T03:10:47Z",
-"teams": [
-"tor",
-"pit"
-],
-"game": "Maple Leafs vs. Penguins"
-},
-{
-"id": "M2ow83FdGTA",
-"league": "nhl",
-"source": "NHL",
-"title": "Senators vs. Hurricanes | NHL Highlights | Nov 28, 2026",
-"published": "2026-11-29T03:04:47Z",
-"teams": [
-"ott",
-"car"
-],
-"game": "Senators vs. Hurricanes"
-},
-{
-"id": "C8l6COyah-g",
-"league": "nhl",
-"source": "NHL",
-"title": "Predators vs. Red Wings | NHL Highlights | Nov 28, 2026",
-"published": "2026-11-29T02:57:35Z",
-"teams": [
-"nsh",
-"det"
-],
-"game": "Predators vs. Red Wings"
-},
-{
-"id": "zaEwT3smG7A",
-"league": "nhl",
-"source": "NHL",
-"title": "Flames vs. Rangers | NHL Highlights | Nov 28, 2026",
-"published": "2026-11-29T02:54:58Z",
-"teams": [
-"cgy",
-"nyr"
-],
-"game": "Flames vs. Rangers"
-},
-{
-"id": "u3Ga3WSnJeE",
-"league": "nba",
-"source": "NBA",
-"title": "NETS at HORNETS | FULL GAME HIGHLIGHTS | November 28, 2026",
-"published": "2026-11-29T02:01:52Z",
-"teams": [
-"bkn",
-"cha"
-],
-"game": "Nets at Hornets"
-},
-{
-"id": "PllsWHqNKwU",
-"league": "nba",
-"source": "NBA",
-"title": "MAGIC at WIZARDS | FULL GAME HIGHLIGHTS | November 28, 2026",
-"published": "2026-11-29T00:47:39Z",
-"teams": [
-"orl",
-"wsh"
-],
-"game": "Magic at Wizards"
-},
-{
-"id": "1CeOAEthc7k",
-"league": "nhl",
-"source": "NHL",
-"title": "Canadiens vs. Knights | NHL Highlights | Nov 28, 2026",
-"published": "2026-11-29T00:11:55Z",
-"teams": [
-"mon",
-"vgk"
-],
-"game": "Canadiens vs. Knights"
 }
 ]
