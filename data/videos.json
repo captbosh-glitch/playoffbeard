@@ -1,5 +1,149 @@
 [
 {
+"id": "clonUcfDs_Y",
+"league": "nba",
+"source": "NBA",
+"title": "PELICANS at KINGS | FULL GAME HIGHLIGHTS | December 13, 2026",
+"published": "2026-12-14T04:58:43Z",
+"teams": [
+"no",
+"sac"
+],
+"game": "Pelicans at Kings"
+},
+{
+"id": "ttVNuE50tYc",
+"league": "nhl",
+"source": "NHL",
+"title": "Lightning vs. Blues | NHL Highlights | Dec 13, 2026",
+"published": "2026-12-14T04:10:10Z",
+"teams": [
+"tb",
+"stl"
+],
+"game": "Lightning vs. Blues"
+},
+{
+"id": "W76rmrlQb4w",
+"league": "nba",
+"source": "NBA",
+"title": "CLIPPERS at SPURS | FULL GAME HIGHLIGHTS | December 13, 2026",
+"published": "2026-12-14T03:05:54Z",
+"teams": [
+"lac",
+"sa"
+],
+"game": "Clippers at Spurs"
+},
+{
+"id": "SU1PMxwim8c",
+"league": "nhl",
+"source": "NHL",
+"title": "Ducks vs. Maple Leafs | NHL Highlights | Dec 13, 2026",
+"published": "2026-12-14T02:56:30Z",
+"teams": [
+"anh",
+"tor"
+],
+"game": "Ducks vs. Maple Leafs"
+},
+{
+"id": "oQcmEEtz0Lc",
+"league": "nhl",
+"source": "NHL",
+"title": "Blue Jackets vs. Rangers | NHL Highlights | Dec 13, 2026",
+"published": "2026-12-14T02:04:10Z",
+"teams": [
+"cbj",
+"nyr"
+],
+"game": "Blue Jackets vs. Rangers"
+},
+{
+"id": "9yarXauGyx8",
+"league": "nba",
+"source": "NBA",
+"title": "ROCKETS at BULLS | FULL GAME HIGHLIGHTS | December 13, 2026",
+"published": "2026-12-14T01:42:48Z",
+"teams": [
+"hou",
+"chi"
+],
+"game": "Rockets at Bulls"
+},
+{
+"id": "r3zQfBB24wA",
+"league": "nba",
+"source": "NBA",
+"title": "PISTONS at PACERS | FULL GAME HIGHLIGHTS | December 13, 2026",
+"published": "2026-12-14T01:00:50Z",
+"teams": [
+"det",
+"ind"
+],
+"game": "Pistons at Pacers"
+},
+{
+"id": "KFD5SqnV2Aw",
+"league": "nfl",
+"source": "NFL",
+"title": "New York Giants vs Seattle Seahawks Game Highlights | 2026 NFL Season Week 14",
+"published": "2026-12-14T00:37:37Z",
+"teams": [
+"nyg",
+"sea"
+],
+"game": "Giants vs. Seahawks"
+},
+{
+"id": "nE0Zjrwqof4",
+"league": "nfl",
+"source": "NFL",
+"title": "Los Angeles Chargers vs Las Vegas Raiders Game Highlights | 2026 NFL Season Week 14",
+"published": "2026-12-14T00:34:23Z",
+"teams": [
+"lac",
+"lv"
+],
+"game": "Chargers vs. Raiders"
+},
+{
+"id": "BR3-PHbyNZw",
+"league": "nba",
+"source": "NBA",
+"title": "RAPTORS at THUNDER | FULL GAME HIGHLIGHTS | December 13, 2026",
+"published": "2026-12-13T23:26:51Z",
+"teams": [
+"tor",
+"okc"
+],
+"game": "Raptors at Thunder"
+},
+{
+"id": "kUCPP_FOoz0",
+"league": "nba",
+"source": "NBA",
+"title": "CELTICS at NETS | FULL GAME HIGHLIGHTS | December 13, 2026",
+"published": "2026-12-13T23:01:12Z",
+"teams": [
+"bos",
+"bkn"
+],
+"game": "Celtics at Nets"
+},
+{
+"id": "XMvKDrv1xqE",
+"league": "nhl",
+"source": "NHL",
+"title": "Bruins vs. Hurricanes | NHL Highlights | Dec 13, 2026",
+"published": "2026-12-13T21:06:31Z",
+"teams": [
+"bos",
+"car"
+],
+"game": "Bruins vs. Hurricanes"
+},
+{
 "id": "ffLGXJhiGJo",
 "league": "nhl",
 "source": "NHL",
@@ -2020,185 +2164,5 @@
 "cle"
 ],
 "game": "Raiders vs. Browns"
-},
-{
-"id": "Kwlsgm6qUMo",
-"league": "nba",
-"source": "NBA",
-"title": "TIMBERWOLVES at KINGS | FULL GAME HIGHLIGHTS | November 29, 2026",
-"published": "2026-11-30T04:37:04Z",
-"teams": [
-"min",
-"sac"
-],
-"game": "Timberwolves at Kings"
-},
-{
-"id": "DmLUdzB2l5c",
-"league": "nba",
-"source": "NBA",
-"title": "CLIPPERS at WARRIORS | FULL GAME HIGHLIGHTS | November 29, 2026",
-"published": "2026-11-30T04:06:54Z",
-"teams": [
-"lac",
-"gs"
-],
-"game": "Clippers at Warriors"
-},
-{
-"id": "ehu6OJkKvLE",
-"league": "nba",
-"source": "NBA",
-"title": "PELICANS at TRAIL BLAZERS | FULL GAME HIGHLIGHTS | November 29, 2026",
-"published": "2026-11-30T02:19:33Z",
-"teams": [
-"no",
-"por"
-],
-"game": "Pelicans at Trail Blazers"
-},
-{
-"id": "XBuU8mBB8AQ",
-"league": "nba",
-"source": "NBA",
-"title": "NUGGETS at RAPTORS | FULL GAME HIGHLIGHTS | November 29, 2026",
-"published": "2026-11-30T02:09:26Z",
-"teams": [
-"den",
-"tor"
-],
-"game": "Nuggets at Raptors"
-},
-{
-"id": "R190_fOnVXM",
-"league": "nba",
-"source": "NBA",
-"title": "MAGIC at PISTONS | FULL GAME HIGHLIGHTS | November 29, 2026",
-"published": "2026-11-30T01:54:57Z",
-"teams": [
-"orl",
-"det"
-],
-"game": "Magic at Pistons"
-},
-{
-"id": "3gSk5QGYK-8",
-"league": "nba",
-"source": "NBA",
-"title": "HAWKS at KNICKS | FULL GAME HIGHLIGHTS | November 29, 2026",
-"published": "2026-11-30T01:49:11Z",
-"teams": [
-"atl",
-"ny"
-],
-"game": "Hawks at Knicks"
-},
-{
-"id": "uTioUhNr9kQ",
-"league": "nhl",
-"source": "NHL",
-"title": "Canucks vs. Bruins | NHL Highlights | Nov 29, 2026",
-"published": "2026-11-30T01:21:08Z",
-"teams": [
-"van",
-"bos"
-],
-"game": "Canucks vs. Bruins"
-},
-{
-"id": "ARgv6d60ExE",
-"league": "nfl",
-"source": "NFL",
-"title": "Washington Commanders vs Arizona Cardinals Game Highlights | 2026 NFL Season Week 12",
-"published": "2026-11-30T00:42:33Z",
-"teams": [
-"wsh",
-"ari"
-],
-"game": "Commanders vs. Cardinals"
-},
-{
-"id": "kmcktbfXiCc",
-"league": "nba",
-"source": "NBA",
-"title": "SUNS at JAZZ | FULL GAME HIGHLIGHTS | November 29, 2026",
-"published": "2026-11-30T00:34:07Z",
-"teams": [
-"phx",
-"utah"
-],
-"game": "Suns at Jazz"
-},
-{
-"id": "4y8FKixkDjA",
-"league": "nfl",
-"source": "NFL",
-"title": "New England Patriots vs Los Angeles Chargers Game Highlights | 2026 NFL Season Week 12",
-"published": "2026-11-30T00:17:27Z",
-"teams": [
-"ne",
-"lac"
-],
-"game": "Patriots vs. Chargers"
-},
-{
-"id": "jdUuaAwqGsU",
-"league": "nba",
-"source": "NBA",
-"title": "LAKERS at GRIZZLIES | FULL GAME HIGHLIGHTS | November 29, 2026",
-"published": "2026-11-29T23:43:12Z",
-"teams": [
-"lal",
-"mem"
-],
-"game": "Lakers at Grizzlies"
-},
-{
-"id": "jVzL9SO-Q7Q",
-"league": "nba",
-"source": "NBA",
-"title": "CELTICS at SPURS | FULL GAME HIGHLIGHTS | November 29, 2026",
-"published": "2026-11-29T23:39:45Z",
-"teams": [
-"bos",
-"sa"
-],
-"game": "Celtics at Spurs"
-},
-{
-"id": "7zlyFX_dCow",
-"league": "nba",
-"source": "NBA",
-"title": "HEAT at CAVALIERS | FULL GAME HIGHLIGHTS | November 29, 2026",
-"published": "2026-11-29T23:37:26Z",
-"teams": [
-"mia",
-"cle"
-],
-"game": "Heat at Cavaliers"
-},
-{
-"id": "ZpHtz-mraFc",
-"league": "nhl",
-"source": "NHL",
-"title": "Wild vs. Blackhawks | NHL Highlights | Nov 29, 2026",
-"published": "2026-11-29T21:57:00Z",
-"teams": [
-"min",
-"chi"
-],
-"game": "Wild vs. Blackhawks"
-},
-{
-"id": "Y9Ne4bTAgPg",
-"league": "nfl",
-"source": "NFL",
-"title": "New York Jets vs Miami Dolphins Game Highlights | 2026 NFL Season Week 12",
-"published": "2026-11-29T21:45:21Z",
-"teams": [
-"nyj",
-"mia"
-],
-"game": "Jets vs. Dolphins"
 }
 ]
