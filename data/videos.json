@@ -1,5 +1,29 @@
 [
 {
+"id": "pSV4qoFK7r0",
+"league": "nhl",
+"source": "NHL",
+"title": "Sabres vs. Senators | NHL Highlights | Dec 14, 2026",
+"published": "2026-12-14T22:06:50Z",
+"teams": [
+"buf",
+"ott"
+],
+"game": "Sabres vs. Senators"
+},
+{
+"id": "sQO1lJJYIYc",
+"league": "nfl",
+"source": "NFL",
+"title": "Buffalo Bills vs Green Bay Packers Game Highlights | 2026 NFL Season Week 14",
+"published": "2026-12-14T05:08:04Z",
+"teams": [
+"buf",
+"gb"
+],
+"game": "Bills vs. Packers"
+},
+{
 "id": "clonUcfDs_Y",
 "league": "nba",
 "source": "NBA",
@@ -2118,51 +2142,5 @@
 "cha"
 ],
 "game": "Wizards at Hornets"
-},
-{
-"id": "VLs4E2ttvL8",
-"league": "nhl",
-"source": "NHL",
-"title": "Senators vs. Predators | NHL Highlights | Nov 30, 2026",
-"published": "2026-11-30T21:05:26Z",
-"teams": [
-"ott",
-"nsh"
-],
-"game": "Senators vs. Predators"
-},
-{
-"id": "xJXxxQA5-ok",
-"league": "ufc",
-"source": "UFC",
-"title": "Israel Adesanya vs Kelvin Gastelum | FULL FIGHT | UFC Saudi Arabia",
-"published": "2026-11-30T17:30:24Z",
-"teams": [
-"middleweight"
-],
-"game": "Israel Adesanya vs Kelvin Gastelum"
-},
-{
-"id": "bLiqIyPasu8",
-"league": "ufc",
-"source": "UFC",
-"title": "Diego Lopes vs Steve Garcia | FULL FIGHT | UFC 335",
-"published": "2026-11-30T15:30:18Z",
-"teams": [
-"featherweight"
-],
-"game": "Diego Lopes vs Steve Garcia"
-},
-{
-"id": "zjQTltMC81E",
-"league": "nfl",
-"source": "NFL",
-"title": "Las Vegas Raiders vs Cleveland Browns Game Highlights | 2026 NFL Season Week 12",
-"published": "2026-11-30T05:30:50Z",
-"teams": [
-"lv",
-"cle"
-],
-"game": "Raiders vs. Browns"
 }
 ]
