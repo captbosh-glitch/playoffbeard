@@ -1,5 +1,125 @@
 [
 {
+"id": "qsQ-AYFPs0M",
+"league": "nhl",
+"source": "NHL",
+"title": "Canucks vs. Sharks | NHL Highlights | Dec 14, 2026",
+"published": "2026-12-15T06:06:02Z",
+"teams": [
+"van",
+"sj"
+],
+"game": "Canucks vs. Sharks"
+},
+{
+"id": "oCJ2zlMeXH8",
+"league": "nba",
+"source": "NBA",
+"title": "PELICANS at LAKERS | FULL GAME HIGHLIGHTS | December 14, 2026",
+"published": "2026-12-15T05:51:33Z",
+"teams": [
+"no",
+"lal"
+],
+"game": "Pelicans at Lakers"
+},
+{
+"id": "3QARoOlPbj4",
+"league": "nhl",
+"source": "NHL",
+"title": "Mammoth vs. Avalanche | NHL Highlights | Dec 14, 2026",
+"published": "2026-12-15T05:06:33Z",
+"teams": [
+"uta",
+"col"
+],
+"game": "Mammoth vs. Avalanche"
+},
+{
+"id": "c2tB-88kGOI",
+"league": "nba",
+"source": "NBA",
+"title": "HAWKS at SUNS | FULL GAME HIGHLIGHTS | December 14, 2026",
+"published": "2026-12-15T04:49:15Z",
+"teams": [
+"atl",
+"phx"
+],
+"game": "Hawks at Suns"
+},
+{
+"id": "bMEBRLfAhIA",
+"league": "nba",
+"source": "NBA",
+"title": "TIMBERWOLVES at JAZZ | FULL GAME HIGHLIGHTS | December 14, 2026",
+"published": "2026-12-15T04:36:28Z",
+"teams": [
+"min",
+"utah"
+],
+"game": "Timberwolves at Jazz"
+},
+{
+"id": "6G8pZ_RmFJI",
+"league": "nfl",
+"source": "NFL",
+"title": "Pittsburgh Steelers vs Jacksonville Jaguars Game Highlights | 2026 NFL Season Week 14",
+"published": "2026-12-15T04:24:02Z",
+"teams": [
+"pit",
+"jax"
+],
+"game": "Steelers vs. Jaguars"
+},
+{
+"id": "6IaLF_36zWU",
+"league": "nba",
+"source": "NBA",
+"title": "KNICKS at ROCKETS | FULL GAME HIGHLIGHTS | December 14, 2026",
+"published": "2026-12-15T04:14:49Z",
+"teams": [
+"ny",
+"hou"
+],
+"game": "Knicks at Rockets"
+},
+{
+"id": "2-a9nkQI-Co",
+"league": "nba",
+"source": "NBA",
+"title": "WARRIORS at GRIZZLIES | FULL GAME HIGHLIGHTS | December 14, 2026",
+"published": "2026-12-15T04:10:21Z",
+"teams": [
+"gs",
+"mem"
+],
+"game": "Warriors at Grizzlies"
+},
+{
+"id": "LTBNZsj0mfU",
+"league": "nhl",
+"source": "NHL",
+"title": "Oilers vs. Canadiens | NHL Highlights | Dec 14, 2026",
+"published": "2026-12-15T03:29:59Z",
+"teams": [
+"edm",
+"mon"
+],
+"game": "Oilers vs. Canadiens"
+},
+{
+"id": "FVUtpoBWaPc",
+"league": "nhl",
+"source": "NHL",
+"title": "Panthers vs. Flyers | NHL Highlights | Dec 14, 2026",
+"published": "2026-12-15T03:21:34Z",
+"teams": [
+"fla",
+"phi"
+],
+"game": "Panthers vs. Flyers"
+},
+{
 "id": "pSV4qoFK7r0",
 "league": "nhl",
 "source": "NHL",
@@ -1975,172 +2095,5 @@
 "middleweight"
 ],
 "game": "Shara Magomedov vs Marc-Andre Barriault"
-},
-{
-"id": "jPlpLb_6Nfo",
-"league": "ufc",
-"source": "UFC",
-"title": "Alex Pereira vs Khalil Rountree Jr | FULL FIGHT | UFC 335",
-"published": "2026-12-01T15:00:33Z",
-"teams": [
-"light-heavyweight"
-],
-"game": "Alex Pereira vs Khalil Rountree Jr"
-},
-{
-"id": "62pxrkvwH-I",
-"league": "nba",
-"source": "NBA",
-"title": "PELICANS at KINGS | FULL GAME HIGHLIGHTS | November 30, 2026",
-"published": "2026-12-01T05:54:53Z",
-"teams": [
-"no",
-"sac"
-],
-"game": "Pelicans at Kings"
-},
-{
-"id": "YstkHS5o-p8",
-"league": "nhl",
-"source": "NHL",
-"title": "Canadiens vs. Mammoth | NHL Highlights | Nov 30, 2026",
-"published": "2026-12-01T05:42:52Z",
-"teams": [
-"mon",
-"uta"
-],
-"game": "Canadiens vs. Mammoth"
-},
-{
-"id": "xKogXztzgqM",
-"league": "nfl",
-"source": "NFL",
-"title": "Carolina Panthers vs Tampa Bay Buccaneers Game Highlights | 2026 NFL Season Week 12",
-"published": "2026-12-01T04:29:47Z",
-"teams": [
-"car",
-"tb"
-],
-"game": "Panthers vs. Buccaneers"
-},
-{
-"id": "esiHKlt13Fg",
-"league": "nba",
-"source": "NBA",
-"title": "CELTICS at MAVERICKS | FULL GAME HIGHLIGHTS | November 30, 2026",
-"published": "2026-12-01T03:51:56Z",
-"teams": [
-"bos",
-"dal"
-],
-"game": "Celtics at Mavericks"
-},
-{
-"id": "gDLlllT-NR4",
-"league": "nhl",
-"source": "NHL",
-"title": "Blackhawks vs. Jets | NHL Highlights | Nov 30, 2026",
-"published": "2026-12-01T03:33:20Z",
-"teams": [
-"chi",
-"wpg"
-],
-"game": "Blackhawks vs. Jets"
-},
-{
-"id": "9ENvOG2qOng",
-"league": "nba",
-"source": "NBA",
-"title": "SPURS at BUCKS | FULL GAME HIGHLIGHTS | November 30, 2026",
-"published": "2026-12-01T03:29:06Z",
-"teams": [
-"sa",
-"mil"
-],
-"game": "Spurs at Bucks"
-},
-{
-"id": "kScz2FvEYy0",
-"league": "nhl",
-"source": "NHL",
-"title": "Flyers vs. Maple Leafs | NHL Highlights | Nov 30, 2026",
-"published": "2026-12-01T03:27:09Z",
-"teams": [
-"phi",
-"tor"
-],
-"game": "Flyers vs. Maple Leafs"
-},
-{
-"id": "eTZyU0ErSjI",
-"league": "nba",
-"source": "NBA",
-"title": "LAKERS at ROCKETS | FULL GAME HIGHLIGHTS | November 30, 2026",
-"published": "2026-12-01T03:20:33Z",
-"teams": [
-"lal",
-"hou"
-],
-"game": "Lakers at Rockets"
-},
-{
-"id": "uZfVyU8IN2s",
-"league": "nhl",
-"source": "NHL",
-"title": "Hurricanes vs. Rangers | NHL Highlights | Nov 30, 2026",
-"published": "2026-12-01T03:14:16Z",
-"teams": [
-"car",
-"nyr"
-],
-"game": "Hurricanes vs. Rangers"
-},
-{
-"id": "I2z9s3ptGtg",
-"league": "nba",
-"source": "NBA",
-"title": "THUNDER at NETS | FULL GAME HIGHLIGHTS | November 30, 2026",
-"published": "2026-12-01T03:08:09Z",
-"teams": [
-"okc",
-"bkn"
-],
-"game": "Thunder at Nets"
-},
-{
-"id": "02FdVGv-598",
-"league": "nhl",
-"source": "NHL",
-"title": "Blue Jackets vs. Penguins | NHL Highlights | Nov 30, 2026",
-"published": "2026-12-01T03:07:07Z",
-"teams": [
-"cbj",
-"pit"
-],
-"game": "Blue Jackets vs. Penguins"
-},
-{
-"id": "NjPJPb1U5j4",
-"league": "nba",
-"source": "NBA",
-"title": "NUGGETS at PISTONS | FULL GAME HIGHLIGHTS | November 30, 2026",
-"published": "2026-12-01T02:45:33Z",
-"teams": [
-"den",
-"det"
-],
-"game": "Nuggets at Pistons"
-},
-{
-"id": "80ZKyBS4hfM",
-"league": "nba",
-"source": "NBA",
-"title": "WIZARDS at HORNETS | FULL GAME HIGHLIGHTS | November 30, 2026",
-"published": "2026-12-01T02:43:33Z",
-"teams": [
-"wsh",
-"cha"
-],
-"game": "Wizards at Hornets"
 }
 ]
