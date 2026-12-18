@@ -1,6 +1,6 @@
 {
  "sport": "soccer",
- "updated": "2026-12-17T19:44:13+00:00",
+ "updated": "2026-12-18T18:06:05+00:00",
  "teams": [
   {
    "code": "BOU",
@@ -20,7 +20,7 @@
    "competition": "Premier League",
    "division": "Premier League",
    "conference": null,
-   "pattern": "(?<!\\w)(arsenal|gunners)(?!\\w)"
+   "pattern": "(?<!\\w)(gunners|arsenal)(?!\\w)"
   },
   {
    "code": "AVL",
@@ -230,7 +230,7 @@
    "competition": "MLS",
    "division": "MLS",
    "conference": "Eastern Conference",
-   "pattern": "(?<!\\w)(cf\\ montréal|cf\\ montreal)(?!\\w)"
+   "pattern": "(?<!\\w)(cf\\ montreal|cf\\ montréal)(?!\\w)"
   },
   {
    "code": "CLT",
