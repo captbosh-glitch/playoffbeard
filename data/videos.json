@@ -1,5 +1,137 @@
 [
 {
+"id": "OFSK1zNsDn0",
+"league": "nhl",
+"source": "NHL",
+"title": "Hurricanes vs. Mammoth | NHL Highlights | Dec 17, 2026",
+"published": "2026-12-18T05:03:30Z",
+"teams": [
+"car",
+"uta"
+],
+"game": "Hurricanes vs. Mammoth"
+},
+{
+"id": "Afk2edhAvBk",
+"league": "nba",
+"source": "NBA",
+"title": "HAWKS at NUGGETS | FULL GAME HIGHLIGHTS | December 17, 2026",
+"published": "2026-12-18T04:39:47Z",
+"teams": [
+"atl",
+"den"
+],
+"game": "Hawks at Nuggets"
+},
+{
+"id": "Xd5Cj7z1JgM",
+"league": "nhl",
+"source": "NHL",
+"title": "Stars vs. Oilers | NHL Highlights | Dec 17, 2026",
+"published": "2026-12-18T04:02:25Z",
+"teams": [
+"dal",
+"edm"
+],
+"game": "Stars vs. Oilers"
+},
+{
+"id": "zd34rIUaoao",
+"league": "nhl",
+"source": "NHL",
+"title": "Maple Leafs vs. Devils | NHL Highlights | Dec 17, 2026",
+"published": "2026-12-18T03:30:01Z",
+"teams": [
+"tor",
+"nj"
+],
+"game": "Maple Leafs vs. Devils"
+},
+{
+"id": "j5GVZbWp7q4",
+"league": "nhl",
+"source": "NHL",
+"title": "Kings vs. Penguins | NHL Highlights | Dec 17, 2026",
+"published": "2026-12-18T03:24:08Z",
+"teams": [
+"la",
+"pit"
+],
+"game": "Kings vs. Penguins"
+},
+{
+"id": "K45nw0ojsx8",
+"league": "nhl",
+"source": "NHL",
+"title": "Flames vs. Lightning | NHL Highlights | Dec 17, 2026",
+"published": "2026-12-18T03:17:32Z",
+"teams": [
+"cgy",
+"tb"
+],
+"game": "Flames vs. Lightning"
+},
+{
+"id": "FkoPDaxFlZA",
+"league": "nhl",
+"source": "NHL",
+"title": "Blues vs. Bruins | NHL Highlights | Dec 17, 2026",
+"published": "2026-12-18T03:02:49Z",
+"teams": [
+"stl",
+"bos"
+],
+"game": "Blues vs. Bruins"
+},
+{
+"id": "RjrYDC9QN4Q",
+"league": "nhl",
+"source": "NHL",
+"title": "Kraken vs. Blue Jackets | NHL Highlights | Dec 17, 2026",
+"published": "2026-12-18T03:02:42Z",
+"teams": [
+"sea",
+"cbj"
+],
+"game": "Kraken vs. Blue Jackets"
+},
+{
+"id": "CoR4XSjEI_8",
+"league": "nba",
+"source": "NBA",
+"title": "TRAIL BLAZERS at PACERS | FULL GAME HIGHLIGHTS | December 17, 2026",
+"published": "2026-12-18T03:00:48Z",
+"teams": [
+"por",
+"ind"
+],
+"game": "Trail Blazers at Pacers"
+},
+{
+"id": "bIH2SwDdHLM",
+"league": "nhl",
+"source": "NHL",
+"title": "Red Wings vs. Capitals | NHL Highlights | Dec 17, 2026",
+"published": "2026-12-18T02:57:22Z",
+"teams": [
+"det",
+"wsh"
+],
+"game": "Red Wings vs. Capitals"
+},
+{
+"id": "cIuKr3mjvdw",
+"league": "nba",
+"source": "NBA",
+"title": "MAVERICKS at 76ERS | FULL GAME HIGHLIGHTS | December 17, 2026",
+"published": "2026-12-18T02:50:29Z",
+"teams": [
+"dal",
+"phi"
+],
+"game": "Mavericks at 76ers"
+},
+{
 "id": "MXVYQNLf8IE",
 "league": "nhl",
 "source": "NHL",
@@ -1870,149 +2002,5 @@
 "por"
 ],
 "game": "Jazz at Trail Blazers"
-},
-{
-"id": "Aqp5ymHFC0o",
-"league": "nfl",
-"source": "NFL",
-"title": "Kansas City Chiefs vs Los Angeles Rams Game Highlights | 2026 NFL Season Week 13",
-"published": "2026-12-04T04:16:20Z",
-"teams": [
-"kc",
-"lar"
-],
-"game": "Chiefs vs. Rams"
-},
-{
-"id": "QXea4_71CcA",
-"league": "nhl",
-"source": "NHL",
-"title": "Capitals vs. Oilers | NHL Highlights | Dec 3, 2026",
-"published": "2026-12-04T04:07:54Z",
-"teams": [
-"wsh",
-"edm"
-],
-"game": "Capitals vs. Oilers"
-},
-{
-"id": "oLqmG3t1LSg",
-"league": "nhl",
-"source": "NHL",
-"title": "Blackhawks vs. Predators | NHL Highlights | Dec 3, 2026",
-"published": "2026-12-04T04:00:15Z",
-"teams": [
-"chi",
-"nsh"
-],
-"game": "Blackhawks vs. Predators"
-},
-{
-"id": "NxadrP6MkYI",
-"league": "nhl",
-"source": "NHL",
-"title": "Sabres vs. Flames | NHL Highlights | Dec 3, 2026",
-"published": "2026-12-04T03:52:32Z",
-"teams": [
-"buf",
-"cgy"
-],
-"game": "Sabres vs. Flames"
-},
-{
-"id": "buvwyeLqkQw",
-"league": "nba",
-"source": "NBA",
-"title": "CAVALIERS at BULLS | FULL GAME HIGHLIGHTS | December 3, 2026",
-"published": "2026-12-04T03:47:14Z",
-"teams": [
-"cle",
-"chi"
-],
-"game": "Cavaliers at Bulls"
-},
-{
-"id": "cRisdLtVM0k",
-"league": "nba",
-"source": "NBA",
-"title": "WIZARDS at HEAT | FULL GAME HIGHLIGHTS | December 3, 2026",
-"published": "2026-12-04T03:23:29Z",
-"teams": [
-"wsh",
-"mia"
-],
-"game": "Wizards at Heat"
-},
-{
-"id": "qmqo8b28lTk",
-"league": "nhl",
-"source": "NHL",
-"title": "Islanders vs. Flyers | NHL Highlights | Dec 3, 2026",
-"published": "2026-12-04T03:18:07Z",
-"teams": [
-"nyi",
-"phi"
-],
-"game": "Islanders vs. Flyers"
-},
-{
-"id": "B8n1LhR0bcY",
-"league": "nhl",
-"source": "NHL",
-"title": "Sharks vs. Rangers | NHL Highlights | Dec 3, 2026",
-"published": "2026-12-04T03:04:35Z",
-"teams": [
-"sj",
-"nyr"
-],
-"game": "Sharks vs. Rangers"
-},
-{
-"id": "4XmkwymRNq8",
-"league": "nhl",
-"source": "NHL",
-"title": "Blue Jackets vs. Hurricanes | NHL Highlights | Dec 3, 2026",
-"published": "2026-12-04T03:00:45Z",
-"teams": [
-"cbj",
-"car"
-],
-"game": "Blue Jackets vs. Hurricanes"
-},
-{
-"id": "1GVP6e63oxU",
-"league": "nhl",
-"source": "NHL",
-"title": "Panthers vs. Maple Leafs | NHL Highlights | Dec 3, 2026",
-"published": "2026-12-04T02:58:48Z",
-"teams": [
-"fla",
-"tor"
-],
-"game": "Panthers vs. Maple Leafs"
-},
-{
-"id": "5d4MKMGsfSA",
-"league": "nhl",
-"source": "NHL",
-"title": "Avalanche vs. Red Wings | NHL Highlights | Dec 3, 2026",
-"published": "2026-12-04T02:57:16Z",
-"teams": [
-"col",
-"det"
-],
-"game": "Avalanche vs. Red Wings"
-},
-{
-"id": "_tl2cmJ8hGI",
-"league": "nhl",
-"source": "NHL",
-"title": "Devils vs. Senators | NHL Highlights | Dec 3, 2026",
-"published": "2026-12-04T02:56:47Z",
-"teams": [
-"nj",
-"ott"
-],
-"game": "Devils vs. Senators"
 }
 ]
