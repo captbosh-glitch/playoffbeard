@@ -1954,53 +1954,5 @@
 "nyi"
 ],
 "game": "Sharks vs. Islanders"
-},
-{
-"id": "RG6nbyi6xPM",
-"league": "nhl",
-"source": "NHL",
-"title": "Wild vs. Kings | NHL Highlights | Dec 3, 2026",
-"published": "2026-12-04T06:26:53Z",
-"teams": [
-"min",
-"la"
-],
-"game": "Wild vs. Kings"
-},
-{
-"id": "I9eAfrKr4aU",
-"league": "nhl",
-"source": "NHL",
-"title": "Mammoth vs. Golden Knights | NHL Highlights | Dec 3, 2026",
-"published": "2026-12-04T06:14:37Z",
-"teams": [
-"uta",
-"vgk"
-],
-"game": "Mammoth vs. Golden Knights"
-},
-{
-"id": "Kt70QNYDiDw",
-"league": "nhl",
-"source": "NHL",
-"title": "Stars vs. Kraken | NHL Highlights | Dec 3, 2026",
-"published": "2026-12-04T06:07:17Z",
-"teams": [
-"dal",
-"sea"
-],
-"game": "Stars vs. Kraken"
-},
-{
-"id": "KDT-_WL_TK8",
-"league": "nba",
-"source": "NBA",
-"title": "JAZZ at TRAIL BLAZERS | FULL GAME HIGHLIGHTS | December 3, 2026",
-"published": "2026-12-04T05:44:37Z",
-"teams": [
-"utah",
-"por"
-],
-"game": "Jazz at Trail Blazers"
 }
 ]
