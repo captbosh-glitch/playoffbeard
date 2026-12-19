@@ -1,5 +1,17 @@
 [
 {
+"id": "BQbAFtc2xgM",
+"league": "nhl",
+"source": "NHL",
+"title": "Mammoth vs. Oilers | NHL Highlights | Dec 19, 2026",
+"published": "2026-12-19T23:37:49Z",
+"teams": [
+"uta",
+"edm"
+],
+"game": "Mammoth vs. Oilers"
+},
+{
 "id": "q5OPuRBm7jQ",
 "league": "nhl",
 "source": "NHL",
@@ -2026,41 +2038,5 @@
 "nyr"
 ],
 "game": "Avalanche vs. Rangers"
-},
-{
-"id": "mH5qCXQgnZA",
-"league": "nhl",
-"source": "NHL",
-"title": "Capitals vs. Flames | NHL Highlights | Dec 5, 2026",
-"published": "2026-12-05T23:26:16Z",
-"teams": [
-"wsh",
-"cgy"
-],
-"game": "Capitals vs. Flames"
-},
-{
-"id": "-l8VDlYU1fk",
-"league": "nhl",
-"source": "NHL",
-"title": "Devils vs. Penguins | NHL Highlights | Dec 5, 2026",
-"published": "2026-12-05T23:09:59Z",
-"teams": [
-"nj",
-"pit"
-],
-"game": "Devils vs. Penguins"
-},
-{
-"id": "OUtR_nUjnVE",
-"league": "nhl",
-"source": "NHL",
-"title": "Blue Jackets vs. Predators | NHL Highlights | Dec 5, 2026",
-"published": "2026-12-05T21:47:24Z",
-"teams": [
-"cbj",
-"nsh"
-],
-"game": "Blue Jackets vs. Predators"
 }
 ]
