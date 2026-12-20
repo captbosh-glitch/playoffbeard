@@ -1,5 +1,1575 @@
 [
 {
+"id": "cc3bdb72744c",
+"league": "nhl",
+"source": "NHL.com",
+"title": "Makar born to play outside, ready to lead Avalanche vs. Mammoth at Winter Classic",
+"url": "https://www.nhl.com/news/topic/winter-classic/cale-makar-born-to-play-outside-ready-to-lead-avalanche-at-winter-classic",
+"summary": "",
+"image": "https://media.d3.nhle.com/image/private/t_ratio1_1-size05/f_auto/v1797622810/prd/ophnxu7kjt0ba8bcetg8.jpg",
+"published": "2026-12-20T04:56:30Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"col",
+"uta"
+]
+},
+{
+"id": "b2cad16eb99f",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Josh Allen delivers as Bills down Bears in potential Super Bowl preview: Winners, losers",
+"url": "https://sports.yahoo.com/nfl/articles/josh-allen-delivers-bills-down-044745245.html",
+"summary": "Josh Allen led the way as the Bills locked up the AFC East with a victory over the Bears. Winners and losers from the contest.",
+"image": null,
+"published": "2026-12-20T04:47:45Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"buf",
+"chi"
+],
+"img_tried": true
+},
+{
+"id": "e84156231bd0",
+"league": "nhl",
+"source": "NHL.com",
+"title": "Nichushkin has 4 points, Jackets top Kings in shootout",
+"url": "https://www.nhl.com/news/los-angeles-kings-columbus-blue-jackets-game-recap-december-19-2026",
+"summary": "Mateychuk gets goal, assist for Columbus; Laferriere scores hat trick for Los Angeles",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_png/v1797736599/prd/whvf86ynyyyxvehkwq56.png",
+"published": "2026-12-20T04:47:00Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"cbj",
+"la"
+]
+},
+{
+"id": "fa64b880a7ec",
+"league": "nhl",
+"source": "NHL.com",
+"title": "Jets defeat Stars for 4th win in past 5 games",
+"url": "https://www.nhl.com/news/dallas-stars-winnipeg-jets-game-recap-december-19-2026",
+"summary": "",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_png/prd/ilf9booo2qhvmhqe5d28.png",
+"published": "2026-12-20T04:46:00Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"wpg"
+]
+},
+{
+"id": "3ac8d975cf15",
+"league": "soccer",
+"source": "Yahoo Sports",
+"title": "Reynolds chat inspires Kabore's first Wrexham goal",
+"url": "https://sports.yahoo.com/soccer/articles/reynolds-chat-inspires-kabores-first-044026379.html",
+"summary": "Former Manchester City wing-back Issa Kabore reveals he spoke with co-owner Ryan Reynolds before and after Wrexham's 2-1 win over QPR.",
+"image": "https://s.yimg.com/lo/mysterio/api/bcc6e83171003e9851d5c69ce3eaceee038359d69252700e7316e61d0dc12c53/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F1d69aec1af02949b24063ee8a5c0d6c7.png_up.jpg",
+"published": "2026-12-20T04:40:26Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"man-city"
+],
+"img_tried": true
+},
+{
+"id": "a16c615d7308",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Buffalo Bills stock report in AFC East Division-clinching victory vs. Chicago Bears",
+"url": "https://sports.yahoo.com/nfl/articles/buffalo-bills-stock-report-afc-043925477.html",
+"summary": "The Bills are AFC East champs!",
+"image": "https://s.yimg.com/lo/mysterio/api/7afbba1e32f28e64813c8275393fb1105bd271be26332ffb7f4909cbbdc65af5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F3b08a070aa37a5858f071b579444cac2.jpg",
+"published": "2026-12-20T04:39:25Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"buf",
+"chi"
+],
+"img_tried": true
+},
+{
+"id": "c2ecbc0b1fac",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Were the Patriots eliminated from the AFC East race on Saturday?",
+"url": "https://sports.yahoo.com/nfl/articles/were-patriots-eliminated-afc-east-043535851.html",
+"summary": "The Bills played Saturday night with a chance to clinch the AFC East. How did it go for the Patriots?",
+"image": "https://s.yimg.com/lo/mysterio/api/1ff084e5b59301d4835722fa3e2e1c06364b1585ae2f807bef511ec976d2c2e7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F51c068a5504cd400784412df8d0b0c36.jpg",
+"published": "2026-12-20T04:35:35Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"ne"
+],
+"img_tried": true
+},
+{
+"id": "0f2143ae0428",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "The Bills have clinched the AFC East and are in the driver’s seat for the 1 seed",
+"url": "https://sports.yahoo.com/nfl/articles/bills-clinched-afc-east-driver-043510488.html",
+"summary": "The Bills clinched the AFC East on Saturday",
+"image": "https://s.yimg.com/lo/mysterio/api/49ea0039a2fe695421c66ea2ff347b20469c889014a681f0c90d978bb630b1c9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fddec5bd56b435949795037af736a1ad9.jpg",
+"published": "2026-12-20T04:35:10Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"buf"
+],
+"img_tried": true
+},
+{
+"id": "c6cc5210c37d",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "How far back of the 1 seed are the Chiefs after Saturday night’s Bills game?",
+"url": "https://sports.yahoo.com/nfl/articles/far-back-1-seed-chiefs-043500994.html",
+"summary": "Where do the Kansas City Chiefs fit in the AFC playoffs after Saturday night’s Bills game?",
+"image": "https://s.yimg.com/lo/mysterio/api/46a3fdd7ef960c176abb08b92b887300a3ce06791c4c4ef291cf3e1b8fd502ea/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F7028eeff1f25f0772e409d4dfa6d7be0.jpg",
+"published": "2026-12-20T04:35:00Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"buf",
+"kc"
+],
+"img_tried": true
+},
+{
+"id": "b7e3d86352ab",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "NFC North standings: How did the Bears game impact the Lions in the NFC playoff picture?",
+"url": "https://sports.yahoo.com/nfl/articles/nfc-north-standings-did-bears-043457598.html",
+"summary": "The Bears played on Saturday night, so how did it impact the Lions’ playoff picture?",
+"image": "https://s.yimg.com/lo/mysterio/api/2bf4181db3603d32886bf30163f13c3f15d24868bc81334ff90842704e89bf90/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F7888b999af66e90474c4bd57a0a6f78e.jpg",
+"published": "2026-12-20T04:34:57Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"chi",
+"det"
+],
+"img_tried": true
+},
+{
+"id": "c136c6c04acd",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Where the Broncos stand in the AFC playoff picture after the Bills game Saturday",
+"url": "https://sports.yahoo.com/nfl/articles/where-broncos-stand-afc-playoff-043447485.html",
+"summary": "How far behind the Bills are the Broncos after Buffalo’s Saturday night game?",
+"image": "https://s.yimg.com/lo/mysterio/api/a902e07a20a97106c98c8b08d3d3535bab0f5d29d91c2a5c5b6fac431e31efd2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F10acafc2942640a85613f9fb9706b220.jpg",
+"published": "2026-12-20T04:34:47Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"buf",
+"den"
+],
+"img_tried": true
+},
+{
+"id": "db8cad960b3d",
+"league": "nhl",
+"source": "Yahoo Sports",
+"title": "Devils beat Bruins 5-2 for their 12th win in 13 games",
+"url": "https://sports.yahoo.com/nhl/articles/devils-beat-bruins-5-2-043403178.html",
+"summary": "(AP) — Arseny Gritsyuk had one goal and two assists, and Luke Hughes had a goal and an assist, lifting the New Jersey Devils to a 5-2 win over the Boston Bruins on Saturday.Nico Hischier and Anthony Mantha each scored power-play goals, and Timo Meier had two assists.",
+"image": "https://s.yimg.com/lo/mysterio/api/5a70b67062bb991c4e3e725a175b274c8af8e7aca69a69a8a58da40672f49d55/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F52468c5881db2e474250e3b12dd279a6.jpg",
+"published": "2026-12-20T04:34:03Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"bos",
+"nj"
+],
+"img_tried": true
+},
+{
+"id": "8860f66e86bf",
+"league": "soccer",
+"source": "Yahoo Sports",
+"title": "Cardiff owed fans first away win, says Barry-Murphy",
+"url": "https://sports.yahoo.com/soccer/articles/cardiff-owed-fans-first-away-043050079.html",
+"summary": "[Huw Evans Picture Agency] Head coach Brian Barry-Murphy says Cardiff City owed their fans a first away win of the season, which they delivered in style by thrashing Bristol City. The Bluebirds triumphed 4-1 at Ashton Gate on Saturday, blowing their Severnside rivals away with a clinical second-half display in which…",
+"image": "https://s.yimg.com/lo/mysterio/api/0cd84b486fdabd93cff980c9be53b95e0673f8e17c4d7b9a6385125e40331c6e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fd64e770f174d5632c78dd11544d01ff7.jpg",
+"published": "2026-12-20T04:30:50Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [],
+"img_tried": true
+},
+{
+"id": "17d864a94d95",
+"league": "ufc",
+"source": "Yahoo Sports",
+"title": "RAF 16 live blog: Khamzat Chimaev vs. Rashad Evans",
+"url": "https://sports.yahoo.com/mma/articles/raf-16-live-blog-khamzat-041831395.html",
+"summary": "Yoel Romero and Bo Nickal battle for light heavyweight title at RAF 16",
+"image": "https://s.yimg.com/lo/mysterio/api/f921cfe057596629c2d65269e8900c3cb223581531c13cd35b3a8a6abcc2159d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F6ce9dbae20c86b596113c84551f27624.jpg",
+"published": "2026-12-20T04:30:46Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"middleweight"
+],
+"img_tried": true
+},
+{
+"id": "d8453ba2acd8",
+"league": "soccer",
+"source": "Yahoo Sports",
+"title": "Biggins return bonus amid Newport illness concerns",
+"url": "https://sports.yahoo.com/college-football/articles/biggins-return-bonus-amid-newport-042747353.html",
+"summary": "[Huw Evans Picture Agency] Newport County welcomed back Harrison Biggins from injury as the Exiles played out their first goalless draw since October 3 against Oldham. Biggins' return offered a welcome boost to boss Hayden Mullins, who had been without his chief creator since Newport's 2-2 draw with Walsall at the…",
+"image": "https://s.yimg.com/lo/mysterio/api/ae2e9be753b18a3e146f19d9501f75483f9252e4f57f36fcf0e4b12dd701704b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fa3636e0ab274960cfc5e5b585f04e97b.jpg",
+"published": "2026-12-20T04:27:47Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [],
+"img_tried": true
+},
+{
+"id": "255d3662f530",
+"league": "nhl",
+"source": "Yahoo Sports",
+"title": "Pete DeBoer says Islanders power-play metrics look good — even if results are only coming now",
+"url": "https://sports.yahoo.com/nhl/articles/pete-deboer-says-islanders-metrics-041558671.html",
+"summary": "Pete DeBoer believed the Islanders were close to a breakthrough on the power play, and he told his team as much.",
+"image": "https://s.yimg.com/lo/mysterio/api/97fae1a72c201f0e8add8671dfda85611c8ed5d6189c6b05936da3b747ceb761/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2F4ada7e177adb7b6ad81df6ebe2432f01.jpg",
+"published": "2026-12-20T04:15:58Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"nyi"
+],
+"img_tried": true
+},
+{
+"id": "2210a4680aa0",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Josh Allen's fourth TD throw has Bills back up by 10",
+"url": "https://sports.yahoo.com/nfl/articles/josh-allens-fourth-td-throw-041516729.html",
+"summary": "Josh Allen threw his fourth touchdown pass, and Keon Coleman's 10-yard score with 4:48 remaining might be the death kneel for the Bears.",
+"image": "https://s.yimg.com/lo/mysterio/api/028626b1a9925fbab0c379bfd620cf41b5ea88eb9cda1c7517a882aec0056118/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2F511d99fae3a39807f0ad592b13f7030e.jpg",
+"published": "2026-12-20T04:15:16Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"buf"
+],
+"img_tried": true
+},
+{
+"id": "6d4587f60b34",
+"league": "nhl",
+"source": "NHL.com",
+"title": "Hedman scores first two goals as forward, Lightning top sliding Maple Leafs",
+"url": "https://www.nhl.com/news/tampa-bay-lightning-toronto-maple-leafs-game-recap-december-19-2026",
+"summary": "",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_auto/v1797736033/prd/r46q9kltsirvs7rk4rdo.jpg",
+"published": "2026-12-20T04:15:00Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"tb",
+"tor"
+]
+},
+{
+"id": "f6b41862c6cc",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "D'Andre Swift's TD run has Bears back to within 24-21",
+"url": "https://sports.yahoo.com/nfl/articles/dandre-swifts-td-run-bears-040703810.html",
+"summary": "The Bears scored on their first two drives before going six drives without any points.",
+"image": "https://s.yimg.com/lo/mysterio/api/30e2423c5d15e81aad3f262edbf38f7ff0fe85a901354088d79839b91261e28f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2F59b61c0358a539cc4cf098ab24e9679d.jpg",
+"published": "2026-12-20T04:07:03Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"chi"
+],
+"img_tried": true
+},
+{
+"id": "f4c1d3923297",
+"league": "nhl",
+"source": "NHL.com",
+"title": "Holloway scores late, lifts Blues past Capitals",
+"url": "https://www.nhl.com/news/st-louis-blues-washington-capitals-game-recap-december-19-2026",
+"summary": "Forward breaks tie with 3:20 remaining, Thomas has goal, assist for St. Louis",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_png/prd/egdgnfwys83m9kzke2x7.png",
+"published": "2026-12-20T04:00:00Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"stl",
+"wsh"
+]
+},
+{
+"id": "73b5e46054f0",
+"league": "nba",
+"source": "Yahoo Sports",
+"title": "Cavs vs. Jazz: Preview, how to watch, odds, and injury report",
+"url": "https://sports.yahoo.com/nba/articles/cavs-vs-jazz-preview-watch-040000283.html",
+"summary": "The Cavaliers will try to get things straightened out against the Jazz.",
+"image": "https://s.yimg.com/lo/mysterio/api/e19190abfecbe715b35d4c320e46d09618f9624a0468ca31795a403250aa275b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F66e2e139e0b0e55873a4f05826c21ead.jpg",
+"published": "2026-12-20T04:00:00Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"cle",
+"utah"
+],
+"img_tried": true
+},
+{
+"id": "73a0f410fa1e",
+"league": "nhl",
+"source": "Yahoo Sports",
+"title": "As ‘Fire Hiller’ Chants Echo At Scotiabank Arena, Maple Leafs Deny Passing On Bruce Cassidy Over Money",
+"url": "https://sports.yahoo.com/nhl/articles/fire-hiller-chants-echo-scotiabank-035940383.html",
+"summary": "MLSE called reports that ownership was unwilling to pay market value for the Stanley Cup-winning coach \"unequivocally wrong\" following a 5-1 loss to the Tampa Bay Lightning that dropped Toronto to 12-19-6.",
+"image": "https://s.yimg.com/lo/mysterio/api/1d1957b60eea69feede8535d9381a306b6539bd1177489aa5d15d110c2c7a139/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_toronto_maple_leafs_articles_721%2F61573a3503072422d402c45d85cfbf62.jpg",
+"published": "2026-12-20T03:59:40Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"tor"
+],
+"img_tried": true
+},
+{
+"id": "1c4c044b0528",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Josh Allen throws third TD as Bills take 24-14 lead",
+"url": "https://sports.yahoo.com/nfl/articles/josh-allen-throws-third-td-035916389.html",
+"summary": "The Bears might be in trouble.",
+"image": "https://s.yimg.com/lo/mysterio/api/12d5b1afe49d11f283f9bbb574c682cde8d4e6b56d153f43a253964301fa83d1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2F9664a0305ebd2378e1180a4c7a41b14e.jpg",
+"published": "2026-12-20T03:59:16Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"buf"
+],
+"img_tried": true
+},
+{
+"id": "c1e90be51388",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Josh Allen passes Jim Kelly for another Bills franchise record",
+"url": "https://sports.yahoo.com/nfl/articles/josh-allen-passes-jim-kelly-035638806.html",
+"summary": "Another week. Another Josh Allen record.",
+"image": "https://s.yimg.com/lo/mysterio/api/e0a10be059943f4299e3f5bc5866d616f43307100899ae0fa5ea4cf5cdb59cae/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fe726694044a2af3740dc49b8840de04e.jpg",
+"published": "2026-12-20T03:56:38Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"buf"
+],
+"img_tried": true
+},
+{
+"id": "9df34a8cff7b",
+"league": "nhl",
+"source": "Yahoo Sports",
+"title": "Dylan Holloway's hustle leads to a fluky goal -- and a win for the St. Louis Blues",
+"url": "https://sports.yahoo.com/nhl/articles/dylan-holloways-hustle-leads-fluky-035113297.html",
+"summary": "WASHINGTON (AP) — Dylan Holloway was just trying to be disruptive.In the box score, it'll look like a snipe.",
+"image": "https://s.yimg.com/lo/mysterio/api/04adfedbf52801c3effd5c19a9c819a8d07c288cc034b967b3292e519c287115/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Feb7180cb471deefc2c9c3c9d11eb0998.jpg",
+"published": "2026-12-20T03:51:13Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"stl"
+],
+"img_tried": true
+},
+{
+"id": "72b161f86cbb",
+"league": "nhl",
+"source": "Yahoo Sports",
+"title": "Kings Waste Laferriere Hat Trick, Collapse in Third Period Against Blue Jackets",
+"url": "https://sports.yahoo.com/nhl/articles/kings-waste-laferriere-hat-trick-034413176.html",
+"summary": "A defensive meltdown and a shocking own-goal spoiled Alex Laferriere’s milestone night as Columbus erased a multi-goal deficit to stun the Kings in a chaotic shootout thriller.",
+"image": "https://s.yimg.com/lo/mysterio/api/06ab47e895e3ebf0005d47c0922b1f8ca7c0c03c2d60aaceba55a3ddd6dad8f2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_los_angeles_kings_articles_947%2Fe73a7abe1e73796c4796dc13a11a156f.jpg",
+"published": "2026-12-20T03:44:13Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"cbj",
+"la"
+],
+"img_tried": true
+},
+{
+"id": "13bf43224012",
+"league": "nhl",
+"source": "Yahoo Sports",
+"title": "Instant Analysis: Holloway Late Hustle, Forecheck Goal Fuels Blues' 5-2 Win Over Capitals",
+"url": "https://sports.yahoo.com/nhl/articles/instant-analysis-holloway-hustle-forecheck-033349316.html",
+"summary": "Forward hustle play redirects past Thompson with 3:10 remaining to break deadlock; McMichael gets goal against former team; Blues stifled defensive in third period; Kyrou gets point against Blues; too many minors taxed penalty killers early",
+"image": "https://s.yimg.com/lo/mysterio/api/47a6fd6227e0040a6c215fa5dcffdef3ec59a5aaad898d2b85e88bdc5c6ae7a4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_st_louis_blues_articles_393%2F513cfd22f3652fdefd84bd912a804c40.jpg",
+"published": "2026-12-20T03:33:49Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"stl",
+"wsh"
+],
+"img_tried": true
+},
+{
+"id": "b67078b80390",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Seahawks get huge playoff boost with win while dealing fatal blow to Eagles",
+"url": "https://sports.yahoo.com/nfl/articles/seahawks-huge-playoff-boost-win-033213627.html",
+"summary": "It was beyond halftime when Joe Milton connected with DeVonta Smith on a 77-yard touchdown pass, so it was too long to call it just a slow start for the Seattle Seahawks.",
+"image": "https://s.yimg.com/lo/mysterio/api/7bd48649fa48e0cdacf9399e2391e8f705a85eb2adcef8b9084e209af75109ba/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2Fdda5a42a4e1cd6bfeb0b7505c042d512.jpg",
+"published": "2026-12-20T03:32:13Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"phi",
+"sea"
+],
+"img_tried": true
+},
+{
+"id": "436e122bd8da",
+"league": "nhl",
+"source": "Yahoo Sports",
+"title": "Blue Jackets score four in third period, beat Kings 6-5 in shootout",
+"url": "https://sports.yahoo.com/nhl/articles/blue-jackets-score-four-third-032908301.html",
+"summary": "COLUMBUS, Ohio (AP) — Kent Johnson scored the only goal in the shootout after the Columbus Bule Jackets rallied from a two-goal deficit with four third-period goals to beat the Los Angeles Kings 6-5 on Saturday. The Blue Jackets won a second-straight home game and handed the Kings their fourth loss in five games.",
+"image": "https://s.yimg.com/lo/mysterio/api/a5aa3741dbff7d90fb84e6ad6076f9a6b60760f8a00b1030e97ea9da0f20d4be/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F2067901947fa4df8c7ca6956cd90a2e3.jpg",
+"published": "2026-12-20T03:29:08Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"cbj",
+"la"
+],
+"img_tried": true
+},
+{
+"id": "72f4755d42aa",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Winners and Losers from Seahawks vs. Eagles: Byron Murphy II is gonna get paid",
+"url": "https://sports.yahoo.com/nfl/articles/winners-losers-seahawks-vs-eagles-032808290.html",
+"summary": "It was a tougher day than expected for the Seahawks, but they still got the job done.",
+"image": "https://s.yimg.com/lo/mysterio/api/8d99e1a2b07106650edc9bcfdab67318c23974c5199785511694f397078e8f33/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fe86afd06882a65efb6ace581437885bf.jpg",
+"published": "2026-12-20T03:28:08Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"phi",
+"sea"
+],
+"img_tried": true
+},
+{
+"id": "abd4478e0779",
+"league": "nhl",
+"source": "NHL.com",
+"title": "Larkin scores in OT, Canadiens recover to defeat Wild",
+"url": "https://www.nhl.com/news/montreal-canadiens-minnesota-wild-game-recap-december-19-2026",
+"summary": "",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_auto/prd/eb8wlunospxhlyxhibd7.jpg",
+"published": "2026-12-20T03:26:56Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"mon"
+]
+},
+{
+"id": "35d00056a2c1",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Joe Milton injury: Eagles quarterback gives postgame update",
+"url": "https://sports.yahoo.com/nfl/articles/joe-milton-injury-eagles-quarterback-032420952.html",
+"summary": "The Eagles QB said nothing is broken, but he won’t know more until Sunday.",
+"image": "https://s.yimg.com/lo/mysterio/api/03ac43cafafecf4b3e6272073fa470b56b1997173a82eb1287ec1e79bb22941f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F9026f88d01d2c734953ba5d38e2cc675.jpg",
+"published": "2026-12-20T03:24:20Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"phi"
+],
+"img_tried": true
+},
+{
+"id": "13ad7626da97",
+"league": "nhl",
+"source": "Yahoo Sports",
+"title": "Lightning beat the Maple Leafs 5-1 as Nikita Kucherov scores 2 goals and adds an assist",
+"url": "https://sports.yahoo.com/nhl/articles/lightning-beat-maple-leafs-5-032315771.html",
+"summary": "TORONTO (AP) — Nikita Kucherov had two goals and an assist, Victor Hedman also scored twice, and the Tampa Bay Lightning handed the Toronto Maple Leafs their fourth straight loss, 5-1 on Saturday night.Jake Guentzel also scored for Tampa Bay and Dennis Hildeby made 33 saves.",
+"image": "https://s.yimg.com/lo/mysterio/api/187e0c40e6b813dd0b9b4b9654d5e092b8e827bfb531753073b874e26b445663/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Ff2eaa130cf77c06bceebe064bc6fa416.jpg",
+"published": "2026-12-20T03:23:15Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"tb",
+"tor"
+],
+"img_tried": true
+},
+{
+"id": "6d9821f6f882",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Cade Klubnik has ‘grown so much’ in Jets QB room with Geno Smith as mentor",
+"url": "https://sports.yahoo.com/nfl/articles/cade-klubnik-grown-much-jets-032234970.html",
+"summary": "Cade Klubnik has had way more mental reps than physical ones this season, but the rookie quarterback believes he has improved drastically in his first pro season with the Jets.",
+"image": "https://s.yimg.com/lo/mysterio/api/5e21282b231a19623fa5c6645cd66a65dd51ea77791dc9286ec6f4bff65e1695/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2F975f20bc1acad67312bb5643dfa971fc.jpg",
+"published": "2026-12-20T03:22:34Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"nyj"
+],
+"img_tried": true
+},
+{
+"id": "aba73460cfd7",
+"league": "ufc",
+"source": "Yahoo Sports",
+"title": "Josh Hokit Threatens to Wrestle Following FOTY Snub",
+"url": "https://sports.yahoo.com/mma/articles/josh-hokit-threatens-wrestle-following-032132644.html",
+"summary": "UFC heavyweight contender Josh Hokit threatened to wrestle in his next fight after he was snubbed for a recent Fight of the Year award. The post Josh Hokit Threatens to Wrestle Following FOTY Snub appeared first on HEAVY.",
+"image": "https://s.yimg.com/lo/mysterio/api/9694b21dccac14856349dd4fdc8b38d8e89dc9969154cd292fb7dbb4352605f2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2F9a07a8334d60b732fdd83810457810ba.jpg",
+"published": "2026-12-20T03:21:32Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"heavyweight"
+],
+"img_tried": true
+},
+{
+"id": "dedaa5695714",
+"league": "nba",
+"source": "Yahoo Sports",
+"title": "Fantasy Basketball Waiver Wire Week 9: Add Keaton Wagler and Kingston Flemings",
+"url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-waiver-wire-week-032041252.html",
+"summary": "Rookie guards Keaton Wagler and Kingston Flemings have made the most of their new opportunities, and fantasy managers should add them while they still can.",
+"image": "https://s.yimg.com/lo/mysterio/api/adab83b094f2996f7248d04a4eb9aed06894e2cc0a222a31dfb1133b6dcb5212/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnbcsports.com%2Ffc13bb0e2b970e1477dc56bf9261575a.jpg",
+"published": "2026-12-20T03:20:41Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [],
+"img_tried": true
+},
+{
+"id": "c0a810143e00",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Zac Taylor had a great play-calling day vs. the Chiefs, and the balance needs to continue",
+"url": "https://sports.yahoo.com/nfl/articles/zac-taylor-had-great-play-031851340.html",
+"summary": "The Bengals had an offensive attack that kept the Chiefs at bay",
+"image": "https://s.yimg.com/lo/mysterio/api/8046f373565c1b27926a5a4f97c3029ae6150cef58bed3eeb163821e2a95c7d9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F72c34d8e2c87a5fa59b941b025ec95c4.jpg",
+"published": "2026-12-20T03:18:51Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"kc"
+],
+"img_tried": true
+},
+{
+"id": "1c58f0cebae9",
+"league": "nhl",
+"source": "Yahoo Sports",
+"title": "Canadiens win in Minnesota for the first time in 15 years, beating Wild 4-3 in OT",
+"url": "https://sports.yahoo.com/nhl/articles/canadiens-win-minnesota-first-time-031440199.html",
+"summary": "(AP) — Dylan Larkin scored 36 seconds into overtime, Jacob Fowler made 42 saves and the Montreal Canadiens won in Minnesota for the first time in 15 years, beating the Wild 4-3 on Saturday night.Larkin took the puck at the blue line, cut around All-Star defenseman Quinn Hughes to the right and pivoted in the crease to…",
+"image": "https://s.yimg.com/lo/mysterio/api/5c12df262fcf62798f257a0400deb8d23b84c2fd03d889550546203adc345ea0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Fcc4d71fc6ec89b01de85cfa591db419d.jpg",
+"published": "2026-12-20T03:14:40Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"min",
+"mon"
+],
+"img_tried": true
+},
+{
+"id": "342e79d11b06",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Bears' Dillon Thieneman interception upheld despite fencing response",
+"url": "https://sports.yahoo.com/nfl/articles/bears-dillon-thieneman-interception-upheld-031134969.html",
+"summary": "Bears safety Dillon Thieneman secured an interception, but he immediately went into fencing position after hitting the ground, causing an unusual ruling.",
+"image": "https://s.yimg.com/lo/mysterio/api/ba96b772bf7b5a2cd54fab14ea0205daf2d1c926d7ad2345aa7394559990fb71/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F9afd1977d48c206d9242f4a018123fec.jpg",
+"published": "2026-12-20T03:11:34Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"chi"
+],
+"img_tried": true
+},
+{
+"id": "17091c1ff65a",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Bears safety Dillon Thieneman ruled out with concussion after controversial interception on Josh Allen is upheld",
+"url": "https://sports.yahoo.com/nfl/article/bears-safety-dillon-thieneman-ruled-out-with-concussion-after-controversial-interception-on-josh-allen-is-upheld-032058477.html",
+"summary": "Thieneman caught the ball but then dropped it after appearing to go into the fencing posture, before officials ruled that the catch was good.",
+"image": "https://s.yimg.com/lo/mysterio/api/818fae79238447eb4dfa8aa888168ad36a6f045597f348a220b2280b415ab44a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F01d15325-b5b2-4127-b8b3-0cbd8115b340",
+"published": "2026-12-20T03:08:29Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"chi"
+],
+"img_tried": true
+},
+{
+"id": "1a77bd3fbeea",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Bills injuries 2026: In-game updates vs. Bears",
+"url": "https://sports.yahoo.com/nfl/articles/bills-bears-both-defensive-injuries-014317165.html",
+"summary": "A thread of injuries as they happen during the Buffalo Bills 2026 Week 15 matchup with the Chicago Bears.",
+"image": "https://s.yimg.com/lo/mysterio/api/bf58671766a1f07ff6e579b8fe45d76b9116995367123699d207d1f935a2022d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fb1a98f78f80a92afc2a2ce941c1239af.jpg",
+"published": "2026-12-20T03:08:01Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"buf",
+"chi"
+],
+"img_tried": true
+},
+{
+"id": "718872644d48",
+"league": "mlb",
+"source": "Yahoo Sports",
+"title": "Purple Row After Dark: Fans want Spilly",
+"url": "https://sports.yahoo.com/mlb/articles/purple-row-dark-fans-want-030000631.html",
+"summary": "The overwhelming majority of fans want to see Ryan Spilborghs get more time in the booth",
+"image": "https://s.yimg.com/lo/mysterio/api/66fde0e08443504b55e6606abf53c497b2d6560463a0d059ad76a3ca478a70e4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fdccc294be55d62d02c547784ade4737b.jpg",
+"published": "2026-12-20T03:00:00Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [],
+"img_tried": true
+},
+{
+"id": "9d5e3e707973",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Bears dominate first half but lead Bills only 14-9 at halftime",
+"url": "https://sports.yahoo.com/nfl/articles/bears-dominate-first-half-lead-025655544.html",
+"summary": "The Bears outgained the Bills 307 to 151, but failed to score on drives to the Buffalo 34, 42 and 34.",
+"image": "https://s.yimg.com/lo/mysterio/api/0ceb2a0c06969620c2281dc8f703b0807a71b5902c003134de05ebe120739dc0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2Fb73c5c1343844a2631364552e2a7d5af.jpg",
+"published": "2026-12-20T02:56:55Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"buf",
+"chi"
+],
+"img_tried": true
+},
+{
+"id": "689d59f520bd",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Jets ready to prove their worth against a flawed Cardinals team",
+"url": "https://sports.yahoo.com/nfl/articles/jets-ready-prove-worth-against-025618890.html",
+"summary": "Get ready for desperation in the desert.",
+"image": "https://s.yimg.com/lo/mysterio/api/96c7d791160ea37d0ac94888952482f1dea09ea39143b6c57452c43dec710a2d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2Fcc8ecba306f146282570ce90eede92e9.jpg",
+"published": "2026-12-20T02:56:18Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"ari",
+"nyj"
+],
+"img_tried": true
+},
+{
+"id": "dceeca279857",
+"league": "nba",
+"source": "Yahoo Sports",
+"title": "Bucks stripped of two first-round picks, fined $15 million over Gary Trent Jr. contract scandal",
+"url": "https://sports.yahoo.com/nba/articles/bucks-stripped-two-first-round-024453554.html",
+"summary": "The Bucks have a rough path back to contention as they're off to the worst start in franchise history.",
+"image": "https://s.yimg.com/lo/mysterio/api/b2655df67766ad0680638a403d7733b99890cfd2095824c9523567813cf10df5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2F5ae1f0ef5c04e97e9ecf5016846752f8.jpg",
+"published": "2026-12-20T02:44:53Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"mil"
+],
+"img_tried": true
+},
+{
+"id": "5544c70f795a",
+"league": "nhl",
+"source": "Yahoo Sports",
+"title": "Holloway's freak deflection helps the Blues to a 5-2 win over Washington",
+"url": "https://sports.yahoo.com/nhl/articles/holloways-freak-deflection-helps-blues-024409271.html",
+"summary": "WASHINGTON (AP) — Dylan Holloway scored on a fluky deflection with 3:10 remaining in the third period to lift the St. Louis Blues to a 5-2 victory over the Washington Capitals on Saturday night.",
+"image": "https://s.yimg.com/lo/mysterio/api/a476497c8654e4b847d661646a08303ebb4061022cb1c36092abf639cb95a97f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F5b4e531d5f32cb43f0d75b3d4f9bcba4.jpg",
+"published": "2026-12-20T02:44:09Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"stl",
+"wsh"
+],
+"img_tried": true
+},
+{
+"id": "617c29bffd29",
+"league": "nba",
+"source": "Yahoo Sports",
+"title": "NBA strips Milwaukee of two first-round picks, fines it $15 million for cap circumvention with Gary Trent Jr.",
+"url": "https://sports.yahoo.com/nba/articles/nba-strips-milwaukee-two-first-024142903.html",
+"summary": "\"We accept the NBA’s findings and take full responsibility,\" Bucks co-owners Wes Edens and Jimmy Haslam said.",
+"image": "https://s.yimg.com/lo/mysterio/api/2dbf3b16259fc06b51c6e3a1edc774ef6d971c2e1f17ed10590ccfe156508a91/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnbcsports.com%2Fba0e9c34edac559fe75ab52ffc58cd3b.jpg",
+"published": "2026-12-20T02:41:42Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"mil"
+],
+"img_tried": true
+},
+{
+"id": "3293d96840dd",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Seahawks CB Josh Jobe has sprained MCL",
+"url": "https://sports.yahoo.com/nfl/articles/seahawks-cb-josh-jobe-sprained-024057915.html",
+"summary": "Seahawks cornerback Josh Jobe left Saturday's game late in the first half, and he did not return due to a knee injury.",
+"image": "https://s.yimg.com/lo/mysterio/api/bf4b9d107cb62da356ad65a81fd318b495b098c163801c4531149e5f75c56ae3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2F7f83ea5dd7665a0bcb8566b6815c13d4.jpg",
+"published": "2026-12-20T02:40:57Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"sea"
+],
+"img_tried": true
+},
+{
+"id": "a0bf8216b2d0",
+"league": "nba",
+"source": "Yahoo Sports",
+"title": "Wendell Carter Jr. ejected after shoving match with Lu Dort in Magic-Hawks: 'S*** happens'",
+"url": "https://sports.yahoo.com/nba/breaking-news/article/wendell-carter-jr-ejected-after-shoving-match-with-lu-dort-in-magic-hawks-s-happens-040916392.html",
+"summary": "Carter and Dort had to be forcefully separated by teammates and coaches.",
+"image": "https://s.yimg.com/lo/mysterio/api/18992b28a531494fc13b1e5281830d2ae8877f3f8258a648719b0f6b0f155f19/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fffb4ab92-e201-4716-b985-00718c2ac945",
+"published": "2026-12-20T02:39:23Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"atl"
+],
+"img_tried": true
+},
+{
+"id": "9fd7cad5ede3",
+"league": "nba",
+"source": "CBS Sports",
+"title": "Gary Trent Jr. investigation: Bucks stripped of two first-round picks, fined $15M for circumventing salary cap",
+"url": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-salary-cap-circumvention/",
+"summary": "General manager Jon Horst has also been suspended until next summer and Trent's agency was fined $750,000",
+"image": "https://sportshub.cbsistatic.com/i/2026/11/23/c8e94f3f-58bf-4ec5-9a23-4ef37e27fbd1/trent-getty-1.png",
+"published": "2026-12-20T02:34:37Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"mil"
+]
+},
+{
+"id": "22f879c41748",
+"league": "nba",
+"source": "Yahoo Sports",
+"title": "NBA rules Bucks guilty of salary cap circumvention",
+"url": "https://sports.yahoo.com/nba/articles/nba-rules-bucks-guilty-salary-023423953.html",
+"summary": "The NBA has ruled that the Bucks acted improperly in their contract negotiations with Gary Trent Jr., imposing significant penalties.",
+"image": "https://s.yimg.com/lo/mysterio/api/19fc24eaebda433c19dd33ec50922d383ffc63cdf7635ead31853d13683dffb1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Ffdde2149fc3d741f80e9b38debfcb626.jpg",
+"published": "2026-12-20T02:34:23Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"mil"
+],
+"img_tried": true
+},
+{
+"id": "674e7dd972a4",
+"league": "nhl",
+"source": "Yahoo Sports",
+"title": "Former Avalanche Defenseman Back on Waivers as Penguins Make Roster Move",
+"url": "https://sports.yahoo.com/nhl/articles/former-avalanche-defenseman-back-waivers-022450446.html",
+"summary": "Pittsburgh’s roster shuffle leaves Ilya Solovyov’s future in limbo. After a brief stint in Denver and Pittsburgh, the physical blueliner now waits to see if another team claims him.",
+"image": "https://s.yimg.com/lo/mysterio/api/d65ad3e053abb818ecad9c3d4bdee5b5a8fca859582c5fd8121b1dfbeeab1a19/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_colorado_avalanche_articles_301%2F0dea36ccb87d07278228eb23e4032ff6.jpg",
+"published": "2026-12-20T02:24:50Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"col",
+"pit"
+],
+"img_tried": true
+},
+{
+"id": "d4fc8bfd06e9",
+"league": "nba",
+"source": "Yahoo Sports",
+"title": "Bucks hit with big penalties for Gary Trent Jr. contract shenanigans",
+"url": "https://sports.yahoo.com/nba/articles/bucks-hit-big-penalties-gary-022332919.html",
+"summary": "The NBA handed down heavy penalties after ruling the Bucks circumvented the salary cap with the contract to Gary Trent Jr.",
+"image": "https://s.yimg.com/lo/mysterio/api/186dbe8fa8fd159aead445fba15c9105e3bc14fac8bb5c6f5973ff6fea327192/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F4cd90990f227aeb4ddc252bba6ad8293.jpg",
+"published": "2026-12-20T02:23:32Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"mil"
+],
+"img_tried": true
+},
+{
+"id": "382f92be8bca",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Ravens place WR Devontez Walker on IR, activate K Tyler Loop",
+"url": "https://sports.yahoo.com/nfl/articles/ravens-place-wr-devontez-walker-021249259.html",
+"summary": "The Ravens made a flurry of roster moves on Saturday in preparation for their Week 15 matchup against the Steelers.",
+"image": "https://s.yimg.com/lo/mysterio/api/49c271057876bc2ec14192427371a5feacdb3df7a525c34f2896a2441d7417c2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fdcd706c4613b6316ca2587f424e85372.jpg",
+"published": "2026-12-20T02:12:49Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"bal"
+],
+"img_tried": true
+},
+{
+"id": "aba9e383ba61",
+"league": "nba",
+"source": "Yahoo Sports",
+"title": "NBA crushes Milwaukee Bucks for cap circumvention scandal over Gary Trent Jr. signing",
+"url": "https://sports.yahoo.com/nba/articles/nba-crushes-milwaukee-bucks-cap-021226745.html",
+"summary": "The Bucks were hammered for circumventing the salary cap to sign Gary Trent Jr.",
+"image": "https://s.yimg.com/lo/mysterio/api/fda33ee31de963c8eb0aadc6a0d1da059cc2cde2fb046ed17ca47ce320188368/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F4a459ba2334673c0b9a58801afd4fa62.jpg",
+"published": "2026-12-20T02:12:26Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"mil"
+],
+"img_tried": true
+},
+{
+"id": "1af399acbce9",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "DJ Moore scores TD vs. his former team as Bills pull to within 14-6 of Bears",
+"url": "https://sports.yahoo.com/nfl/articles/dj-moore-scores-td-vs-020446506.html",
+"summary": "DJ Moore spent three seasons in Chicago and caught 244 passes for 3,012 yards and 20 touchdowns.",
+"image": "https://s.yimg.com/lo/mysterio/api/0eb44145ea74647bccef85e50457fcf16f6eeefb53c82d5dfa4f663efe63a396/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2F7d35742b6d33e19c109cfaba17686e98.jpg",
+"published": "2026-12-20T02:04:46Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"buf",
+"chi"
+],
+"img_tried": true
+},
+{
+"id": "e0e0079a7fe6",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Dolphins at Packers, Week 15: Opponent Preview",
+"url": "https://sports.yahoo.com/nfl/articles/dolphins-packers-week-15-opponent-020000450.html",
+"summary": "Former Packers defensive coordinator Jeff Hafley returns to Green Bay in week 15 as Miami’s new head coach in 2026.",
+"image": "https://s.yimg.com/lo/mysterio/api/047e699e91c54f58a4b798a3082110ec5a87d9e44a3e14c059fc94abab45f59a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Ff45d95db9a0eefaa6f65efa7dfeb87ec.jpg",
+"published": "2026-12-20T02:00:00Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"gb",
+"mia"
+],
+"img_tried": true
+},
+{
+"id": "5322896ff9bf",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "DK Metcalf, Travis Hunter draw no fines for their Monday night altercation",
+"url": "https://sports.yahoo.com/nfl/articles/dk-metcalf-travis-hunter-draw-015442153.html",
+"summary": "On Monday night, Steelers receiver DK Metcalf and Jaguars cornerback Travis Hunter had an on-field scuffle.",
+"image": "https://s.yimg.com/lo/mysterio/api/ea48381daf3aef178b0d9d74ef7227af7e39e7c84f800b961673efc80b4cfc99/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2F8e7bf7e9ae2920018600fbdb2ed83cfa.jpg",
+"published": "2026-12-20T01:54:42Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"jax",
+"pit"
+],
+"img_tried": true
+},
+{
+"id": "2357f2be7b7d",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Kyler Gordon injured prior to Week 15 game",
+"url": "https://sports.yahoo.com/nfl/articles/kyler-gordon-injured-prior-week-015404878.html",
+"summary": "Chicago Bears CB Kyler Gordon suffers hamstring injury before Week 15 game",
+"image": "https://s.yimg.com/lo/mysterio/api/e5e2e08a68fc760807a34b47fe5767d003ece1bd453300761807dd6baab8fe13/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fa4f0aac57842b4f77f514dd93f372381.jpg",
+"published": "2026-12-20T01:54:04Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"chi"
+],
+"img_tried": true
+},
+{
+"id": "a796dc56e694",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Slumping Giants defense up for big challenge against surging Browns",
+"url": "https://sports.yahoo.com/nfl/articles/slumping-giants-defense-big-challenge-015245731.html",
+"summary": "There was a stretch in the middle of the season when the Giants won three of four games leaning heavily on their defense.",
+"image": "https://s.yimg.com/lo/mysterio/api/07a5fb7a5d67726cd6a0780cddb8e8580ae62be15f21ea19a7d0d47d7c1655d3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2F7347608688f7366329fc9d8b6710331f.jpg",
+"published": "2026-12-20T01:52:45Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"cle",
+"nyg"
+],
+"img_tried": true
+},
+{
+"id": "362cc06849b3",
+"league": "nba",
+"source": "Yahoo Sports",
+"title": "NBA strips Bucks of 2 first-round picks, suspends GM and fines team $15 million for salary-cap circumvention",
+"url": "https://sports.yahoo.com/nba/breaking-news/article/nba-strips-bucks-of-2-first-round-picks-suspends-gm-and-fines-team-15-million-for-salary-cap-circumvention-014700910.html",
+"summary": "The NBA came down hard on the Bucks.",
+"image": "https://s.yimg.com/lo/mysterio/api/52f93ad3c5c6e4c012f49880396b7870a8f384e0ae5b6d4c7e395cf1144c1038/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fa776a98c-559f-42b2-b0dd-90f3aa40484b",
+"published": "2026-12-20T01:47:00Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"mil"
+],
+"img_tried": true
+},
+{
+"id": "58068a428235",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Eagles vs. Seahawks: The good, the bad, and the ugly",
+"url": "https://sports.yahoo.com/nfl/articles/eagles-vs-seahawks-good-bad-014525757.html",
+"summary": "Highlights and lowlights from Philadelphia’s Week 15 loss.",
+"image": "https://s.yimg.com/lo/mysterio/api/5d38b259f9b369d588b1a1dfb6b359aad99600efca091f315342648647293da1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F7c3686ddb5cf50112823db7e768de458.jpg",
+"published": "2026-12-20T01:45:25Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"phi",
+"sea"
+],
+"img_tried": true
+},
+{
+"id": "9d34b8f901c3",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "These Giants are in uncharted territory with meaningful December football",
+"url": "https://sports.yahoo.com/nfl/articles/giants-uncharted-territory-meaningful-december-014445670.html",
+"summary": "\"They’re ready to roll, man. It’s December football. It’s the fourth quarter of the season,\" Harbaugh said.",
+"image": "https://s.yimg.com/lo/mysterio/api/eecfb8d59744219fdf48f8dbf6f050947301888c41af53071860da509fa9bb00/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2F11bb6ed064844582dff7eee9bbfc4dc0.jpg",
+"published": "2026-12-20T01:44:45Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"nyg"
+],
+"img_tried": true
+},
+{
+"id": "d4f240f32965",
+"league": "ufc",
+"source": "Yahoo Sports",
+"title": "Mike Malott Plans on Being Backup for UFC 336 Title Fight",
+"url": "https://sports.yahoo.com/mma/articles/mike-malott-plans-being-backup-014407221.html",
+"summary": "UFC welterweight contender Mike Malott says he plans on being the backup for the upcoming UFC 336 interim welterweight title fight. The post Mike Malott Plans on Being Backup for UFC 336 Title Fight appeared first on HEAVY.",
+"image": "https://s.yimg.com/lo/mysterio/api/e1a75746e04345a90d5317f461329350586c4471929b68befdcaa4ff3abcfb9e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2F3ef2c36360a1b0176ada0627bce6da40.jpg",
+"published": "2026-12-20T01:44:07Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"welterweight"
+],
+"img_tried": true
+},
+{
+"id": "2fb7e2f76b2c",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Patrick Mahomes has no injury designation for Monday night",
+"url": "https://sports.yahoo.com/nfl/articles/patrick-mahomes-no-injury-designation-013952939.html",
+"summary": "Late in Kansas City's Week 14 loss to the Bengals, Chiefs quarterback Patrick Mahomes grabbed at his hamstring.",
+"image": "https://s.yimg.com/lo/mysterio/api/63e598de50a47492292ad442dd477e5f641c42b148b24e14a8879d7df3fac942/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2F226d0524b2f38ade9f90e8d830ef8cd6.jpg",
+"published": "2026-12-20T01:39:52Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"cin",
+"kc"
+],
+"img_tried": true
+},
+{
+"id": "308c2af48f09",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Bears vs. Bills: Saturday Night Football discussion",
+"url": "https://sports.yahoo.com/nfl/articles/bears-vs-bills-saturday-night-013655341.html",
+"summary": "Watch this Saturday night matchup here!",
+"image": "https://s.yimg.com/lo/mysterio/api/75ea0123640b2ccc596faa941ac02d02c19b0e41485eb5fdf9e491f26069dc1a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F3072aea47ac306ae13637a6ccd14ec39.jpg",
+"published": "2026-12-20T01:36:55Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"buf",
+"chi"
+],
+"img_tried": true
+},
+{
+"id": "1d738ca3fd34",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Bears go 70 yards on opening drive for 7-0 lead",
+"url": "https://sports.yahoo.com/nfl/articles/bears-70-yards-opening-drive-013415694.html",
+"summary": "The Bills opened the game with a kickoff for the first time all season.",
+"image": "https://s.yimg.com/lo/mysterio/api/54adbf6b9a5679a0f629bc534165d2afc4230658628144de4999db4e5c3ad880/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2Fc48cb31c02fe232f8c35b2d9890bf5c3.jpg",
+"published": "2026-12-20T01:34:15Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"chi"
+],
+"img_tried": true
+},
+{
+"id": "70659acad22a",
+"league": "nhl",
+"source": "NHL.com",
+"title": "McDavid lifts Oilers past Mammoth in OT with 1,300th NHL point",
+"url": "https://www.nhl.com/news/utah-mammoth-edmonton-oilers-game-recap-december-19-2026",
+"summary": "",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_auto/prd/bq6lf42jhke5drnpgmdw.jpg",
+"published": "2026-12-20T01:30:00Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"edm",
+"uta"
+]
+},
+{
+"id": "74bea45e5cfc",
+"league": "nba",
+"source": "Yahoo Sports",
+"title": "Why are Los Angeles Lakers being cautious with Luka Doncic?",
+"url": "https://sports.yahoo.com/nba/articles/why-los-angeles-lakers-being-012541034.html",
+"summary": "Guard Luka Dončić producied a pair of 42-point performances in Minnesota but has been reeled back in for the game in Denver.",
+"image": "https://s.yimg.com/lo/mysterio/api/a250e01e2c11f3aa0e45c81d541b4e9d0b52fd99cb50599324804facb3c6b9b4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fe6becfb029c802d17fbc789e8e183ffd.jpg",
+"published": "2026-12-20T01:25:41Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"lal"
+],
+"img_tried": true
+},
+{
+"id": "eefa3d43c24e",
+"league": "nba",
+"source": "Yahoo Sports",
+"title": "Four Lakers, including Luka Doncic, ruled out against Denver",
+"url": "https://sports.yahoo.com/nba/articles/four-lakers-including-luka-doncic-012428832.html",
+"summary": "Luka Doncic, who is coming off back-to-back 42-point performances, will not play against the Denver Nuggets as he continues to work back from a calf injury.",
+"image": "https://s.yimg.com/lo/mysterio/api/4ab75b225828a82eacd59ba90de7a333aa646e4a29eecb6eed2df3038530d025/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fla_times_articles_853%2Ff5e168e9f8cfb1ea85367603aa5845b6.jpg_up.jpg",
+"published": "2026-12-20T01:24:28Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"den",
+"lal"
+],
+"img_tried": true
+},
+{
+"id": "951bffe3227d",
+"league": "mlb",
+"source": "Yahoo Sports",
+"title": "MLB labor negotiations paused for remainder of 2026",
+"url": "https://sports.yahoo.com/mlb/articles/mlb-labor-negotiations-paused-remainder-012350310.html",
+"summary": "Negotiations are at a standstill for the holiday season.",
+"image": "https://s.yimg.com/lo/mysterio/api/32431c1edf47f25b5ad296bdc2919c07d5b6a075dcbc52153d658e1f862dedba/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F6d16d1e36c39eb061e2ec62b895ff881.jpg",
+"published": "2026-12-20T01:23:50Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [],
+"img_tried": true
+},
+{
+"id": "b2ddde833ea9",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Zach Ertz ties Harold Carmichael for Eagles franchise reception record",
+"url": "https://sports.yahoo.com/nfl/articles/zach-ertz-ties-harold-carmichael-012309812.html",
+"summary": "The Eagles’ tight end has tied Harold Carmichael for the franchise’s all-time reception record.",
+"image": "https://s.yimg.com/lo/mysterio/api/32c6622744928b1ec76748fa3fda2950b48abb76a4c34976ef77cf5f6c64346c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F9040083abe23b585938454515bcf7e68.jpg",
+"published": "2026-12-20T01:23:09Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"phi"
+],
+"img_tried": true
+},
+{
+"id": "801f1ad1007a",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Jaxon Smith-Njigba snags TD in Week 15",
+"url": "https://sports.yahoo.com/nfl/articles/jaxon-smith-njigba-snags-td-012203035.html",
+"summary": "Seattle Seahawks WR Jaxon Smith-Njigba adds to TD total in Week 15 win",
+"image": "https://s.yimg.com/lo/mysterio/api/c63575640d10ab3c22f16ee2d3237434ea1892b79c338f50af41027d0530b191/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F58faac353a335e1d1159c6f9220e58b6.jpg",
+"published": "2026-12-20T01:22:03Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"sea"
+],
+"img_tried": true
+},
+{
+"id": "6c55fcb624ed",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "How did the Seahawks game change the NFC playoff picture on Saturday?",
+"url": "https://sports.yahoo.com/nfl/articles/did-seahawks-game-change-nfc-012059189.html",
+"summary": "How did the Seahawks game on Saturday impact the playoff picture in the NFC?",
+"image": "https://s.yimg.com/lo/mysterio/api/d7f0a75b98d72838d26df2ec1e76183f78109064ea8c9ba0a7f65244edc80825/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fb012f8878615ddfbbad68801812e110d.jpg",
+"published": "2026-12-20T01:20:59Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"sea"
+],
+"img_tried": true
+},
+{
+"id": "9e3b2fe097a0",
+"league": "nhl",
+"source": "Yahoo Sports",
+"title": "Mammoth Rally to Extend Point Streak Despite Overtime Loss to Oilers",
+"url": "https://sports.yahoo.com/nhl/articles/mammoth-rally-extend-point-streak-011932399.html",
+"summary": "In the past three days, the Utah Mammoth have been able to grab three of four available points against the two best teams in the NHL. They currently have a six-game point streak. Those are two really good things going for the Mammoth.",
+"image": "https://s.yimg.com/lo/mysterio/api/c74083812b7d636f1d1cd3f64a9140c8af113b3ac074e68c21033ad51b2aa0fa/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_utah_hockey_club_articles_724%2Fe07732a755fb1d97af11cf7200af3480.jpg",
+"published": "2026-12-20T01:19:32Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"edm",
+"uta"
+],
+"img_tried": true
+},
+{
+"id": "802e35edcad9",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Buffalo Bills vs. Chicago Bears, NFL Week 15 Saturday game chat",
+"url": "https://sports.yahoo.com/nfl/articles/buffalo-bills-vs-chicago-bears-011835276.html",
+"summary": "Join us at Buffalo Rumblings as we chat LIVE during Buffalo Bills vs. Chicago Bears in a primetime showdown for Week 15 of NFL action",
+"image": "https://s.yimg.com/lo/mysterio/api/2274bc8466451a5cc9deb46e998c3b0a48513e09308ecacedce87655ef1fdc83/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F43e0c3481876009b86084001bd47410a.jpg",
+"published": "2026-12-20T01:18:35Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"buf",
+"chi"
+],
+"img_tried": true
+},
+{
+"id": "4c228245f714",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Bears vs. Bills live game message board and fan discussion",
+"url": "https://sports.yahoo.com/nfl/articles/bears-vs-bills-live-game-011500218.html",
+"summary": "Come talk about the Bears-Bills game right here!",
+"image": "https://s.yimg.com/lo/mysterio/api/1fac9b0ba8095bf2f66204e4a1b1ce8f147e5706b74c73e37422ff060d33588b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F69364d0d46ae862b2933ac44b5e58280.jpg",
+"published": "2026-12-20T01:15:00Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"buf",
+"chi"
+],
+"img_tried": true
+},
+{
+"id": "bb99bc44d74d",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Bears vs. Bills live discussion: We’re all Josh Allen fans tonight",
+"url": "https://sports.yahoo.com/nfl/articles/bears-vs-bills-live-discussion-011000247.html",
+"summary": "The 49ers will be hoping the Bears lose against the Bills",
+"image": "https://s.yimg.com/lo/mysterio/api/a2ba3380754f1df98cb68506be88cd71ffa8ca10e79f57281f4738e29f3bdd9c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F4674b4f4b760850174b6e7ac1c6f9fbe.jpg",
+"published": "2026-12-20T01:10:00Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"buf",
+"chi"
+],
+"img_tried": true
+},
+{
+"id": "c0d49016a5cd",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Seahawks' Super Bowl repeat odds improved by gritty win vs. Eagles: Winners, losers include JSN",
+"url": "https://sports.yahoo.com/nfl/articles/seahawks-keep-super-bowl-repeat-010648690.html",
+"summary": "It wasn't pretty, but the defending champion Seahawks found a way against the Eagles. Winners and losers of the Saturday contest.",
+"image": "https://s.yimg.com/lo/mysterio/api/a843402c23a70b9fd0996e9d5e1952e6dda1fbc4d7e29a42638c61fe79a9b669/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Ffbe333d0be8bf55408748827790c7c6d.jpg",
+"published": "2026-12-20T01:06:48Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"phi",
+"sea"
+],
+"img_tried": true
+},
+{
+"id": "a2075bf4bf12",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "NFL playoff picture: What Seahawks win over Eagles means in Week 15",
+"url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-seahawks-win-010438568.html",
+"summary": "Here is what the Seahawks’ win over the Eagles means for the NFC playoff race",
+"image": "https://s.yimg.com/lo/mysterio/api/e5617281dfacf4ceb3210eacae695dbc04795b3d75de2806136c5adbde3ea87e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F0e534d8bf25307af2b690157be4e7f6f.jpg",
+"published": "2026-12-20T01:04:38Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"phi",
+"sea"
+],
+"img_tried": true
+},
+{
+"id": "4f8370df146e",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Seahawks fan chat: Bears vs. Bills open thread",
+"url": "https://sports.yahoo.com/nfl/articles/seahawks-fan-chat-bears-vs-010348839.html",
+"summary": "It’s a big showdown between two of the NFL’s elite to wrap up Saturday night football!",
+"image": "https://s.yimg.com/lo/mysterio/api/ca29b5e43375888f26f8400e1a0307fdec52fbf7f3d827112a18af91fe4e7180/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F8ab80a094216d066eaa6b1020fee0355.jpg",
+"published": "2026-12-20T01:03:48Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"buf",
+"chi",
+"sea"
+],
+"img_tried": true
+},
+{
+"id": "8fafb5f85381",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Where are the Packers in the NFC Wild Card race after Saturday’s Seahawks game?",
+"url": "https://sports.yahoo.com/nfl/articles/where-packers-nfc-wild-card-010306557.html",
+"summary": "Where do the Packers sit in the NFC wild card race after the Seahawks game Saturday?",
+"image": "https://s.yimg.com/lo/mysterio/api/6adc388720b24531a5781d60d88ee837771bbdb56200b122db9118e702af23d4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fcf6af0db41be2dcdc51a71f9faf2d9db.jpg",
+"published": "2026-12-20T01:03:06Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"gb",
+"sea"
+],
+"img_tried": true
+},
+{
+"id": "ef9c468fd0bc",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Seahawks-Eagles score: 9-5! Seattle rallies for close win over pesky Eagles team",
+"url": "https://sports.yahoo.com/nfl/articles/seahawks-eagles-score-9-5-010227118.html",
+"summary": "The Seahawks had it much tougher than expected against the Eagles, but still came away with a win.",
+"image": "https://s.yimg.com/lo/mysterio/api/bef592ecdc4547c7978ae1c99909ffe6bf7fe6ffd07ca1b65a3fb148f5607fcc/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F992a4a45f5ae0dee731feac94c841174.jpg",
+"published": "2026-12-20T01:02:27Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"phi",
+"sea"
+],
+"img_tried": true
+},
+{
+"id": "d0de6ffaff80",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Seahawks beat Eagles 25-17, maintain position as NFC's No. 7 seed",
+"url": "https://sports.yahoo.com/nfl/articles/seahawks-beat-eagles-25-17-010203582.html",
+"summary": "Jaxon Smith-Njigba set a new franchise record with his 15th touchdown of 2026 in the win.",
+"image": "https://s.yimg.com/lo/mysterio/api/5a9853247721755951ddc2bb0f83af8ce18baab6aa79af4e408e709e9f77e734/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2Ffdc241d9756f448b943a7a86de968c99.jpg",
+"published": "2026-12-20T01:02:03Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"phi",
+"sea"
+],
+"img_tried": true
+},
+{
+"id": "ba4af9c1fe3b",
+"league": "ufc",
+"source": "Yahoo Sports",
+"title": "Jean Silva explains plans for UFC return as Alexander Volkanovski uncertainty looms",
+"url": "https://sports.yahoo.com/mma/articles/jean-silva-explains-plans-ufc-010030140.html",
+"summary": "Jean Silva hopes Alexander Volkanovski sticks around long enough for a title opportunity.",
+"image": "https://s.yimg.com/lo/mysterio/api/5d2214ddc435921eaedc15e56f9126324009d29eb0993b4f62e092eaefb31e0b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmma_junkie_usa_today_articles_344%2F1cc33412044356954b34eba87ce20a17.jpg",
+"published": "2026-12-20T01:00:30Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"featherweight"
+],
+"img_tried": true
+},
+{
+"id": "b1387fe58b95",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "New York Jets vs Arizona Cardinals Pre-Game Ball",
+"url": "https://sports.yahoo.com/nfl/articles/york-jets-vs-arizona-cardinals-010011543.html",
+"summary": "Braelon Allen is poised to lead the Jets to victory against the Cardinals on Sunday",
+"image": "https://s.yimg.com/lo/mysterio/api/3258eb23ae7a3cd25d92de68fd4e4f91dce19ab4f325d0d7081d9227d818cd23/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fe5fa518e4a2973e199ad55e7042b34ff.jpg",
+"published": "2026-12-20T01:00:11Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"ari",
+"nyj"
+],
+"img_tried": true
+},
+{
+"id": "ea947e1b3350",
+"league": "nfl",
+"source": "CBS Sports",
+"title": "Saquon Barkley injury: Eagles running exits Seahawks game with stinger",
+"url": "https://www.cbssports.com/nfl/news/another-saquon-barkley-injury-eagles-running-exits-seahawks-game-stinger/",
+"summary": "Barkley has dealt with stingers throughout the 2026 season.",
+"image": "https://sportshub.cbsistatic.com/i/2026/12/19/27405b8d-f11b-4978-ac91-856c4b4c06b7/barkley.jpg",
+"published": "2026-12-20T00:50:08Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"phi",
+"sea"
+]
+},
+{
+"id": "798009caec63",
+"league": "mlb",
+"source": "Yahoo Sports",
+"title": "2026 Arizona Diamondbacks Player Reviews #40: LuJames Groover",
+"url": "https://sports.yahoo.com/mlb/articles/2026-arizona-diamondbacks-player-reviews-004756028.html",
+"summary": "The young rookie corner infielder struggled offensively in his first taste of the big leagues",
+"image": "https://s.yimg.com/lo/mysterio/api/63586182091c5a2ce2361a6c1f9192ccdcc633a7bd0f39cc5e37e65a9e7e7219/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F7f7f256380c265303a491ca696ac3654.jpg",
+"published": "2026-12-20T00:47:56Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"ari"
+],
+"img_tried": true
+},
+{
+"id": "6ab64c4b101e",
+"league": "nba",
+"source": "Yahoo Sports",
+"title": "Mike Brown bewildered by Knicks’ ‘middle school’ defensive breakdowns",
+"url": "https://sports.yahoo.com/nba/articles/mike-brown-bewildered-knicks-middle-004503063.html",
+"summary": "Mike Brown slammed the Knicks' defensive flaws after a 108-105 loss to the Wizards, while Jalen Brunson missed two key late free throws.",
+"image": "https://s.yimg.com/lo/mysterio/api/f361b76b41601a2e81e6d9c4ea250f495b80ee5fb197c921f0671f65a58d56b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2F1bfc8f4746dd274baf36475f69093761.jpg",
+"published": "2026-12-20T00:45:03Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"ny"
+],
+"img_tried": true
+},
+{
+"id": "1dda61a01341",
+"league": "nhl",
+"source": "Yahoo Sports",
+"title": "Canadiens Have Potential Trade Option In Intriguing Blues Forward",
+"url": "https://sports.yahoo.com/nhl/articles/canadiens-potential-trade-option-intriguing-004342856.html",
+"summary": "The Canadiens should have their eye on this Blues forward.",
+"image": "https://s.yimg.com/lo/mysterio/api/e698ba167b3d9ab51e36bd05f07b84592a0b7a75fc7ecc7c8b76dc3730345548/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_montreal_canadiens_articles_443%2Fb503fcbb08d9fc0c54220fb0f64f9879.jpg",
+"published": "2026-12-20T00:43:42Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"mon",
+"stl"
+],
+"img_tried": true
+},
+{
+"id": "d296da2ba649",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Eagles QB Joe Milton carted off with ankle injury late in loss to Seahawks",
+"url": "https://sports.yahoo.com/nfl/article/eagles-qb-joe-milton-carted-off-with-ankle-injury-late-in-loss-to-seahawks-005757650.html",
+"summary": "Philadelphia's quarterbacks cannot catch a break.",
+"image": "https://s.yimg.com/lo/mysterio/api/eafbce0b1e5e07e528a1c2e49e95d2efb96279561c0bce26ff9aace12076825f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F295b1851-01f9-4a1a-b230-73520f7160e0",
+"published": "2026-12-20T00:40:32Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"phi",
+"sea"
+],
+"img_tried": true
+},
+{
+"id": "adc5aa5988ac",
+"league": "nfl",
+"source": "CBS Sports",
+"title": "Kalshi promo code CBSSPORTS55: Claim $55 bonus for Miami-Texas Tech, Bills-Bears, NFL on Saturday",
+"url": "https://www.cbssports.com/prediction/news/kalshi-promo-code-cbssports55-claim-55-bonus-for-miami-texas-tech-bills-bears-nfl-saturday/",
+"summary": "New Kalshi users can get a $55 bonus after making $25+ in trades during Saturday's college football and NFL games",
+"image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg",
+"published": "2026-12-20T00:39:45Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"buf",
+"chi",
+"mia"
+]
+},
+{
+"id": "a426cbff8396",
+"league": "ufc",
+"source": "Yahoo Sports",
+"title": "RAF 16 results : Khamzat Chimaev dominates, Sean O'Malley pulls off incredible comeback",
+"url": "https://sports.yahoo.com/mma/articles/raf-16-chimaev-vs-evans-003030602.html",
+"summary": "Check out the full results and highlights from RAF 16, which took place in Long Island, N.Y.",
+"image": "https://s.yimg.com/lo/mysterio/api/e0a584467a2e89583fa9d11f6c8db9d077d47833646fc95a5392d600ca15253e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmma_junkie_usa_today_articles_344%2F55e2fa9a07ac9672da4c90bcd8ee1823.png_up.jpg",
+"published": "2026-12-20T00:30:30Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"bantamweight",
+"middleweight"
+],
+"img_tried": true
+},
+{
+"id": "fb121841a946",
+"league": "nhl",
+"source": "Yahoo Sports",
+"title": "Rangers-Islanders rivalry finally has playoff stakes again",
+"url": "https://sports.yahoo.com/nhl/articles/rangers-islanders-rivalry-finally-playoff-003021729.html",
+"summary": "The Rangers trail the Islanders by one point in the Metro Division as the Battle of New York resumes with major playoff implications at UBS Arena.",
+"image": "https://s.yimg.com/lo/mysterio/api/28357cb44af7d770f62bced0fde4c70cc4cf0166e34baac6f9d32733ea5058a4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2F910cbe68396b868e416dbcb59dbea29d.jpg",
+"published": "2026-12-20T00:30:21Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"nyi",
+"nyr"
+],
+"img_tried": true
+},
+{
+"id": "10c70163baf5",
+"league": "soccer",
+"source": "Yahoo Sports",
+"title": "🧐 Sacked Atlético-MG director releases report and defends his work",
+"url": "https://sports.yahoo.com/sports-business/articles/sacked-atl-tico-mg-director-002800417.html",
+"summary": "Paulo Bracks, Atlético-MG’s former executive, released a statement two weeks after being dismissed. He highlighted the club’s \"impressive\" figures for 2026.Galo played 70 matches, the second-high...",
+"image": "https://s.yimg.com/lo/mysterio/api/de99c078b17c09b40c47cc6e5706e506a6a901cc6b65dd4516f23c45171c2af7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fonefootball_articles_802%2F5f027930c679fe9538d49439c4d933bd.jpg_up.jpg",
+"published": "2026-12-20T00:28:00Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [],
+"img_tried": true
+},
+{
+"id": "1c1f49827055",
+"league": "nfl",
+"source": "CBS Sports",
+"title": "Use FanDuel promo code to get $150 bonus bets for Texas Tech-Miami, College Football Playoff, Bills-Bears",
+"url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-texas-tech-miami-college-football-playoff-bills-bears/",
+"summary": "Sign up to wager on a huge Saturday sports slate with the latest FanDuel promo code to get your bonus bets",
+"image": "https://sportshub.cbsistatic.com/i/2026/12/19/4c8adda4-8362-4e8f-aed3-0890d0db3758/fanduel-promo-code.jpg",
+"published": "2026-12-20T00:19:04Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"buf",
+"chi",
+"mia"
+]
+},
+{
+"id": "3f3669ebb2aa",
+"league": "nhl",
+"source": "NHL.com",
+"title": "'Seider & Stutzle' documentary premieres at NHL Global Series Germany",
+"url": "https://www.nhl.com/news/topic/global-series/seider-stuetzle-documentary-premiers-at-nhl-global-series-germany",
+"summary": "",
+"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_png/prd/ntnkw35fdjqedpoh4zsu.png",
+"published": "2026-12-20T00:18:00Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": []
+},
+{
+"id": "c8b03a106572",
+"league": "nhl",
+"source": "Yahoo Sports",
+"title": "Islanders rookie Quinn Finley already earning Pete DeBoer’s trust",
+"url": "https://sports.yahoo.com/nhl/articles/islanders-rookie-quinn-finley-already-001713933.html",
+"summary": "22-year-old rookie Quinn Finley scored his first NHL goal in the Islanders' 3-2 win over Vegas, quickly earning the trust of coach Pete DeBoer.",
+"image": "https://s.yimg.com/lo/mysterio/api/a794614892403481ba7a275790c3dc22c18171dff9a5ad8fc4be26eb682a9389/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2Ff1c41a551f043485e95cfa3941e7939d.jpg",
+"published": "2026-12-20T00:17:13Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"nyi"
+],
+"img_tried": true
+},
+{
+"id": "2d8b3e32a4cb",
+"league": "soccer",
+"source": "Yahoo Sports",
+"title": "Santos director addresses possible Neymar-Ganso reunion",
+"url": "https://sports.yahoo.com/soccer/articles/santos-director-addresses-possible-neymar-001600370.html",
+"summary": "While the players enjoy their well-deserved vacations, Brazilian club executives are working day in, day out to strengthen their squads for 2027.And Santos are no exception.Alexandre Mattos confirmed ...",
+"image": "https://s.yimg.com/lo/mysterio/api/c7695a5e547c3270244e4f22e3e61140216575e31cb1c31accacd1827476d503/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fonefootball_articles_802%2F099153116cd9602ccb9c1c6834abe7cd.jpg_up.jpg",
+"published": "2026-12-20T00:16:00Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [],
+"img_tried": true
+},
+{
+"id": "c6d2a5fee551",
+"league": "nba",
+"source": "Yahoo Sports",
+"title": "Anthony Edwards takes ‘crybaby’ shot at Luka Doncic after Lakers-Timberwolves game",
+"url": "https://sports.yahoo.com/nba/articles/anthony-edwards-takes-crybaby-shot-000327411.html",
+"summary": "Timberwolves star Anthony Edwards did not approve of Luka Dončić’s antics during Friday night’s NBA game and used his dog to make that clear. Edwards posted several photos on his...",
+"image": "https://s.yimg.com/lo/mysterio/api/8c4a894b2ea9d41c6f3a924e84a93a644b2acba44ac425c3b7826d00fd7b43bd/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2F38a3cf7a8d1f053ee843a167aa56d7cd.jpg",
+"published": "2026-12-20T00:03:27Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"lal",
+"min"
+],
+"img_tried": true
+},
+{
+"id": "2c24dc156491",
+"league": "soccer",
+"source": "Yahoo Sports",
+"title": "Donnarumma slips up again to leave questions over Man City keeper",
+"url": "https://sports.yahoo.com/soccer/articles/donnarumma-slips-again-leave-questions-185036167.html",
+"summary": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
+"image": "https://s.yimg.com/lo/mysterio/api/23d1e162529e34fa9fe5b07874ad4fb5a226aa51e6adae5ed54f57190256c8e4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F84b61e1ab11f2e33519028d905137e3c.jpg",
+"published": "2026-12-20T00:01:41Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"man-city"
+],
+"img_tried": true
+},
+{
+"id": "60815ac5acfc",
+"league": "ufc",
+"source": "Yahoo Sports",
+"title": "John Garza draws confidence from UFC debut loss to Farid Basharat: 'I'm capable'",
+"url": "https://sports.yahoo.com/mma/articles/john-garza-draws-confidence-ufc-000033668.html",
+"summary": "John Garza felt he proved he's up to the UFC standard with his debut loss to Farid Basharat.",
+"image": "https://s.yimg.com/lo/mysterio/api/cc6ffea64e1ccb4d85607a637c8ca0c4c22f7ec4fa60ab04cbcba507f02daa6a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmma_junkie_usa_today_articles_344%2Febb74a84c24b61e559b9d76d90803c7c.jpg",
+"published": "2026-12-20T00:00:33Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [],
+"img_tried": true
+},
+{
+"id": "efc8aa88671f",
+"league": "nba",
+"source": "Yahoo Sports",
+"title": "Mavericks vs Bulls Preview and Injury Update: Bounce back against Chicago?",
+"url": "https://sports.yahoo.com/nba/articles/mavericks-vs-bulls-preview-injury-000000077.html",
+"summary": "Back at home, the Mavs are seeking a win against the Bulls",
+"image": "https://s.yimg.com/lo/mysterio/api/27d6f202149b3e9f39d205bf4c857a74d4485af14660a186abfa5d78e14d2bf4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F27ec310258150da8c3622dc2a7037a45.jpg",
+"published": "2026-12-20T00:00:00Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"chi",
+"dal"
+],
+"img_tried": true
+},
+{
 "id": "0884c8fbe4d1",
 "league": "nfl",
 "source": "Yahoo Sports",
@@ -161,6 +1731,21 @@
 "img_tried": true
 },
 {
+"id": "8904f35235a5",
+"league": "nba",
+"source": "Yahoo Sports",
+"title": "Magic at Hawks: start time, TV, streaming, radio, game thread",
+"url": "https://sports.yahoo.com/nba/articles/magic-hawks-start-time-tv-230000234.html",
+"summary": "PHOENIX, ARIZONA - DECEMBER 14: Luguentz Dort 0 of the Atlanta Hawks dribbles the ball during the first half of the game against the Phoenix Suns at Mortgage Matchup Center on December 14, 2026 in Phoenix, Arizona. The Suns defeated the Hawks 124-106.",
+"image": "https://s.yimg.com/lo/mysterio/api/552743bd45dcd7b7725f4d4adff3ced06368fb9f74bbaf3529025ceb3846006a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fb325cc1f309fd41b2746f2ebb126347e.jpg",
+"published": "2026-12-19T23:00:00Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"atl"
+],
+"img_tried": true
+},
+{
 "id": "07a98523fc30",
 "league": "nfl",
 "source": "Yahoo Sports",
@@ -173,6 +1758,21 @@
 "teams": [
 "phi",
 "sea"
+],
+"img_tried": true
+},
+{
+"id": "1ee7a3ad7055",
+"league": "ufc",
+"source": "Yahoo Sports",
+"title": "Ex-UFC Champion Ilia Topuria Uncovers Uncomfortable Invincibility Truth",
+"url": "https://sports.yahoo.com/mma/articles/ex-ufc-champion-ilia-topuria-225740391.html",
+"summary": "Ilia Topuria recently weighed the cost of losing his unbeaten record and UFC title.",
+"image": "https://s.yimg.com/lo/mysterio/api/a8f2adf9c7850e715a87430d3c382e50a72ca82380eeecfd23539b64faddacce/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmma_knockout_on_si_781%2F588b898d94b8037f456b7e02f53afbcd.jpg_up.jpg",
+"published": "2026-12-19T22:57:40Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"lightweight"
 ],
 "img_tried": true
 },
@@ -1645,6 +3245,22 @@
 "published": "2026-12-19T20:30:00Z",
 "collected": "2026-12-19T21:14:56Z",
 "teams": [],
+"img_tried": true
+},
+{
+"id": "85895d5b9489",
+"league": "nfl",
+"source": "Yahoo Sports",
+"title": "Sam Darnold leads Seahawks to an important comeback win, turning away Eagles' upset bid",
+"url": "https://sports.yahoo.com/nfl/live/seahawks-eagles-score-live-updates-inactives-highlights-stats-where-to-watch-203000510.html",
+"summary": "The Seahawks and Eagles will open up Saturday's slate in a clash of the NFC.",
+"image": "https://s.yimg.com/lo/mysterio/api/145025efce946756737e239aac71012cfa71dbc34221c08e3d044e7d323cb8c8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F2c5d8835-d14c-457f-90d2-c25703b72199",
+"published": "2026-12-19T20:30:00Z",
+"collected": "2026-12-20T04:56:30Z",
+"teams": [
+"phi",
+"sea"
+],
 "img_tried": true
 },
 {
@@ -19803,12 +21419,13 @@
 "title": "CJ Carr to the Falcons? Yates predicts every Round 1 pick in his new 2027 NFL mock draft",
 "url": "https://www.espn.com/nfl/draft2027/story/_/id/50792623/2027-nfl-mock-draft-yates-32-first-round-predictions",
 "summary": "Field Yates is projecting which draft prospects could go in Round 1 -- including four QBs in the top 10.",
-"image": null,
+"image": "https://a.espncdn.com/photo/2026/1215/nfl_yates-mock-draft_16x9.jpg",
 "published": "2026-12-17T22:29:29Z",
 "collected": "2026-12-18T21:57:43Z",
 "teams": [
 "atl"
-]
+],
+"img_tried": true
 },
 {
 "id": "c3bc0fa6cf95",
@@ -20108,12 +21725,13 @@
 "title": "A different kind of catch: Inside Travis Hunter's aquatic collection",
 "url": "https://www.espn.com/nfl/story/_/id/50812014/travis-hunter-jacksonville-jaguars-fish",
 "summary": "The Jaguars CB/WR has bass, catfish and more in outdoor ponds and indoor tanks at his home.",
-"image": null,
+"image": "https://a.espncdn.com/photo/2026/1217/r1761339_1296x729_16-9.png",
 "published": "2026-12-17T22:04:19Z",
 "collected": "2026-12-18T21:57:43Z",
 "teams": [
 "jax"
-]
+],
+"img_tried": true
 },
 {
 "id": "efdbb3542760",
@@ -20122,12 +21740,13 @@
 "title": "Records show Eagles have abandoned attempt to trademark 'Tush Push'",
 "url": "https://www.espn.com/nfl/story/_/id/50810863/philadelphia-eagles-trademark-tush-push-abandon",
 "summary": "The team initially filed the application in December 2023.",
-"image": null,
+"image": "https://a.espncdn.com/photo/2026/1217/r1761267_608x342_16-9.jpg",
 "published": "2026-12-17T22:04:19Z",
 "collected": "2026-12-18T21:57:43Z",
 "teams": [
 "phi"
-]
+],
+"img_tried": true
 },
 {
 "id": "b6a4d082bb3f",
@@ -21036,10 +22655,11 @@
 "title": "MLB lockout updates: Latest on where CBA negotiations stand",
 "url": "https://www.espn.com/mlb/story/_/id/50800395/mlb-lockout-updates-cba-negotiations-stand",
 "summary": "Are the two sides talking? When will they meet again? Here's what you need to know during baseball's labor war.",
-"image": null,
+"image": "https://a.espncdn.com/photo/2026/1216/r1760801_608x342_16-9.jpg",
 "published": "2026-12-17T20:42:16Z",
 "collected": "2026-12-18T21:57:43Z",
-"teams": []
+"teams": [],
+"img_tried": true
 },
 {
 "id": "c69d794d18d8",
@@ -23538,10 +25158,11 @@
 "title": "Fantasy Football Rankings: Hayden Winks' QB/TE/DEF/K Blueprint for Week 15",
 "url": "https://sports.yahoo.com/fantasy/article/fantasy-football-rankings-hayden-winks-qbtedefk-blueprint-for-week-15-162157493.html",
 "summary": "Fantasy football analyst Hayden Winks lays out the blueprint for the onesie positions in Week 15.",
-"image": null,
+"image": "https://s.yimg.com/lo/mysterio/api/335f689c5f4bd2bc3acf7bff9a1afb274e2dcaa4ae03e987e05e41821438664d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fb966f587-0275-4770-8557-8c73139f9108",
 "published": "2026-12-17T16:21:57Z",
 "collected": "2026-12-19T06:19:34Z",
-"teams": []
+"teams": [],
+"img_tried": true
 },
 {
 "id": "84d380a170a0",
@@ -23855,13 +25476,14 @@
 "title": "Islanders’ Matthew Schaefer Ties Ray Bourque, Joins Bobby Orr & Phil Housley In NHL History With Assist vs. Avalanche",
 "url": "https://sports.yahoo.com/nhl/articles/islanders-matthew-schaefer-ties-ray-153939046.html",
 "summary": "The rookie defenseman secured his place among hockey royalty, matching legendary playmakers with an elite offensive surge that cements his status as a premier young blue-line talent.",
-"image": null,
+"image": "https://s.yimg.com/lo/mysterio/api/343abe385f0668c400f6a0eeaa7365b99723e53162f7fa3a4c04c7d6e15209cb/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_new_york_islanders_articles_115%2Fd6f9bbd4d6c81d1d0c784e355a75fdad.jpg",
 "published": "2026-12-17T15:39:39Z",
 "collected": "2026-12-17T19:44:14Z",
 "teams": [
 "col",
 "nyi"
-]
+],
+"img_tried": true
 },
 {
 "id": "156960023b25",
@@ -23870,13 +25492,14 @@
 "title": "Five takeaways from the Knicks’ win against the Pelicans",
 "url": "https://sports.yahoo.com/nba/articles/five-takeaways-knicks-win-against-153538115.html",
 "summary": "Hart heats up, Shamet keeps producing, and the captain saves our bacon again.",
-"image": null,
+"image": "https://s.yimg.com/lo/mysterio/api/2321f7d1c7c455dd131c1d1e9c5dc4dec58e1258e8936e5abeb14513a3a5abb4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F60593a58272d4beee81ce37e28c1d324.jpg",
 "published": "2026-12-17T15:35:38Z",
 "collected": "2026-12-17T19:44:14Z",
 "teams": [
 "no",
 "ny"
-]
+],
+"img_tried": true
 },
 {
 "id": "7099d8996672",
@@ -23885,13 +25508,14 @@
 "title": "Nuggets deal Aaron Gordon to Clippers: What trade means for fantasy basketball",
 "url": "https://sports.yahoo.com/fantasy/article/nuggets-deal-aaron-gordon-to-clippers-what-trade-means-for-fantasy-basketball-153352877.html",
 "summary": "Dan Titus examines the potential fantasy ramifications of the deal between the Nuggets and Clippers.",
-"image": null,
+"image": "https://s.yimg.com/lo/mysterio/api/04d2e5fca7864e228c98f07bf14f42880e2cfa1074c7ed56ea0d40251db67a98/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F790d9662-322f-46c9-8db2-220f68b04df6",
 "published": "2026-12-17T15:33:52Z",
 "collected": "2026-12-17T19:44:14Z",
 "teams": [
 "den",
 "lac"
-]
+],
+"img_tried": true
 },
 {
 "id": "031869f8c82b",
@@ -23900,13 +25524,14 @@
 "title": "2026 NHL Global Series: Senators Present Difficult Matchup For Blackhawks",
 "url": "https://sports.yahoo.com/nhl/articles/2026-nhl-global-series-senators-153351882.html",
 "summary": "The Chicago Blackhawks will face the Ottawa Senators in Germany for the 2026 NHL Global Series. This is an incredibly tough matchup.",
-"image": null,
+"image": "https://s.yimg.com/lo/mysterio/api/19aa445174f226f4dd64352b1ecbb43f9a5e9fcd2e556bcc70ecca0de29b2a1f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_chicago_blackhawks_articles_966%2Fbd78952772ef618ab91b2a02b305e0af.jpg",
 "published": "2026-12-17T15:33:51Z",
 "collected": "2026-12-17T19:44:14Z",
 "teams": [
 "chi",
 "ott"
-]
+],
+"img_tried": true
 },
 {
 "id": "1429a7106f2f",
@@ -23929,12 +25554,13 @@
 "title": "Clippers were reportedly blindsided by Kawhi Leonard punishment, inability to challenge findings",
 "url": "https://sports.yahoo.com/nba/article/clippers-were-reportedly-blindsided-by-kawhi-leonard-punishment-inability-to-challenge-findings-152956946.html",
 "summary": "The Clippers believed they would be able to challenge the NBA's ruling through arbitration.",
-"image": null,
+"image": "https://s.yimg.com/lo/mysterio/api/414d18bcf8af3e60b1953d088cdcd9c2666e30af766073fda1620ba716443a48/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-04%2F93f4cd72-afd2-43b3-bfbd-0d7bd65f7113",
 "published": "2026-12-17T15:29:56Z",
 "collected": "2026-12-17T19:44:14Z",
 "teams": [
 "lac"
-]
+],
+"img_tried": true
 },
 {
 "id": "4d46385ce581",
@@ -24013,12 +25639,13 @@
 "title": "Kawhi Leonard will miss 2 more months after knee surgery, Raptors say",
 "url": "https://sports.yahoo.com/nba/articles/kawhi-leonard-miss-2-more-151418504.html",
 "summary": "Leonard has played just two games this season after being acquired in a trade with the Clippers.",
-"image": null,
+"image": "https://s.yimg.com/lo/mysterio/api/c2e830225668805af8a75fbfbf7c16becd791dd5032fe2276064e391f7bc2303/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcsnne.com%2Fedec73d66be26e2ea018699e7be164fe.jpg",
 "published": "2026-12-17T15:14:18Z",
 "collected": "2026-12-17T23:37:24Z",
 "teams": [
 "tor"
-]
+],
+"img_tried": true
 },
 {
 "id": "6189dcf7ae1c",
@@ -24039,13 +25666,14 @@
 "title": "NFL Thursday Night Football preview: 49ers and Chargers have had much different seasons",
 "url": "https://sports.yahoo.com/nfl/article/nfl-thursday-night-football-preview-49ers-and-chargers-have-had-much-different-seasons-150305675.html",
 "summary": "The 49ers are chasing a Super Bowl while the Chargers are in play for the top pick in the draft.",
-"image": null,
+"image": "https://s.yimg.com/lo/mysterio/api/2e6d4aa982cdbf71591280e1f536ac0fcf7e7079591fc0a891daea65e8b5ae9d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F36dd4237-f161-46fc-bd8a-5c82ecc4f2ad",
 "published": "2026-12-17T15:03:05Z",
 "collected": "2026-12-17T19:44:14Z",
 "teams": [
 "lac",
 "sf"
-]
+],
+"img_tried": true
 },
 {
 "id": "6b0183342cbb",
@@ -24054,12 +25682,13 @@
 "title": "Today in White Sox History: December 17",
 "url": "https://sports.yahoo.com/mlb/articles/today-white-sox-history-december-150200782.html",
 "summary": "A relatively rare Crosstown move is a huge boon to an overlooked backstop",
-"image": null,
+"image": "https://s.yimg.com/lo/mysterio/api/b37d787a66ee872dcc12e6e7654ec2c8654f6d7c1976b7c4478afaf4a9582b1c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F07544749e91c4e698452e6eaed53950e.jpg",
 "published": "2026-12-17T15:02:00Z",
 "collected": "2026-12-17T19:44:14Z",
 "teams": [
 "chw"
-]
+],
+"img_tried": true
 },
 {
 "id": "4928e7c61b82",
@@ -24074,7 +25703,8 @@
 "teams": [
 "light-heavyweight",
 "heavyweight"
-]
+],
+"img_tried": true
 },
 {
 "id": "6c2d19800ed1",
@@ -24083,10 +25713,11 @@
 "title": "Fawning or Warning? Veteran inconsistencies, Nate Ament’s hidden talent, and a Christmas wish list",
 "url": "https://sports.yahoo.com/nba/articles/fawning-warning-veteran-inconsistencies-nate-150000097.html",
 "summary": "Data diving and wish-listing!",
-"image": null,
+"image": "https://s.yimg.com/lo/mysterio/api/adb5a22a5ec72aae9e42df78b96a505b334d68be8a078fd7b618fb7b92604347/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fa650052bf1c180d8077bedfb09c2f3a0.jpg",
 "published": "2026-12-17T15:00:00Z",
 "collected": "2026-12-17T19:44:14Z",
-"teams": []
+"teams": [],
+"img_tried": true
 },
 {
 "id": "a4e9b96b693d",
@@ -24095,10 +25726,11 @@
 "title": "Elephant Rumblings: Should A’s Fans Be Rooting For A Salary Cap?",
 "url": "https://sports.yahoo.com/mlb/articles/elephant-rumblings-fans-rooting-salary-150000723.html",
 "summary": "MLB News Roundup",
-"image": null,
+"image": "https://s.yimg.com/lo/mysterio/api/990fd01dfbc3c50844fcb4f0726ef68f8fdc55e45f20c70eba63551de6d783e1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F7e6f18dd1e65ecb6ee2bd059ce171809.jpg",
 "published": "2026-12-17T15:00:00Z",
 "collected": "2026-12-17T19:44:14Z",
-"teams": []
+"teams": [],
+"img_tried": true
 },
 {
 "id": "b5e6badc51c9",
@@ -24107,12 +25739,13 @@
 "title": "Thursday Rockpile: What moves remain for the Rockies after the lockout ends?",
 "url": "https://sports.yahoo.com/mlb/articles/thursday-rockpile-moves-remain-rockies-150000311.html",
 "summary": "With their offseason shopping list largely complete, the Rockies are close to ready for the season.",
-"image": null,
+"image": "https://s.yimg.com/lo/mysterio/api/54041e9c0aa86b9f677d4e2d43103379b9957a68f9ce7213f5f056181f0bc79e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fcf4b4d7d82b3db51d1a057c36d07bbdd.jpg",
 "published": "2026-12-17T15:00:00Z",
 "collected": "2026-12-17T19:44:14Z",
 "teams": [
 "col"
-]
+],
+"img_tried": true
 },
 {
 "id": "f86d64bc8a4d",
@@ -24121,12 +25754,13 @@
 "title": "Astros Minor League Position Review: Third Base",
 "url": "https://sports.yahoo.com/mlb/articles/astros-minor-league-position-review-150000377.html",
 "summary": "See how the third base position played out on the farm.",
-"image": null,
+"image": "https://s.yimg.com/lo/mysterio/api/1995a6d46a7a21f315cc00e970aa97fef3300bfc091e0911ce4f81ca69c7097e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fcd62070f164e26323343b95cffd4822e.jpg",
 "published": "2026-12-17T15:00:00Z",
 "collected": "2026-12-17T19:44:14Z",
 "teams": [
 "hou"
-]
+],
+"img_tried": true
 },
 {
 "id": "614297abf186",
@@ -24135,12 +25769,13 @@
 "title": "Mariners News: Shoki Oda, Yanquiel Fernández, and the Seattle SuperSonics",
 "url": "https://sports.yahoo.com/mlb/articles/mariners-news-shoki-oda-yanquiel-150000210.html",
 "summary": "The Dodgers lose out on a key international signing prospect. Plus, the SuperSonics are coming back to Seattle!",
-"image": null,
+"image": "https://s.yimg.com/lo/mysterio/api/7a4705f36a75347578e22196f0dcdccfd394f72f37d26ee2c8248beeffbd94db/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fa355f11992ed4e383645c8f6aace52d3.jpg",
 "published": "2026-12-17T15:00:00Z",
 "collected": "2026-12-17T19:44:14Z",
 "teams": [
 "sea"
-]
+],
+"img_tried": true
 },
 {
 "id": "0b333e2faa88",
@@ -24149,12 +25784,13 @@
 "title": "The Celtics just locked up Brad Stevens for the long haul",
 "url": "https://sports.yahoo.com/nba/articles/celtics-just-locked-brad-stevens-145258173.html",
 "summary": "The Celtics’ President of Basketball Operations has signed a multi-year extension with the team amid another successful regular season.",
-"image": null,
+"image": "https://s.yimg.com/lo/mysterio/api/7f00457415dc9cdfabf3eaba867003c752b99d3d7edc17422671aae9165ae223/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F879e8971096733354d7e43b76d188771.jpg",
 "published": "2026-12-17T14:52:58Z",
 "collected": "2026-12-17T19:44:14Z",
 "teams": [
 "bos"
-]
+],
+"img_tried": true
 },
 {
 "id": "d19810979b0b",
@@ -24218,13 +25854,14 @@
 "title": "Avalanche Ride Nicolas Roy's Hat Trick to Victory in Feisty Islanders Matchup",
 "url": "https://sports.yahoo.com/nhl/articles/avalanche-ride-nicolas-roys-hat-144114194.html",
 "summary": "Nicolas Roy recorded his first career hat trick, helping the Avalanche overcome a chaotic third period and defeat the New York Islanders 5-3 at Ball Arena.",
-"image": null,
+"image": "https://s.yimg.com/lo/mysterio/api/ea9c596491a9c563ae3eb25662e415dd5ceb9275f0bf0ef06e1ebe50879844dd/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_colorado_avalanche_articles_301%2F412dab91adb9d505b9484ab0a708f74d.jpg_up.jpg",
 "published": "2026-12-17T14:41:14Z",
 "collected": "2026-12-17T19:44:14Z",
 "teams": [
 "col",
 "nyi"
-]
+],
+"img_tried": true
 },
 {
 "id": "6873b8395c7f",
@@ -24233,12 +25870,13 @@
 "title": "Brad Stevens, Celtics announce multi-year contract extension",
 "url": "https://sports.yahoo.com/nba/breaking-news/article/brad-stevens-celtics-announce-multi-year-contract-extension-143805183.html",
 "summary": "Brad Stevens has been with the Celtics since the 2013-14 NBA season.",
-"image": null,
+"image": "https://s.yimg.com/lo/mysterio/api/76daa2d43da6dcce3786a28b0690df3fed84aec877fe148df99e941e4ab9c1c6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fa4fc9a94-8749-4e19-be8e-1121373c5ba6",
 "published": "2026-12-17T14:38:05Z",
 "collected": "2026-12-17T19:44:14Z",
 "teams": [
 "bos"
-]
+],
+"img_tried": true
 },
 {
 "id": "1c2e21082649",
@@ -24247,10 +25885,11 @@
 "title": "Is Jeff Teague the same coach his players hear on the podcast?",
 "url": "https://www.espn.com/nba/story/_/id/50800936/jeff-teague-pike-high-school-coach-club-520-podcast",
 "summary": "The former NBA All-Star has found a second act as a podcast star and high school basketball coach, but how much of his unfiltered on-air personality carries over to the court?",
-"image": null,
+"image": "https://a.espncdn.com/photo/2026/1208/nba_teague_experience_16x9.jpg",
 "published": "2026-12-17T14:33:54Z",
 "collected": "2026-12-18T21:57:43Z",
-"teams": []
+"teams": [],
+"img_tried": true
 },
 {
 "id": "c9146e03018d",
@@ -24259,12 +25898,13 @@
 "title": "Inside Anthony Richardson's 'terrifying' eye injury, and his poignant return",
 "url": "https://www.espn.com/nfl/story/_/id/50803041/colts-anthony-richardson-sr-eye-injury",
 "summary": "Just over a year ago, Colts QB Anthony Richardson wasn't sure he'd play again, and now he's looking for his second straight win.",
-"image": null,
+"image": "https://a.espncdn.com/photo/2026/1216/r1760947_1296x729_16-9.jpg",
 "published": "2026-12-17T14:32:12Z",
 "collected": "2026-12-18T21:57:43Z",
 "teams": [
 "ind"
-]
+],
+"img_tried": true
 },
 {
 "id": "43f4c60b9bf4",
@@ -24273,13 +25913,14 @@
 "title": "Sixers look to right the ship against Mavericks",
 "url": "https://sports.yahoo.com/nba/articles/sixers-look-ship-against-mavericks-143000082.html",
 "summary": "The Sixers will hope some reinforcements help them snap their four-game losing skid.",
-"image": null,
+"image": "https://s.yimg.com/lo/mysterio/api/0443252d15f38999784b19641f023d2a981c664e8a90eb0a5237c9d919bde339/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F8dbdb2ab56286a6ff0f5129effbcbb57.jpg",
 "published": "2026-12-17T14:30:00Z",
 "collected": "2026-12-17T19:44:14Z",
 "teams": [
 "dal",
 "phi"
-]
+],
+"img_tried": true
 },
 {
 "id": "46cdd6d4344e",
@@ -24288,12 +25929,13 @@
 "title": "Yankees Birthday of the Day: Ryan Weathers",
 "url": "https://sports.yahoo.com/mlb/articles/yankees-birthday-day-ryan-weathers-143000813.html",
 "summary": "Wishing a happy 27th to the second-generation Yankee who had a career year in pinstripes this season",
-"image": null,
+"image": "https://s.yimg.com/lo/mysterio/api/e2658531ee769e014e402bf72b45b5d933a754da0d23b4ccd5f48c58ce375b32/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Ffd7de205356d752a52d4b678e4d4625a.jpg",
 "published": "2026-12-17T14:30:00Z",
 "collected": "2026-12-17T19:44:14Z",
 "teams": [
 "nyy"
-]
+],
+"img_tried": true
 },
 {
 "id": "3bf65ce92534",
@@ -220517,1841 +222159,5 @@
 "pit",
 "stl"
 ]
-},
-{
-"id": "069c5a5142df",
-"league": "nhl",
-"source": "NHL.com",
-"title": "Quinn scores 2, Sabres top Caps to end 5-game skid",
-"url": "https://www.nhl.com/news/buffalo-sabres-washington-capitals-game-recap-november-19-2026",
-"summary": "Dahlin has goal, assist for Buffalo; Ovechkin sets assist record for Washington",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_png/v1795143499/prd/tnzdtimxae1izk5y7fmd.png",
-"published": "2026-11-20T04:51:00Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"buf",
-"wsh"
-]
-},
-{
-"id": "94c62892c9b0",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "After Thursday's loss, will Colts give Anthony Richardson another real shot?",
-"url": "https://sports.yahoo.com/nfl/article/after-thursdays-loss-will-colts-give-anthony-richardson-another-real-shot-045047816.html",
-"summary": "Daniel Jones struggled again. Will Anthony Richardson get another chance? Or has that ship mostly sailed?",
-"image": "https://s.yimg.com/lo/mysterio/api/1e94ebdc6efa63f9c5f74bafe4cfc246bb38c675a9588ca50ec7e3ac582acf95/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F1d14a79b-12cf-4853-8a4f-db0c8a9ab66a",
-"published": "2026-11-20T04:50:47Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"ind"
-],
-"img_tried": true
-},
-{
-"id": "f7ebc0ab3a2a",
-"league": "nba",
-"source": "Yahoo Sports",
-"title": "Knicks 102, Timberwolves 99: Knicks Cut Down Wolves",
-"url": "https://sports.yahoo.com/articles/knicks-102-timberwolves-99-knicks-044951526.html",
-"summary": "The Wolves couldn't keep their momentum going, falling to the New York Knicks",
-"image": "https://s.yimg.com/lo/mysterio/api/f36615bdc5588d0a18bf9ac697610330059b3e1aca9e6d1cdc250b007d3ea51e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Feacb1c774fcdfb23e38c36eca25860e9.jpg",
-"published": "2026-11-20T04:49:51Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"min",
-"ny"
-],
-"img_tried": true
-},
-{
-"id": "c7be34f82cd5",
-"league": "nhl",
-"source": "Yahoo Sports",
-"title": "Mark Stone becomes Golden Knights' career points leader",
-"url": "https://sports.yahoo.com/articles/mark-stone-becomes-golden-knights-044452600.html",
-"summary": "Mark Stone took sole possession of the Golden Knights’ career scoring record Thursday night, picking up his 418th point with an assist in a 4-3 shootout loss to the Dallas Stars.The Vegas captain set up Victor Olofsson’s power-play goal at 7:38 of the second period, cutting Dallas’ lead to 2-1 and moving past Jonathan…",
-"image": "https://s.yimg.com/lo/mysterio/api/a33901ea02279ddc6345a2c8fe455364d1b06bc5db0a5dcc7d1dd0d97afd7550/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F1ff97593866035779010ce6d1b62106e.jpg",
-"published": "2026-11-20T04:44:52Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"vgk"
-],
-"img_tried": true
-},
-{
-"id": "636487f0bace",
-"league": "nhl",
-"source": "NHL.com",
-"title": "Blue Jackets get win in Bowness’ return to bench",
-"url": "https://www.nhl.com/news/columbus-blue-jackets-chicago-blackhawks-game-recap-november-19-2026",
-"summary": "",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_auto/v1795146847/prd/x8s3vtuxvfy0eswsla5h.jpg",
-"published": "2026-11-20T04:40:00Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"cbj"
-]
-},
-{
-"id": "99a43af1e389",
-"league": "nhl",
-"source": "Yahoo Sports",
-"title": "Samuel Ersson Had Something to Prove Against His Former Team. It Didn't Go Well.",
-"url": "https://sports.yahoo.com/articles/samuel-ersson-had-something-prove-043841565.html",
-"summary": "The Senators allowed just five shots in the third period, but that's all the Flyers needed to rally from a 5-2 deficit in the final 13 minutes.",
-"image": "https://s.yimg.com/lo/mysterio/api/b1292e2742912523b749790580fc683a76034190f5e02d1bca2d787f1326cd56/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_ottawa_senators_articles_596%2Faeeacd05767519ce108b848b54f830d0.jpg",
-"published": "2026-11-20T04:38:41Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"ott",
-"phi"
-],
-"img_tried": true
-},
-{
-"id": "8b1b365c03e9",
-"league": "nhl",
-"source": "NHL.com",
-"title": "Hutson’s 2nd of game gives Habs OT win against Canes",
-"url": "https://www.nhl.com/news/montreal-canadiens-carolina-hurricanes-game-recap-november-19-2026",
-"summary": "Defenseman wins it at 38 seconds, Dobes makes 26 saves for Montreal",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_png/v1795146747/prd/x2zx1gjtxkbcuxk0yozi.png",
-"published": "2026-11-20T04:38:00Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"car",
-"mon"
-]
-},
-{
-"id": "9abe14d32cdf",
-"league": "nhl",
-"source": "Yahoo Sports",
-"title": "‘Original Leader’ Mark Stone Stands Alone Atop Golden Knights History",
-"url": "https://sports.yahoo.com/articles/original-leader-mark-stone-stands-043248904.html",
-"summary": "When the Vegas Golden Knights acquired Mark Stone from the Ottawa Senators on the 2019 NHL Trade Deadline, they knew the then-26-year-old would make an immediate impact. And they were right; Stone went on to lead the Golden Knights in scoring that postseason. However, that was only the beginning of his impact on the…",
-"image": "https://s.yimg.com/lo/mysterio/api/552a68a3870121d97be607dc0fb2c533f42d691d38c978685ec83db043fd4f33/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_las_vegas_golden_knights_articles_813%2Fb4e8a4e7d167a3566d14293bcd544807.jpg",
-"published": "2026-11-20T04:32:48Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"vgk"
-],
-"img_tried": true
-},
-{
-"id": "50c2f2a400da",
-"league": "nhl",
-"source": "Yahoo Sports",
-"title": "Hutson strikes twice late, including for the OT winner, as Canadiens beat Hurricanes",
-"url": "https://sports.yahoo.com/articles/hutson-strikes-twice-including-ot-043236515.html",
-"summary": "(AP) — Lane Hutson scored twice in the final 5-plus minutes, including the finish on a perfect give-and-go feed from Nick Suzuki in the first minute of overtime, to help the Montreal Canadiens rally past the Carolina Hurricanes 2-1 on Thursday night.The reigning Stanley Cup champion Hurricanes led this rematch of last…",
-"image": null,
-"published": "2026-11-20T04:32:36Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"car",
-"mon"
-],
-"img_tried": true
-},
-{
-"id": "0f8bb1c9e58f",
-"league": "nhl",
-"source": "NHL.com",
-"title": "Kings win in shootout, hand Leafs 8th straight loss",
-"url": "https://www.nhl.com/news/los-angeles-kings-toronto-maple-leafs-game-recap-november-19-2026",
-"summary": "",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_png/v1795144388/prd/t9prpynrczwiamjhpvsd.png",
-"published": "2026-11-20T04:32:00Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"la",
-"tor"
-]
-},
-{
-"id": "a5d629deb3b0",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Kayshon Boutte injures hip against Colts",
-"url": "https://sports.yahoo.com/articles/kayshon-boutte-injures-hip-against-043133193.html",
-"summary": "Houston Texans WR Kayshon Boutte unable to return against Indianapolis",
-"image": "https://s.yimg.com/lo/mysterio/api/13f758d15339563f7c7e04d6f4f45d1aea86c64a2518c226ef2ba41ce7c269ac/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Ffb2be9d1d3a89c174717e67fc578cc51.jpg",
-"published": "2026-11-20T04:31:33Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"ind"
-],
-"img_tried": true
-},
-{
-"id": "e4e6b264fb4b",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Colts surrender 26 unanswered points as Daniel Jones benched in blowout road loss to Texans",
-"url": "https://sports.yahoo.com/articles/colts-surrender-26-unanswered-points-043022661.html",
-"summary": "Houston, the problem here is the Indianapolis Colts offense is broken and has not reached the end zone in 17 consecutive drives.",
-"image": "https://s.yimg.com/lo/mysterio/api/c500b4ef55ea52aa3dcbdf874d136564e1acb1c8b97653927ce75f9aca1f13c6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F26e2f124caf52ff0affab52aaed33418.jpg",
-"published": "2026-11-20T04:30:22Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"hou",
-"ind"
-],
-"img_tried": true
-},
-{
-"id": "5cfe047b9574",
-"league": "nhl",
-"source": "NHL.com",
-"title": "Morrissey's OT goal lifts Jets past Islanders",
-"url": "https://www.nhl.com/news/new-york-islanders-winnipeg-jets-game-recap-november-19-2026",
-"summary": "",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_auto/prd/sojhc2huasp2t7qlubbs.jpg",
-"published": "2026-11-20T04:25:00Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"nyi",
-"wpg"
-]
-},
-{
-"id": "d20730807dd7",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "C.J. Stroud, Texans take care of business vs. cratering Colts: TNF winners, losers",
-"url": "https://sports.yahoo.com/articles/c-j-stroud-texans-care-042318694.html",
-"summary": "The Texans did what they needed to do Thursday night against the division-rival Colts. Here are the winners and losers of \"TNF.\"",
-"image": "https://s.yimg.com/lo/mysterio/api/9b11529943f55cd18b63eab2e9bc7a3453e2877031ab8cd0b04149eae1d345e7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fea0c52216e5e4c22a81b5a87286cd1ca.jpg",
-"published": "2026-11-20T04:23:18Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"hou",
-"ind"
-],
-"img_tried": true
-},
-{
-"id": "dfd2d074c178",
-"league": "nhl",
-"source": "NHL.com",
-"title": "Snuggerud scores 2, Thomas has 3 assists in Blues win",
-"url": "https://www.nhl.com/news/st-louis-blues-pittsburgh-penguins-game-recap-november-19-2026",
-"summary": "",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_auto/v1795143350/prd/es3lgvt7kknexcb6x0ie.jpg",
-"published": "2026-11-20T04:19:00Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"stl"
-]
-},
-{
-"id": "d36e35f311d7",
-"league": "nhl",
-"source": "NHL.com",
-"title": "Flyers rally from down 3, stun Senators in overtime",
-"url": "https://www.nhl.com/news/philadelphia-flyers-ottawa-senators-game-recap-november-19-2026",
-"summary": "",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_png/v1795143949/prd/m4wqg3fy3ab67nwwf45q.png",
-"published": "2026-11-20T04:18:00Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"ott",
-"phi"
-]
-},
-{
-"id": "c3ba01c2fff6",
-"league": "nhl",
-"source": "NHL.com",
-"title": "Rory McIlroy cheers on Maple Leafs, reads starting lineup in locker room",
-"url": "https://www.nhl.com/news/topic/short-shifts/rory-mcilroy-attends-toronto-maple-leafs-game",
-"summary": "",
-"image": "https://media.d3.nhle.com/image/private/t_ratio1_1-size05/f_auto/prd/j7g14w12snwlfhz81mfl.jpg",
-"published": "2026-11-20T04:18:00Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"tor"
-]
-},
-{
-"id": "66b50c7c4a6e",
-"league": "nhl",
-"source": "Yahoo Sports",
-"title": "Kirill Kaprizov, Quinn Hughes extend point streaks to 13 games in Wild's 4-1 win over the Flames",
-"url": "https://sports.yahoo.com/articles/kirill-kaprizov-quinn-hughes-extend-041717069.html",
-"summary": "CALGARY, Alberta (AP) — Kirill Kaprizov and Quinn Hughes extended their point streaks to 13 games to lead the Minnesota Wild to a 4-1 victory over the Calgary Flames on Thursday night.Kaprizov and Matt Boldy each had a goal and two assists, while Hughes and Joel Eriksson Ek both had a goal and an assist for Minnesota…",
-"image": "https://s.yimg.com/lo/mysterio/api/9bc7e60f9177422e1b45cf8da8d562986bc9347c0d6f49e482d580a8a6507e7a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Fd4b074e0c225c33de77596f8652207ce.jpg",
-"published": "2026-11-20T04:17:17Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"cgy"
-],
-"img_tried": true
-},
-{
-"id": "35858d8f32e5",
-"league": "nba",
-"source": "Yahoo Sports",
-"title": "Preview: Jazz look to build scorching hot win streak in the desert",
-"url": "https://sports.yahoo.com/articles/preview-jazz-look-build-scorching-041438152.html",
-"summary": "How much faith can we put into this win streak?",
-"image": "https://s.yimg.com/lo/mysterio/api/1a3f2ed07ce68a47864d4d04e78037ac03b3fd811caa27a76f51e36a820da8f5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F406515ffbfe7c2e88cdbb12d3483f04d.jpg",
-"published": "2026-11-20T04:14:38Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"utah"
-],
-"img_tried": true
-},
-{
-"id": "1e03fb10f685",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Thursday Night Football: Texans beat up on Colts, 26-3",
-"url": "https://sports.yahoo.com/articles/thursday-night-football-texans-beat-041310062.html",
-"summary": "The Texans moved to 4-6 to keep their slim playoff hopes alive.",
-"image": "https://s.yimg.com/lo/mysterio/api/f21f206161cbf7c4b59f182f5748b64e3bb6dd78cdfd7a8884cf10255d9fddd8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2F223761cd589bf746661ff762fab9b93b.jpg",
-"published": "2026-11-20T04:13:10Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"hou",
-"ind"
-],
-"img_tried": true
-},
-{
-"id": "92ec17adce3d",
-"league": "nhl",
-"source": "Yahoo Sports",
-"title": "Kings rally from 3 down to beat skidding Maple Leafs 4-3 on Kempe's goal in shootout",
-"url": "https://sports.yahoo.com/articles/kings-rally-3-down-beat-040606365.html",
-"summary": "TORONTO (AP) — Adrian Kempe scored the only goal in a shootout and the Los Angeles Kings roared back from a three-goal deficit to beat Toronto 4-3 on Thursday night, handing the Maple Leafs their eighth straight defeat.Alex Turcotte, Alex Laferriere and Erik Haula scored in regulation for Los Angeles (7-11-2), which…",
-"image": "https://s.yimg.com/lo/mysterio/api/8057ab7ff90441acb061595126e4e0b0f605bb105ed586bd9b6083af86be6605/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F368dba9a751a88469a32d7b94fb5e63a.jpg",
-"published": "2026-11-20T04:06:06Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"la",
-"tor"
-],
-"img_tried": true
-},
-{
-"id": "db9a504804da",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Jeffery Simmons says knee injury won't keep him from playing",
-"url": "https://sports.yahoo.com/articles/jeffery-simmons-says-knee-injury-040556272.html",
-"summary": "Bears defensive tackle Jeffery Simmons emerged from the bye week that has had him limited in practice this week.",
-"image": "https://s.yimg.com/lo/mysterio/api/f9380962549c891bf39158fdbb4ce88c732e0f07ec0935d7eb367878c2ba5377/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2F74febeb9a5edc9c3230c7822e311a87c.jpg",
-"published": "2026-11-20T04:05:56Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"chi"
-],
-"img_tried": true
-},
-{
-"id": "e98063cb12f0",
-"league": "nba",
-"source": "Yahoo Sports",
-"title": "Damian Lillard scores season-high 33 points in first game vs. Bucks post-injury, leads Trail Blazers to win",
-"url": "https://sports.yahoo.com/nba/breaking-news/article/damian-lillard-scores-season-high-33-points-in-first-game-vs-bucks-post-injury-leads-trail-blazers-to-win-051011483.html",
-"summary": "Lillard's 33 points were a season high and his most since March 5, 2025.",
-"image": "https://s.yimg.com/lo/mysterio/api/a7d08b343da0862506f853623247f06ca6153c01b0008230544a683f18998cf4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F60ccf502-00a6-4acd-83a0-18e9c3a2bf9d",
-"published": "2026-11-20T04:05:23Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"mil",
-"por"
-],
-"img_tried": true
-},
-{
-"id": "05a3145ade19",
-"league": "mlb",
-"source": "Yahoo Sports",
-"title": "Player review: Victor Bericoto",
-"url": "https://sports.yahoo.com/articles/player-review-victor-bericoto-040000240.html",
-"summary": "A development success poised to have a Casey Schmitt-esque breakout in 2027 (if the season is ever played?)",
-"image": "https://s.yimg.com/lo/mysterio/api/9805e15ac89e728eda355cdc9db7082052c9a424efc6bf54927cf505ffcc4ec2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F274c257892d46498390a82cbef09b260.jpg",
-"published": "2026-11-20T04:00:00Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [],
-"img_tried": true
-},
-{
-"id": "eeac8b018c23",
-"league": "nba",
-"source": "Yahoo Sports",
-"title": "Rapid Recap: Trail Blazers 124, Bucks 114",
-"url": "https://sports.yahoo.com/articles/rapid-recap-trail-blazers-124-035525676.html",
-"summary": "So close, yet so far.",
-"image": "https://s.yimg.com/lo/mysterio/api/c7a7a97390b06028cb0869855c61973758ca416a63790935a8cdae0dfed1ec3a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fbe7469414baf212eb8d4b8b9ff402a52.jpg",
-"published": "2026-11-20T03:55:25Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"mil",
-"por"
-],
-"img_tried": true
-},
-{
-"id": "13ff943737d4",
-"league": "nba",
-"source": "Yahoo Sports",
-"title": "Russell Westbrook shows there’s no hard feelings in Los Angeles with heartfelt statement",
-"url": "https://sports.yahoo.com/articles/russell-westbrook-shows-no-hard-035500203.html",
-"summary": "Russell Westbrook spent four seasons in Los Angeles. In 2021, the nine-time All-Star joined the Lakers via a trade with the Wizards. After two seasons with the Purple and Gold,...",
-"image": "https://s.yimg.com/lo/mysterio/api/ea7018d63a07885125fd719c6545a3441622b5676c0512b86d8397530e9f53c3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2F0c68189d1518d5c896a984285d88fba8.jpg",
-"published": "2026-11-20T03:55:00Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"lal",
-"wsh"
-],
-"img_tried": true
-},
-{
-"id": "5541b16a072c",
-"league": "nba",
-"source": "Yahoo Sports",
-"title": "Knicks eke out lucky win in Minnesota after fourth-quarter collapse",
-"url": "https://sports.yahoo.com/articles/knicks-eke-lucky-win-minnesota-035218003.html",
-"summary": "Sometimes, it pays to be lucky.",
-"image": "https://s.yimg.com/lo/mysterio/api/b585e714680332d615a3eb37f2a4bab67535c213b69e575cfb26d5006a1a9c9c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2F01bf334e856cf637b8e31e1feaf46348.jpg",
-"published": "2026-11-20T03:52:18Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"min",
-"ny"
-],
-"img_tried": true
-},
-{
-"id": "f6618da80b2b",
-"league": "nhl",
-"source": "Yahoo Sports",
-"title": "Blue Jackets end 5-game skid with 4-2 win over Blackhawks",
-"url": "https://sports.yahoo.com/articles/blue-jackets-end-5-game-035136738.html",
-"summary": "CHICAGO (AP) — Zach Werenski scored and added an assist, Kent Johnson, Matthew Knies and Adam Fantilli also scored, and the Columbus Blue Jackets beat the Chicago Blackhawks 4-2 on Thursday night.The Blue Jackets snapped a five-game losing streak with the victory, only their second on the road this season and just…",
-"image": "https://s.yimg.com/lo/mysterio/api/b69aa0f888abb0e785530d6d98ddf7fc531fb787ea542f3ba16d12e560368dae/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F52f6f9a006b9995c9b0b7576a860810f.jpg",
-"published": "2026-11-20T03:51:36Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"chi",
-"cbj"
-],
-"img_tried": true
-},
-{
-"id": "2f11516de9a6",
-"league": "nhl",
-"source": "Yahoo Sports",
-"title": "Travis Konecny scores in OT to cap Flyers' rally from 3 goals down to beat Senators 6-5",
-"url": "https://sports.yahoo.com/articles/travis-konecny-scores-ot-cap-034905338.html",
-"summary": "OTTAWA, Ontario (AP) — Travis Konecny scored 39 seconds into overtime to cap a four-point night, and the Philadelphia Flyers rallied from a 5-2 deficit to beat the Ottawa Senators 6-5 on Thursday night.Cam York had two goals, and Owen Tippett, Tyson Foerster and Jamie Drysdale also scored for the Flyers, who have won…",
-"image": "https://s.yimg.com/lo/mysterio/api/d243709bd3a3b1ed1d671cddcc58d233053c670d26d9e6559f1309b2f4bab4fd/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Fc33efcf735783356556f98a4b615c3a7.jpg",
-"published": "2026-11-20T03:49:05Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"ott",
-"phi"
-],
-"img_tried": true
-},
-{
-"id": "85884916ccda",
-"league": "nba",
-"source": "Yahoo Sports",
-"title": "Warriors finish winless road trip with lopsided loss to Grizzlies",
-"url": "https://sports.yahoo.com/articles/warriors-finish-winless-road-trip-034124848.html",
-"summary": "An 0-5 trip to the south.",
-"image": "https://s.yimg.com/lo/mysterio/api/6e66b5251ea25b3f95cfbef5f19b5a0476501a7e4e94f7b7705e3de232f16d47/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F0d7dab426498ab5af2707a317b6f4e94.jpg",
-"published": "2026-11-20T03:41:24Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"gs",
-"mem"
-],
-"img_tried": true
-},
-{
-"id": "45b94ed8611e",
-"league": "nba",
-"source": "Yahoo Sports",
-"title": "San Antonio vs. Los Angeles, Final Score: Spurs outlast Clippers in 124-112 win",
-"url": "https://sports.yahoo.com/articles/san-antonio-vs-los-angeles-034123126.html",
-"summary": "As they have done all season, the Spurs took care of business against a lesser opponent.",
-"image": "https://s.yimg.com/lo/mysterio/api/d3087c3bb0977411fa244ee8607a842c6cda3784eb6586a7445fc3b0682753d3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fd54a9985c1ca249e7979cb1de0e0487d.jpg",
-"published": "2026-11-20T03:41:23Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"lac",
-"sa"
-],
-"img_tried": true
-},
-{
-"id": "0a3b68950a41",
-"league": "nhl",
-"source": "Yahoo Sports",
-"title": "Connor McDavid point streak ends as Lightning shut down Oilers star",
-"url": "https://sports.yahoo.com/articles/connor-mcdavid-point-streak-ends-033458039.html",
-"summary": "Connor McDavid failed to record a point for the first time this season as the Oilers lost to the Lightning.",
-"image": "https://s.yimg.com/lo/mysterio/api/3f8123e4f8ad5c006adfd6dc20ee7b6100d59fab5ac0792c9313ea023f9029cf/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fdc254d9e8b71bf02cf1fa559d704bc08.jpg",
-"published": "2026-11-20T03:34:58Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"edm",
-"tb"
-],
-"img_tried": true
-},
-{
-"id": "a118c7ed2ab7",
-"league": "nhl",
-"source": "Yahoo Sports",
-"title": "Blackhawks Can't Warm To Task Of Beating A Fellow Lottery Team, Lose 4-2 To Blue Jackets",
-"url": "https://sports.yahoo.com/articles/blackhawks-cant-warm-task-beating-033340751.html",
-"summary": "The Chicago Blackhawks were defeated by the Columbus Blue Jackets at the United Center on Thursday night.",
-"image": "https://s.yimg.com/lo/mysterio/api/d97e8a28bbbf4d52db63335deb36c1a1762ef5399cf251e87dfe89b49687f595/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_chicago_blackhawks_articles_966%2Ff7a90dc6fec22f3728750d35f8140914.jpg",
-"published": "2026-11-20T03:33:40Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"chi",
-"cbj"
-],
-"img_tried": true
-},
-{
-"id": "a95de7be32d6",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "NFL playoff picture Week 11: Texans mounting late wild-card charge?",
-"url": "https://sports.yahoo.com/articles/nfl-playoff-picture-week-11-033117567.html",
-"summary": "Where the projected NFL playoff picture stands with Week 11 underway.",
-"image": "https://s.yimg.com/lo/mysterio/api/b9eab915a37c1ef7aee566c12ee6777e103bad6c75811733aae5e403a42ff5db/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fbf3645159a98de9e6a8fd42250e4b323.jpg",
-"published": "2026-11-20T03:31:17Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"hou"
-],
-"img_tried": true
-},
-{
-"id": "0a47acebf094",
-"league": "nhl",
-"source": "Yahoo Sports",
-"title": "Instant Analysis: Blues Start Slow, Steamroll Into Game In Thwarting Penguins, 5-2, For Fourth Win In Past Five",
-"url": "https://sports.yahoo.com/articles/instant-analysis-blues-start-slow-032722899.html",
-"summary": "Turnover-prone first period found visitors behind before making adjustments, using power-play momentum in second, offensive zone time to create scoring chances; 22 shots in period a season high; Snuggerud, Holloway each net two; Hofer atones for worst game in career in same building with great game",
-"image": "https://s.yimg.com/lo/mysterio/api/2d670f2775a5ce5e0008cf21ab699a04a474f76072e77f4203d0da7a60319571/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_st_louis_blues_articles_393%2Fb3b5a06b5a58f428acd1e8d8c182aabc.jpg",
-"published": "2026-11-20T03:27:22Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"pit",
-"stl"
-],
-"img_tried": true
-},
-{
-"id": "362f36e998d3",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Buccaneers at Lions: Thursday injury report for Week 11",
-"url": "https://sports.yahoo.com/articles/buccaneers-lions-thursday-injury-report-032001150.html",
-"summary": "The Tampa Bay Buccaneers received some encouraging news Thursday as they continued preparations for their Week 11 matchup against the Detroit Lions. After missing Wednesday’s practice, quarterback Baker Mayfield (foot/right thumb) returned to the practice field Thursday as a limited participant. It’s a positive…",
-"image": "https://s.yimg.com/lo/mysterio/api/6c1ce9ac486d9428df8fd3e95b9bf2d80a785c6d0444599b1a1d448703850484/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F84abc1acd287c77904073e913c5f1cb0.jpg",
-"published": "2026-11-20T03:20:01Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"det",
-"tb"
-],
-"img_tried": true
-},
-{
-"id": "f25eb90ceece",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Chris Braswell carted off against Indy",
-"url": "https://sports.yahoo.com/articles/chris-braswell-carted-off-against-031759000.html",
-"summary": "Houston Texans DE Chris Braswell suffers knee injury in Week 11",
-"image": "https://s.yimg.com/lo/mysterio/api/18da3e665d96b546293d7ad74b2795d0428cb0ab928f21cadf2a112676ee626d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fddbeaeb11207e0daaf9f8cb67675ec0a.jpg",
-"published": "2026-11-20T03:17:59Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"hou"
-],
-"img_tried": true
-},
-{
-"id": "40d23cb7cbfc",
-"league": "nhl",
-"source": "Yahoo Sports",
-"title": "Snuggerud and Holloway both score twice for Blues in 5-2 win over slumping Penguins",
-"url": "https://sports.yahoo.com/articles/snuggerud-holloway-both-score-twice-031724153.html",
-"summary": "PITTSBURGH (AP) — Jimmy Snuggerud and Dylan Holloway each scored twice as the St. Louis Blues beat the slumping Pittsburgh Penguins 5-2 on Thursday night.",
-"image": "https://s.yimg.com/lo/mysterio/api/e9ac05119274ab8c9fa9971bc215490874b799e88aca0b2f4e4ff097ebe3df65/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F08b1b5cd197575995e8fe7fa1946f215.jpg",
-"published": "2026-11-20T03:17:24Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"pit",
-"stl"
-],
-"img_tried": true
-},
-{
-"id": "9198b4c5b384",
-"league": "nba",
-"source": "Yahoo Sports",
-"title": "Lakers vs. Kings Preview: Time to start another winning streak",
-"url": "https://sports.yahoo.com/articles/lakers-vs-kings-preview-time-031508253.html",
-"summary": "The Lakers look to improve their standing in the NBA Cup when they take on the Kings on Friday.",
-"image": "https://s.yimg.com/lo/mysterio/api/b7d7c251ec386904000428dc2364545923c68984cba28769a034b4c40245557e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Ff5cbf6924a35a2e5c80171fc44e54d75.jpg",
-"published": "2026-11-20T03:15:08Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"lal",
-"sac"
-],
-"img_tried": true
-},
-{
-"id": "7c918fb8abd0",
-"league": "nhl",
-"source": "Yahoo Sports",
-"title": "Josh Morrissey scores in OT to lift Jets to 4-3 win over Islanders",
-"url": "https://sports.yahoo.com/articles/josh-morrissey-scores-ot-lift-031045421.html",
-"summary": "WINNIPEG, Manitoba (AP) — Josh Morrissey scored his first goal of the season with 3:02 left in overtime to lift the Winnipeg Jets to a 4-3 victory over the New York Islanders on Thursday night.Kyle Connor scored his team-leading 18th goal and had an assist, and Morgan Barron and Cole Perfetti also scored for Winnipeg,…",
-"image": "https://s.yimg.com/lo/mysterio/api/876ffabec64118665752175fb648b1b75cbb8e51fc9f8e7b059455a0a261a18b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F0992e6e5a5cdfc9e195ae32ec80a737c.jpg",
-"published": "2026-11-20T03:10:45Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"nyi",
-"wpg"
-],
-"img_tried": true
-},
-{
-"id": "57314b019555",
-"league": "ufc",
-"source": "Yahoo Sports",
-"title": "Opinion: Why Aljamain Sterling could deserve UFC title shot over Jean Silva",
-"url": "https://sports.yahoo.com/articles/opinion-why-aljamain-sterling-could-030835889.html",
-"summary": "A closer look at UFC Qatar reveals a bout with major title implications, writes Dayne Fox.",
-"image": "https://s.yimg.com/lo/mysterio/api/978f6623f7c31aef812c7844521763bc2661c0a65e20d958cf30f06bcf7d4b95/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsherdog_sports_556%2F03ba70b19e5e0f02c211ef6ed8e8eaf7.jpg_up.jpg",
-"published": "2026-11-20T03:08:35Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"featherweight"
-],
-"img_tried": true
-},
-{
-"id": "37df4f6c64f2",
-"league": "mlb",
-"source": "Yahoo Sports",
-"title": "Mets sign southpaw Darwinzon Hernandez to three-year deal after stint in Japan",
-"url": "https://sports.yahoo.com/articles/mets-sign-southpaw-darwinzon-hernandez-030647489.html",
-"summary": "The Mets have signed Darwinzon Hernández to a three-year, $12 million deal, The Post’s Joel Sherman confirmed.",
-"image": "https://s.yimg.com/lo/mysterio/api/44d551c8cf4430a71ea0aa0ecddf79558930c0e6179cafb5dfcd995a15f828b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2F66d4f11881d61179e6e9a65f3dadfd60.jpg",
-"published": "2026-11-20T03:06:47Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"nym"
-],
-"img_tried": true
-},
-{
-"id": "1bdba91832e0",
-"league": "nhl",
-"source": "Yahoo Sports",
-"title": "Islanders look far from best in overtime loss to Jets that slipped from grasp",
-"url": "https://sports.yahoo.com/articles/islanders-look-far-best-overtime-030638953.html",
-"summary": "Winning usually determines what most people see in a Rorschach test of a performance like what the Islanders put forward Thursday night.",
-"image": "https://s.yimg.com/lo/mysterio/api/aa3bd3e727a32d967089f7788acc557c508bcae755a0090d639df4dd465f94e0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2F3b9a6a00e4b53d4f29cc723904e5f3c6.jpg",
-"published": "2026-11-20T03:06:38Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"nyi",
-"wpg"
-],
-"img_tried": true
-},
-{
-"id": "19ff384f90a6",
-"league": "nhl",
-"source": "Yahoo Sports",
-"title": "Former Canadiens Defender Continues To Shine With New Team",
-"url": "https://sports.yahoo.com/articles/former-canadiens-defender-continues-shine-030301044.html",
-"summary": "This former Canadiens defenseman is having a very good season with his new team.",
-"image": null,
-"published": "2026-11-20T03:03:01Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"mon"
-]
-},
-{
-"id": "ad19a0a00001",
-"league": "nhl",
-"source": "Yahoo Sports",
-"title": "Brock Nelson Leads Avalanche to Shutout Victory Over Ducks",
-"url": "https://sports.yahoo.com/articles/live-takeaways-ducks-vs-avalanche-030158122.html",
-"summary": "Brock Nelson’s multi-goal surge and Scott Wedgewood’s stellar shutout propelled a shorthanded Colorado squad past Anaheim, proving the Avalanche depth can dominate even without their superstar pillars.",
-"image": null,
-"published": "2026-11-20T03:01:58Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"anh",
-"col"
-]
-},
-{
-"id": "2a5b7a74716e",
-"league": "nhl",
-"source": "Yahoo Sports",
-"title": "Hutson strikes twice late, including for the OT winner, as Canadiens beat Hurricanes 2-1",
-"url": "https://sports.yahoo.com/articles/hutson-strikes-twice-including-ot-030118186.html",
-"summary": "(AP) — Lane Hutson scored twice in the final 5-plus minutes, including the finish on a perfect give-and-go feed from Nick Suzuki in the first minute of overtime, to help the Montreal Canadiens rally past the Carolina Hurricanes 2-1 on Thursday night.The reigning Stanley Cup champion Hurricanes led this rematch of last…",
-"image": "https://s.yimg.com/lo/mysterio/api/c0a19d381392594d9618246769d069bbc2efb07a5fdea4b919fd6c9c8f92e8c1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F70686cfe3ee1f22ad5cd0bf574d4ed2a.jpg",
-"published": "2026-11-20T03:01:18Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"car",
-"mon"
-],
-"img_tried": true
-},
-{
-"id": "ed3365f95d9b",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Lions' Aidan Hutchinson says his jumping celebration days are over after torn ACL: 'That's the last time I go airborne'",
-"url": "https://sports.yahoo.com/nfl/article/lions-aidan-hutchinson-says-his-jumping-celebration-days-are-over-after-torn-acl-thats-the-last-time-i-go-airborne-025843386.html",
-"summary": "Hutchinson suffered the torn ACL while jumping up to celebrate sacking Patriots QB Drake Maye in Detroit's 35-10 win.",
-"image": "https://s.yimg.com/lo/mysterio/api/bdb2de9945ab19fc6bd3adca8fc49a676f22e6f9e17d12f6aecbbb2828e8bec3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F77403a07-819c-4fd5-8300-8b8e1f197f18",
-"published": "2026-11-20T02:58:43Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"det"
-],
-"img_tried": true
-},
-{
-"id": "8ab8255ddf9a",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Thursday Night Football: C.J. Stroud, Texans lead Colts 17-3 at halftime",
-"url": "https://sports.yahoo.com/articles/thursday-night-football-c-j-025453046.html",
-"summary": "Stroud threw two touchdown passes in the first half.",
-"image": "https://s.yimg.com/lo/mysterio/api/6abe0836560c8cb391632d88ff0e4b53ba7d50f14f9fab66f97cfacd308c7f6f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2F6eb670c9f63bbb60e65069559825bb41.jpg",
-"published": "2026-11-20T02:54:53Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"hou",
-"ind"
-],
-"img_tried": true
-},
-{
-"id": "3c942cc3d6b6",
-"league": "mlb",
-"source": "Yahoo Sports",
-"title": "Mets sign reliever Darwinzon Hernandez to three-year, $12 million deal",
-"url": "https://sports.yahoo.com/articles/mets-sign-reliever-darwinzon-hernandez-025254465.html",
-"summary": "The 30-year-old lefty spent the last four seasons in Japan.",
-"image": "https://s.yimg.com/lo/mysterio/api/9ead951ebcc84f42c0af520077b590e79607c984e310564d4ed46de69061f71b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F8f85ac86201a336ea720b397a3d17226.jpg",
-"published": "2026-11-20T02:52:54Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"nym"
-],
-"img_tried": true
-},
-{
-"id": "ec7f47437bd7",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Eagles Injury Report: DeVonta Smith on track to play against Steelers",
-"url": "https://sports.yahoo.com/articles/eagles-injury-report-devonta-smith-025145076.html",
-"summary": "Thursday news and updates.",
-"image": "https://s.yimg.com/lo/mysterio/api/9d6df360bb97f78ddbf210f2934f6b1f0ce74e86a33fa5f27ff6026252614fd9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F34e8d66c05a12f6a358f542384fea3fd.jpg",
-"published": "2026-11-20T02:51:45Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"phi",
-"pit"
-],
-"img_tried": true
-},
-{
-"id": "6aae4dadc73c",
-"league": "soccer",
-"source": "Yahoo Sports",
-"title": "💪Gago celebrates great news at la U ahead of O’Higgins clash",
-"url": "https://sports.yahoo.com/articles/gago-celebrates-great-news-la-025000836.html",
-"summary": "As the Chilean league enters its decisive stretch, Argentine coach Fernando Gago received some very positive news ahead of Universidad de Chile’s crucial clash with O’Higgins of Rancagua, the firs...",
-"image": "https://s.yimg.com/lo/mysterio/api/9a381b752155ffb77be6ed9645a24bf01f09515ffd6163c4bb5c86c37f5ee591/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fonefootball_articles_802%2Fbd2ff687e1202d309378a072ea8fdd49.jpg_up.jpg",
-"published": "2026-11-20T02:50:00Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [],
-"img_tried": true
-},
-{
-"id": "1523b4336810",
-"league": "mlb",
-"source": "Yahoo Sports",
-"title": "Rockies acquire pitchers Luis Castillo and Davis Martin in trade with the White Sox",
-"url": "https://sports.yahoo.com/articles/rockies-acquire-pitchers-luis-castillo-024939175.html",
-"summary": "The White Sox sent Luis Castillo and Davis Martin to the Colorado Rockies for lefty Sean Sullivan and minor-league catcher Douglas Veliz.",
-"image": "https://s.yimg.com/lo/mysterio/api/57bb9569029e4ffe2177bff1d8440abe79d91b604216e11d5c758dd883182082/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnbcsports.com%2F95851301031b9c3ef9909d690ff43c1d.jpg",
-"published": "2026-11-20T02:49:39Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"chw",
-"col"
-],
-"img_tried": true
-},
-{
-"id": "20b359db174b",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Brock Purdy’s MVP chances could disappear sooner than you think",
-"url": "https://sports.yahoo.com/articles/brock-purdy-mvp-chances-could-024742070.html",
-"summary": "49ers quarterback Brock Purdy has made a strong case for winning the NFL’s Most Valuable Player award. But Purdy’s chances of staying in the conversation hinge on how well he...",
-"image": "https://s.yimg.com/lo/mysterio/api/983e704c5222003b4404656df3d7d79b26cc379b8e61ce170a9a64ae4833c81a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2F3c7da4f8c60834dbb6b5e50d0fe6df9e.jpg",
-"published": "2026-11-20T02:47:42Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"sf"
-],
-"img_tried": true
-},
-{
-"id": "a16709918b82",
-"league": "nhl",
-"source": "Yahoo Sports",
-"title": "Penguins/Blues Recap: Poor second period dooms Pens in 5-2 loss",
-"url": "https://sports.yahoo.com/articles/penguins-blues-recap-poor-second-024454109.html",
-"summary": "Pregame Nick Robertson is unavailable with an undisclosed lower-body injury, Justin Brazeau jumps in the spot Robertson practiced in yesterday on the fourth line. As expected, Trevor van Riemsdyk is in the lineup for the first time in almost six weeks. Arturs Silovs starts in goal. St. Louis comes to the ‘Burgh with…",
-"image": "https://s.yimg.com/lo/mysterio/api/90557d9d4dfb03aa92bf2a9dec69c46b248ec57030deae53c92227a07e998157/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Ff94660dd222cbf04c109cfa9802d7088.jpg",
-"published": "2026-11-20T02:44:54Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"pit",
-"stl"
-],
-"img_tried": true
-},
-{
-"id": "c4701709bdbf",
-"league": "nhl",
-"source": "Yahoo Sports",
-"title": "Islanders Fall 4-3 To Jets In Overtime, Lose Ryan Pulock Again With An Injury",
-"url": "https://sports.yahoo.com/articles/islanders-fall-4-3-jets-024219091.html",
-"summary": "Anthony Duclair stayed hot and the offense surged, but another setback for Ryan Pulock left New York’s blue line vulnerable during a hard-fought battle in Winnipeg.",
-"image": null,
-"published": "2026-11-20T02:42:19Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"nyi",
-"wpg"
-]
-},
-{
-"id": "29b1da86e3bf",
-"league": "soccer",
-"source": "Yahoo Sports",
-"title": "Fluminense beat São Paulo, on brink of Libertadores group stage 🎥",
-"url": "https://sports.yahoo.com/articles/fluminense-beat-o-paulo-close-022700138.html",
-"summary": "Fluminense beat São Paulo in the final game of Matchday 35 of the Brasileirão on Thursday (19).The clash between the two Tricolor sides was decided by a stunning first-half goal from Hércules.The r...",
-"image": "https://s.yimg.com/lo/mysterio/api/c6b2b4a27f8508618d8e8a38ff04a7f5d0236023e09a850cacc770862e8a1e5e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fonefootball_articles_802%2F4aa5f06652186bdedc68c770a2524d3d.jpg_up.jpg",
-"published": "2026-11-20T02:27:00Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [],
-"img_tried": true
-},
-{
-"id": "587fc0ffc4b5",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "C.J. Stroud's second TD gives Texans 14-3 lead",
-"url": "https://sports.yahoo.com/articles/c-j-strouds-second-td-021727683.html",
-"summary": "The Texans took advantage of Kamari Lassiter's interception of Daniel Jones, driving 85 yards in 12 plays for their second touchdown.",
-"image": "https://s.yimg.com/lo/mysterio/api/024270ca54f05bf74de035306fc3364f81c79a322424e7b55c9e4a6eae0c1541/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2Ff4d72c43792d170c5b38d1aba9de0a80.jpg",
-"published": "2026-11-20T02:17:27Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"hou"
-],
-"img_tried": true
-},
-{
-"id": "3a40643c21f3",
-"league": "mlb",
-"source": "Yahoo Sports",
-"title": "Rockies acquire pair of pitchers in major trade with White Sox",
-"url": "https://sports.yahoo.com/articles/rockies-acquire-pair-pitchers-major-021506662.html",
-"summary": "The Rockies acquired pitchers Luis Castillo and Davis Martin from the White Sox for rookie LHP Sean Sullivan and prospect Douglas Veliz.",
-"image": "https://s.yimg.com/lo/mysterio/api/15f342ce651047f17d80a9181d57b6ddc718e2aaa0641d8052fbcc568fb08c4a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2Fa666d11d4db322aab7dc810f4b865153.jpg",
-"published": "2026-11-20T02:15:06Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"chw",
-"col"
-],
-"img_tried": true
-},
-{
-"id": "db201ee56d04",
-"league": "nfl",
-"source": "CBS Sports",
-"title": "Bengals duo could break NFL record that has stood for 31 years: Ja'Marr Chase and Tee Higgins on historic pace",
-"url": "https://www.cbssports.com/nfl/news/bengals-duo-could-break-nfl-record-jamarr-chase-tee-higgins-historic-pace/",
-"summary": "Ja'Marr Chase and Tee Higgins could make NFL history for the red hot Bengals",
-"image": "https://sportshub.cbsistatic.com/i/2026/11/20/cd4b0c43-af4e-4c39-b844-1e2c8b759cf2/bengalsduo.jpg",
-"published": "2026-11-20T02:07:10Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"cin"
-]
-},
-{
-"id": "1c013bbf6ccb",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "C.J. Stroud connects with Nico Collins to give Texans 7-3 lead",
-"url": "https://sports.yahoo.com/articles/c-j-stroud-connects-nico-020230117.html",
-"summary": "The Texans were outplayed for most of the first quarter, but they have a 7-3 lead.",
-"image": "https://s.yimg.com/lo/mysterio/api/e966a569ad6048132c1bc50dee087b396cba53bb0cfde57ab97c29fc49b42041/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2F1eb512fbca040436e66e2679e7a64f95.jpg",
-"published": "2026-11-20T02:02:30Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"hou"
-],
-"img_tried": true
-},
-{
-"id": "1d5e9bfecf53",
-"league": "ufc",
-"source": "Yahoo Sports",
-"title": "MMA Junkie Radio #3721: Jones-Hokit beef, UFC Qatar preview, more",
-"url": "https://sports.yahoo.com/articles/mma-junkie-radio-3721-jones-020047580.html",
-"summary": "Check out the latest episode of MMA Junkie Radio with \"Gorgeous\" George and \"Goze.\"",
-"image": "https://s.yimg.com/lo/mysterio/api/48c1b8f379bc2a75e614022c732afc95c7a98d6be6c3ce4fd13519b85d4ab923/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmma_junkie_usa_today_articles_344%2Fc489f58de63c06f0c9a1281dd19b0488.jpg",
-"published": "2026-11-20T02:00:47Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"heavyweight"
-],
-"img_tried": true
-},
-{
-"id": "bf68f9b6f930",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "There are worse backup plans than Beaux Limmer",
-"url": "https://sports.yahoo.com/articles/worse-backup-plans-beaux-limmer-020000209.html",
-"summary": "Coleman Shelton injured for Rams. Beaux Limmer returns to the starting lineup.",
-"image": "https://s.yimg.com/lo/mysterio/api/1c8f731ed1c2d43f99fb4c55ea5e905dc26b95c1c6ab725452986dec9644ef0a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F25e52651412d2fb074a29f1082297022.jpg",
-"published": "2026-11-20T02:00:00Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"lar"
-],
-"img_tried": true
-},
-{
-"id": "8a97a13abec6",
-"league": "nba",
-"source": "Yahoo Sports",
-"title": "NBA Trade Rumors: Is a potential trade target emerging for Utah?",
-"url": "https://sports.yahoo.com/articles/nba-trade-rumors-potential-trade-015127297.html",
-"summary": "A new batch of NBA trade rumors are coming",
-"image": null,
-"published": "2026-11-20T01:51:27Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"utah"
-]
-},
-{
-"id": "6698a2abcf2c",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Another full practice for Jaylen Waddle",
-"url": "https://sports.yahoo.com/articles/another-full-practice-jaylen-waddle-014146226.html",
-"summary": "Denver Broncos WR Jaylen Waddle fully participates Thursday",
-"image": "https://s.yimg.com/lo/mysterio/api/4c5c658841783adb21fa8f0e9e41586757d1d881a8cc86a41f431ab93d9376e7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fbc9e2079dd277f3548a5019989364226.jpg",
-"published": "2026-11-20T01:41:46Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"den"
-],
-"img_tried": true
-},
-{
-"id": "a0a000892038",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Chris Braswell injury update: Texans player carted off after being hurt on opening kickoff",
-"url": "https://sports.yahoo.com/articles/chris-braswell-injury-texans-player-013641757.html",
-"summary": "Chris Braswell suffered a serious injury on the first play of the Houston Texans vs. Indianapolis Colts game.",
-"image": "https://s.yimg.com/lo/mysterio/api/35f18b3290bfd28088deb589b57bed89d647af35fc87532d3773595c1fd2cee3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fe7cd2ae489ef993248660243c10a2c44.jpg",
-"published": "2026-11-20T01:36:41Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"hou"
-],
-"img_tried": true
-},
-{
-"id": "1862537eb3cf",
-"league": "mlb",
-"source": "Yahoo Sports",
-"title": "Dodgers feed 1,500 Los Angeles families with Thanksgiving meals in community outreach event",
-"url": "https://sports.yahoo.com/articles/dodgers-feed-1-500-los-013502483.html",
-"summary": "The Dodgers are giving back to the community this holiday season. On Thursday, the team hosted its annual Thanksgiving turkey giveaway at Dodger Stadium. The Dodgers, in partnership with Los...",
-"image": "https://s.yimg.com/lo/mysterio/api/447afe76a46bea3b149813ba0b752e8c31bb113864f801c659275c2bb17602a6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2F2f9c6fc475045162a28352b3dc79b642.jpg",
-"published": "2026-11-20T01:35:02Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"lad"
-],
-"img_tried": true
-},
-{
-"id": "98d036fc71b3",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Jets offensive coordinator Frank Reich takes blame for ugly touchdown drought",
-"url": "https://sports.yahoo.com/articles/jets-offensive-coordinator-frank-reich-013412669.html",
-"summary": "It has been a long nine quarters for the Jets offense, which hasn’t scored a touchdown since the Nov. 1 loss to the Raiders in Las Vegas.",
-"image": "https://s.yimg.com/lo/mysterio/api/c2f58a1184265641585ee906f4d08e1e945f695045c751395e119f9f8752c944/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2F45bf5bdcba5f71f368a39005018149e0.jpg",
-"published": "2026-11-20T01:34:12Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"nyj"
-],
-"img_tried": true
-},
-{
-"id": "faf0442d05d6",
-"league": "soccer",
-"source": "Yahoo Sports",
-"title": "Relegation form? Inter's incredible miss causes a stir; watch 🎥",
-"url": "https://sports.yahoo.com/articles/relegation-form-inters-incredible-miss-013300653.html",
-"summary": "Inter were involved in an astonishing moment during Thursday's (19th) match against Vasco at São Januário.In the 78th minute, Alan Patrick came agonizingly close to equalizing, only to be denied by ...",
-"image": "https://s.yimg.com/lo/mysterio/api/f4612e155db14b8daabccd188bff72f46fa8564a5d04ac8434a1b54278368f06/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fonefootball_articles_802%2F8510e6584b1e6132aef460b1d429ccf4.jpg_up.jpg",
-"published": "2026-11-20T01:33:00Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [],
-"img_tried": true
-},
-{
-"id": "57de321699b6",
-"league": "nba",
-"source": "Yahoo Sports",
-"title": "Julius Randle rips Nets teammates for showing ‘no pride’ in embarrassing loss: ‘A lot of excuses’",
-"url": "https://sports.yahoo.com/articles/julius-randle-rips-nets-teammates-013219369.html",
-"summary": "Julius Randle slammed his Nets teammates for showing \"no pride\" after a 30-point loss to the Bulls dropped Brooklyn to a 3-11 record on the season.",
-"image": "https://s.yimg.com/lo/mysterio/api/e8d94ee592624a16aa765490fec85eb1ded1801dfdb139a903e70beedd61198b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2F2d9625a1753aa576f614dca564b425a5.jpg",
-"published": "2026-11-20T01:32:19Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"bkn"
-],
-"img_tried": true
-},
-{
-"id": "ab9fbba7dd69",
-"league": "ufc",
-"source": "Yahoo Sports",
-"title": "Mairon Santos confident he'll show Akbar Abdullaev the UFC is 'next level'",
-"url": "https://sports.yahoo.com/articles/mairon-santos-confident-hell-show-013033803.html",
-"summary": "Mairon Santos vs. Akbar Abdullaev is shaping up to be a hardcore fan's dream.",
-"image": "https://s.yimg.com/lo/mysterio/api/b1646802423b5d849602e6fa4e18af066121250e55014c61d07605b7524215b8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmma_junkie_usa_today_articles_344%2Fccfc95194a0281ba495766acf138c1ec.jpg",
-"published": "2026-11-20T01:30:33Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [],
-"img_tried": true
-},
-{
-"id": "2622cf34e1c6",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Texans DE Chris Braswell seriously injures leg on opening kickoff",
-"url": "https://sports.yahoo.com/articles/texans-chris-braswell-seriously-injures-012915553.html",
-"summary": "Texans defensive end Chris Braswell was seriously injured on the opening kickoff.",
-"image": "https://s.yimg.com/lo/mysterio/api/123fdbac43e04349c4bd889b3396fdd332a8666416b08fd9e66cb81042d11c22/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2F7fc6461c22e80ed60174589e4def7f2f.jpg",
-"published": "2026-11-20T01:29:15Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"hou"
-],
-"img_tried": true
-},
-{
-"id": "0f2a3e6b1dd5",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Limited practice for Dontayvion Wicks",
-"url": "https://sports.yahoo.com/articles/limited-practice-dontayvion-wicks-012806254.html",
-"summary": "Philadelphia Eagles WR Dontayvion Wicks limited at Thursday's practice",
-"image": "https://s.yimg.com/lo/mysterio/api/7e6b01cedc7fe552b15382c7efbd6da52da290c3177c9d1be687cc7882c883f1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F39f9cd18fd8aa3a9e74df81c4c317ee1.jpg",
-"published": "2026-11-20T01:28:06Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"phi"
-],
-"img_tried": true
-},
-{
-"id": "430bffe80258",
-"league": "nba",
-"source": "Yahoo Sports",
-"title": "NBA Trade Rumors: Jazz connected to superstar guard?",
-"url": "https://sports.yahoo.com/articles/nba-trade-rumors-jazz-connected-012552126.html",
-"summary": "The Utah Jazz are already in some NBA trade rumors",
-"image": null,
-"published": "2026-11-20T01:25:52Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"utah"
-]
-},
-{
-"id": "8695638208dc",
-"league": "nfl",
-"source": "ESPN",
-"title": "Behold the Beer Spear: Commanders unveil limited-edition vessel tied to new alternates",
-"url": "https://www.espn.com/nfl/story/_/id/50535323/washington-commanders-beer-spear",
-"summary": "The limited-edition collectible vessel can hold 16 ounces of beer, equipped with a gold spear at the end of it.",
-"image": null,
-"published": "2026-11-20T01:25:49Z",
-"collected": "2026-11-22T11:20:02Z",
-"teams": [
-"wsh"
-]
-},
-{
-"id": "bf879f35f959",
-"league": "mlb",
-"source": "CBS Sports",
-"title": "Luis Castillo trade grades: White Sox give up steady back-end starter to offload salary; Rockies get creative",
-"url": "https://www.cbssports.com/mlb/news/luis-castillo-trade-grades-white-sox-rockies/",
-"summary": "The White Sox traded for Castillo at the deadline and have now quickly moved on in a salary dump",
-"image": "https://sportshub.cbsistatic.com/i/2026/11/20/81578eb0-ddac-467f-b162-d4b634765bef/castillo-getty.png",
-"published": "2026-11-20T01:25:29Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"chw",
-"col"
-]
-},
-{
-"id": "b6b30c80fb5e",
-"league": "mlb",
-"source": "Yahoo Sports",
-"title": "Hyeseong Kim faces uncertain Dodgers future entering pivotal 2027 season",
-"url": "https://sports.yahoo.com/articles/hyeseong-kim-faces-uncertain-dodgers-012103282.html",
-"summary": "When it comes to Hyeseong Kim, the Dodgers still talk in terms of hope. That the versatile, glove-first infielder will eventually find a breakthrough with his swing. That, despite a...",
-"image": "https://s.yimg.com/lo/mysterio/api/f4edde70229dce6fbf81c0509d5144101d173736a57a6e3ff4c4a562b333538f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2F4727e3ea399c8f172d7af1288c3cd1ac.jpg",
-"published": "2026-11-20T01:21:03Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"lad"
-],
-"img_tried": true
-},
-{
-"id": "cbe20a0fa11e",
-"league": "nhl",
-"source": "NHL.com",
-"title": "McDavid, Draisaitl are works of art at Edmonton grocery",
-"url": "https://www.nhl.com/news/connor-mcdavid-leon-draisaitl-works-of-art-at-edmonton-grocery",
-"summary": "",
-"image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_png/prd/xoemhwqxyrzkjsxkvzm2.png",
-"published": "2026-11-20T01:19:37Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"edm"
-]
-},
-{
-"id": "9162061692b0",
-"league": "nba",
-"source": "Yahoo Sports",
-"title": "Karl-Anthony Towns is letting his Knicks play speak loudest in face of uncertainty",
-"url": "https://sports.yahoo.com/articles/karl-anthony-towns-letting-knicks-011937587.html",
-"summary": "In his own words, this should be an uncomfortable situation for Karl-Anthony Towns.",
-"image": "https://s.yimg.com/lo/mysterio/api/2383e4703a42a82f7e0b7af8daffd45b58322406b80bf407af958fab5a05eaab/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2Fd196a71fa2f0c97c44aa2b765fab1d77.jpg",
-"published": "2026-11-20T01:19:37Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"ny"
-],
-"img_tried": true
-},
-{
-"id": "22cceba21f90",
-"league": "mlb",
-"source": "Yahoo Sports",
-"title": "Rockies reportedly acquire pitchers Luis Castillo and Davis Martin from White Sox",
-"url": "https://sports.yahoo.com/articles/rockies-reportedly-acquire-pitchers-luis-011937040.html",
-"summary": "The Rox bring in two starting pitchers and take on salary to lower the prospect cost",
-"image": "https://s.yimg.com/lo/mysterio/api/34f8ca53e49d001a8eebd9e55551267c800e70e0f4a3eb937402b1c47f49a1ee/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fcdd6d0be67ec45ba5bb6570234d58dcb.jpg",
-"published": "2026-11-20T01:19:37Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"chw",
-"col"
-],
-"img_tried": true
-},
-{
-"id": "fa8861134dac",
-"league": "nba",
-"source": "Yahoo Sports",
-"title": "Preview: Wizards play Bulls on Friday",
-"url": "https://sports.yahoo.com/articles/preview-wizards-play-bulls-friday-011722317.html",
-"summary": "The Washington Wizards play the Chicago Bulls tomorrow night, the last weekend before Thanksgiving. Let’s get to it. Game Info When: Friday, November 20 at 8 p.m. ET How to watch: Monumental Sports Network, League Pass Where: United Center, Chicago, IL Injury Report Wizards: Jamir Watkins, Tristan Vukcevic, Reece…",
-"image": null,
-"published": "2026-11-20T01:17:22Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"chi",
-"wsh"
-]
-},
-{
-"id": "fce2903a5b94",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "DeVonta Smith logs full practice",
-"url": "https://sports.yahoo.com/articles/devonta-smith-logs-full-practice-011713004.html",
-"summary": "Philadelphia Eagles WR DeVonta Smith fully participates in Thursday's practice",
-"image": "https://s.yimg.com/lo/mysterio/api/cf5d1d3cfa77f62b15d4ed829213fb5bc6992700e56c46be4ef341c448f789fa/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F27454f1ef7a3a368cf340b2b812d715f.jpg",
-"published": "2026-11-20T01:17:13Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"phi"
-],
-"img_tried": true
-},
-{
-"id": "809116bca029",
-"league": "soccer",
-"source": "Yahoo Sports",
-"title": "🔝Tala Rangel joins the world's most valuable goalkeepers",
-"url": "https://sports.yahoo.com/articles/tala-rangel-joins-worlds-most-011700665.html",
-"summary": "Ahead of the clash between Chivas and Cruz Azul, Mexican goalkeeper Raúl Rangel received a major international endorsement: the prestigious CIES Football Observatory named him among the world's 100 m...",
-"image": "https://s.yimg.com/lo/mysterio/api/e8b940480ad0f289c941534a33175b38e68fefe31ef56be01c62cb7c7780abfe/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fonefootball_articles_802%2Ff8aed8a1d02134578636c0b414ef9f1b.jpg_up.jpg",
-"published": "2026-11-20T01:17:00Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [],
-"img_tried": true
-},
-{
-"id": "0a9a5f24cd85",
-"league": "mlb",
-"source": "Yahoo Sports",
-"title": "Making sense of Rockies trade for Davis Martin, Luis Castillo with White Sox",
-"url": "https://sports.yahoo.com/articles/making-sense-rockies-trade-davis-011642054.html",
-"summary": "The Colorado Rockies are acquiring right-handers Davis Martin and Luis Castillo in exchange for prospects.",
-"image": "https://s.yimg.com/lo/mysterio/api/a2e378d74ddd094b4219550efd3a746d26f813861e62373008b84b76f857617e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fe54859df32d3e22af85965c69c576d10.jpg",
-"published": "2026-11-20T01:16:42Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"chw",
-"col"
-],
-"img_tried": true
-},
-{
-"id": "2cac34c1a391",
-"league": "ufc",
-"source": "Yahoo Sports",
-"title": "UFC Qatar’s Jiri Prochazka embraces ‘big risk’ Navajo Stirling after major overhaul — ‘I’m on another level’",
-"url": "https://sports.yahoo.com/articles/ufc-qatar-jiri-prochazka-embraces-011500041.html",
-"summary": "Jiri Prochazka believes he has significantly more to lose than he does to gain this weekend. The former Ultimate Fighting Championship (UFC) Light Heavyweight champion returns against undefeated contender Navajo Stirling in the five-round UFC Qatar main event this weekend (Sat., Nov. 21, 2026) inside ABHA Arena in…",
-"image": "https://s.yimg.com/lo/mysterio/api/7d5912a6e225e08fe5a21de1e96bd283c13acb27e163fc156dd5846b3cf16a16/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F9ffb5047aeca1076fa7b0347befd69eb.jpg",
-"published": "2026-11-20T01:15:00Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"light-heavyweight"
-],
-"img_tried": true
-},
-{
-"id": "b75e6e80beb7",
-"league": "mlb",
-"source": "Yahoo Sports",
-"title": "Breaking: White Sox acquire Sean Sullivan and Doug Veliz in trade with Rockies",
-"url": "https://sports.yahoo.com/articles/breaking-white-sox-trade-davis-011443986.html",
-"summary": "Davis Martin and Luis Castillo head to Colorado, which takes on Castillo’s full salary",
-"image": "https://s.yimg.com/lo/mysterio/api/eef4cf478d60d8671b94d2b57a4a3013309558f4e967cb5c7cd2ffae5c03a918/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fa1f66f44d61d6ba526d8a2ef4d756be3.jpg",
-"published": "2026-11-20T01:14:43Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"chw",
-"col"
-],
-"img_tried": true
-},
-{
-"id": "fc9c3630409e",
-"league": "mlb",
-"source": "Yahoo Sports",
-"title": "Breaking: White Sox trade Davis Martin and Luis Castillo to the Rockies",
-"url": "https://sports.yahoo.com/articles/breaking-white-sox-trade-davis-011239099.html",
-"summary": "Colorado takes on Castillo’s full salary, and the South Siders get two prospects back",
-"image": "https://s.yimg.com/lo/mysterio/api/eef4cf478d60d8671b94d2b57a4a3013309558f4e967cb5c7cd2ffae5c03a918/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fa1f66f44d61d6ba526d8a2ef4d756be3.jpg",
-"published": "2026-11-20T01:12:39Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"chw",
-"col"
-],
-"img_tried": true
-},
-{
-"id": "6e8113849e7a",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Indianapolis Colts discussion: Week 11 live chat during the Texans game",
-"url": "https://sports.yahoo.com/articles/indianapolis-colts-discussion-week-11-011000661.html",
-"summary": "This is your week 11 open thread. Enjoy.",
-"image": "https://s.yimg.com/lo/mysterio/api/ca696efd8f5e25292da1000245fdd1265e1a3ba9f3ad3336c71e679696fa743f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fcda0bae4e20a7d61c6d4314b4e7e9818.jpg",
-"published": "2026-11-20T01:10:00Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"hou",
-"ind"
-],
-"img_tried": true
-},
-{
-"id": "c904eb503d92",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "BTSC Thursday Night Football thread: Colts at Texans",
-"url": "https://sports.yahoo.com/articles/btsc-thursday-night-football-thread-010000818.html",
-"summary": "It’s an AFC South battle to open up the NFL’s Week 11 as the 3-7 Colts travel to Houston to take on the 3-6 Texans. Houston, currently the AFC’s No. 11 seed with a 22% playoff chance per NFL.com after blowing a 17-0 lead versus the Browns last week, will drop to an 8% postseason […]",
-"image": "https://s.yimg.com/lo/mysterio/api/e846882168738b6f1f0641f16e2feaaf0733e71c5e2cdad5012bbc69b8f12f5c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fa4e04bc31821e96cdb6a2563dd858413.jpg",
-"published": "2026-11-20T01:00:00Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"hou",
-"ind"
-],
-"img_tried": true
-},
-{
-"id": "a7639b5fe471",
-"league": "nba",
-"source": "Yahoo Sports",
-"title": "Report: Suns prefer size over a point guard",
-"url": "https://sports.yahoo.com/articles/report-suns-prefer-size-over-010000080.html",
-"summary": "NBA Insider Jake Fischer reports that Phoenix has “greater concern,” with their lack of size than their point guard situation.",
-"image": null,
-"published": "2026-11-20T01:00:00Z",
-"collected": "2026-11-20T11:35:53Z",
-"teams": [
-"phx"
-]
-},
-{
-"id": "323df9184ee9",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Kyren Williams hopes GTA VI release distracts other NFL teams",
-"url": "https://sports.yahoo.com/articles/kyren-williams-hopes-gta-vi-005900801.html",
-"summary": "The release of Grand Theft Auto could be a distraction, Kyren Williams hopes not for the Rams",
-"image": "https://s.yimg.com/lo/mysterio/api/12d83424a347bb171e6abce47fe085af3015a514de086d5d76819a9f08275f9b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fb7b8999740b107447930630a62e0c25c.jpg",
-"published": "2026-11-20T00:59:00Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"lar"
-],
-"img_tried": true
-},
-{
-"id": "3f774c7dc527",
-"league": "soccer",
-"source": "Yahoo Sports",
-"title": "💥Controversy at Nacional: Why did the players not speak to the press?",
-"url": "https://sports.yahoo.com/articles/controversy-nacional-why-did-players-005600663.html",
-"summary": "Atlético Nacional’s painful elimination by Once Caldas in the Copa BetPlay semifinals sparked intense debate around the club after several leading players avoided describing the setback as a sporti...",
-"image": "https://s.yimg.com/lo/mysterio/api/34469062d73275c3d3969e4425b1174a7f491a6cb4692824cc9301acc4317223/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fonefootball_articles_802%2F48f38b5293f780eb2796a84040b3c64f.jpg_up.jpg",
-"published": "2026-11-20T00:56:00Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [],
-"img_tried": true
-},
-{
-"id": "6c132cdfd17d",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Week 11 Yahoo Fantasy x Arena Club Slab Packs: Chase Patrick Mahomes, Joe Burrow and Jahmyr Gibbs grails",
-"url": "https://sports.yahoo.com/fantasy/article/week-11-yahoo-fantasy-x-arena-club-slab-packs-chase-patrick-mahomes-joe-burrow-and-jahmyr-gibbs-grails-005558348.html",
-"summary": "Loaded with top performers and fantasy stars, the Yahoo Fantasy x Arena Club Slab packs will be available each week during the regular season for collectors and fans to digitally rip.",
-"image": "https://s.yimg.com/lo/mysterio/api/e4b098da04609a289c3c06d05994664dff105d8acfd9899e378d2556c4fc245f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Farenaclub-yahoo-editorial-1920x1080-wk2-v1_2695.png",
-"published": "2026-11-20T00:55:58Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [],
-"img_tried": true
-},
-{
-"id": "f39da549bdc4",
-"league": "nhl",
-"source": "Yahoo Sports",
-"title": "Betting Markets Favour Lightning As Oilers Play In Tampa Bay",
-"url": "https://sports.yahoo.com/articles/betting-markets-favour-lightning-oilers-005429329.html",
-"summary": "The Edmonton Oilers have yet to lose a road game in regulation this season, although the betting market thinks tonight in Tampa Bay might be where that changes.",
-"image": "https://s.yimg.com/lo/mysterio/api/19927e65373387d280efc7d3b9afa3ae33675a3ec0e323c1482144ab81b82659/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_edmonton_oilers_articles_905%2F64c6c257d2817b13526a36130ca83254.jpg",
-"published": "2026-11-20T00:54:29Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"edm",
-"tb"
-],
-"img_tried": true
-},
-{
-"id": "7e9256651f94",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Hard-luck Rams catch break in Puka Nacua suspension",
-"url": "https://sports.yahoo.com/articles/hard-luck-rams-catch-break-004705076.html",
-"summary": "It figures that in a season this sideways, the best break the Rams have caught in weeks came from the people who just suspended their best player. Somewhere in the...",
-"image": "https://s.yimg.com/lo/mysterio/api/77fca379f1d8ef2a64b995f6a76ff0f5ae1bf1b4847b36f63f52d7f2a2d08ad7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2Ff4c188f4007e99ad7d592bcf4cd8f56c.jpg",
-"published": "2026-11-20T00:47:05Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"lar"
-],
-"img_tried": true
-},
-{
-"id": "0d6c4a83f17e",
-"league": "nfl",
-"source": "CBS Sports",
-"title": "Bills to retire franchise legend Andre Reed's No. 83 during the 2027 season",
-"url": "https://www.cbssports.com/nfl/news/bills-to-retire-andre-reeds-no-83-during-the-2027-season/",
-"summary": "Reed is Buffalo's career leader in every major receiving category",
-"image": "https://sportshub.cbsistatic.com/i/2026/11/20/a1715ec3-4d95-4b41-bbec-5814a9db53e8/andrereedbills.jpg",
-"published": "2026-11-20T00:46:54Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"buf"
-]
-},
-{
-"id": "07855a19ddd9",
-"league": "nhl",
-"source": "Yahoo Sports",
-"title": "Predators Defenseman Returns to Practice For the First Time After Injury",
-"url": "https://sports.yahoo.com/articles/predators-defenseman-returns-practice-first-004613419.html",
-"summary": "As reported by team beat reporter Brooks Bratten, Nashville Predators defenseman William Trudeau was back on the ice for a team practice for the first time since he suffered an upper-body injury in early October.",
-"image": "https://s.yimg.com/lo/mysterio/api/f270c5305d06e96594373d27ec4cfacfed83f958486dd8747296eb0dd7ac9b9c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_nashville_predators_articles_901%2F2991275b3ec001b95774eac95c340e5f.jpg",
-"published": "2026-11-20T00:46:13Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"nsh"
-],
-"img_tried": true
-},
-{
-"id": "eb82922ec998",
-"league": "mlb",
-"source": "Yahoo Sports",
-"title": "Rockies reportedly acquiring RHPs Luis Castillo, Davis Martin in trade that sends White Sox pair of prospects",
-"url": "https://sports.yahoo.com/mlb/breaking-news/article/rockies-reportedly-acquiring-rhps-luis-castillo-davis-martin-in-trade-that-sends-white-sox-pair-of-prospects-004514867.html",
-"summary": "Colorado is taking on the full salary of Castillo, a three-time All-Star, according to an ESPN report.",
-"image": "https://s.yimg.com/lo/mysterio/api/d0ae7c9faae5a4a9f9ea3ccd4ddcafbcf88bd806bae58c1325204463f47b0890/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F1f9ff48a-94d3-434e-9bcb-039b472dccac",
-"published": "2026-11-20T00:45:14Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"chw",
-"col"
-],
-"img_tried": true
-},
-{
-"id": "ca62f9a544e0",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Houston Texans vs. Indianapolis Colts ‘TNF’ Week 11 live game chat",
-"url": "https://sports.yahoo.com/articles/houston-texans-vs-indianapolis-colts-004500595.html",
-"summary": "Join us at Buffalo Rumblings to chat LIVE during Houston Texans vs. Indianapolis Colts for Week 11 of Thursday Night Football",
-"image": "https://s.yimg.com/lo/mysterio/api/157d4ee85ea8dedfc698979e114cc496d94fdc9bd729f8163813761506a2f38a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fafba69f970e65c771e8770f6c905997e.jpg",
-"published": "2026-11-20T00:45:00Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"hou",
-"ind"
-],
-"img_tried": true
-},
-{
-"id": "289733649bea",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Thursday Night Football: Colts vs. Texans discussion",
-"url": "https://sports.yahoo.com/articles/thursday-night-football-colts-vs-004500434.html",
-"summary": "Watch this week’s TNF game here!",
-"image": "https://s.yimg.com/lo/mysterio/api/be60bf30719e1faad9fce6417452d161a070c0a8da8907088e2c3b5decd417c0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fd727f62dc0ea8d7f8213e6e82aece965.jpg",
-"published": "2026-11-20T00:45:00Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"hou",
-"ind"
-],
-"img_tried": true
-},
-{
-"id": "2a858c972a38",
-"league": "nhl",
-"source": "CBS Sports",
-"title": "Oilers vs. Lightning NHL picks: Can Tampa Bay slow Edmonton's Connor McDavid in possible Cup Finals preview?",
-"url": "https://www.cbssports.com/betting/news/oilers-vs-lightning-nhl-picks-can-tampa-bay-slow-edmontons-connor-mcdavid-in-possible-cup-finals-preview/",
-"summary": "It's a possible Stanley Cup Finals preview tonight when Edmonton visits Tampa Bay",
-"image": "https://sportshub.cbsistatic.com/i/2026/11/01/8cbe6028-edc0-4470-85fe-d6b52e5327f6/mcdavid.jpg",
-"published": "2026-11-20T00:41:06Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"edm",
-"tb"
-]
-},
-{
-"id": "79c0b9d735ed",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Fantasy Football: From chasing history to breakouts, 1 thing to watch in all 32 WR rooms for the second half",
-"url": "https://sports.yahoo.com/fantasy/article/fantasy-football-from-chasing-history-to-breakouts-1-thing-to-watch-in-all-32-wr-rooms-for-the-second-half-003557710.html",
-"summary": "Matt Harmon breaks down what he’s watching in every NFL team’s WR room for the second half of the fantasy season.",
-"image": "https://s.yimg.com/lo/mysterio/api/22576a41200ca37b0c02b5553fcd289b5d75c5659b301933dbfa9da55d181478/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2Fecf9524b-f861-4fc6-b6fb-c7a377d0f20b",
-"published": "2026-11-20T00:35:57Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [],
-"img_tried": true
-},
-{
-"id": "d6c6984acaf2",
-"league": "soccer",
-"source": "Yahoo Sports",
-"title": "Relegation battle: Vasco sink Inter and Vitória breathe easier",
-"url": "https://sports.yahoo.com/articles/relegation-battle-vasco-sink-inter-003500886.html",
-"summary": "The battle against relegation in this year's Brasileirão saw two important matches on Thursday night (19).At São Januário, Vasco beat Inter, leaving the side from Rio Grande do Sul mired in the rel...",
-"image": "https://s.yimg.com/lo/mysterio/api/93d6af2f2eb8a768b40aacc9ff2f71dd2ffd9a3ec5d771f3b3487349e9936bbb/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fonefootball_articles_802%2F60e1cba9fe10ff41cad0fade8885cd7e.jpg_up.jpg",
-"published": "2026-11-20T00:35:00Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [],
-"img_tried": true
-},
-{
-"id": "544e43600fb8",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Mike Evans limited in his return to practice",
-"url": "https://sports.yahoo.com/articles/mike-evans-limited-return-practice-003457607.html",
-"summary": "49ers wide receiver Mike Evans was a limited participant in his return to practice Thursday.",
-"image": "https://s.yimg.com/lo/mysterio/api/56ba2f4567abb6853a465cc7699ba66e6fadb82b4f1f613651a140c48e0bcdf6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2F36cc76006d61e41f21d9db78b591d5c8.jpg",
-"published": "2026-11-20T00:34:57Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"sf"
-],
-"img_tried": true
-},
-{
-"id": "e509b5421826",
-"league": "nhl",
-"source": "Yahoo Sports",
-"title": "Sharks Prospect Records First KHL Point",
-"url": "https://sports.yahoo.com/articles/sharks-prospect-records-first-khl-003135222.html",
-"summary": "San Jose Sharks prospect Ilyas Magomedsultanov is in the Kontinental Hockey League for the first time this season after being recalled by Lokomotiv Yaroslavl earlier this week.",
-"image": "https://s.yimg.com/lo/mysterio/api/5ff865a2156335a869a418d8616170c3cfb920024b9fd040ee8693aeb5e9e7c2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_san_jose_sharks_articles_416%2F94938b187521b091b8e9ff0cd815ee2b.jpg",
-"published": "2026-11-20T00:31:35Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"sj"
-],
-"img_tried": true
-},
-{
-"id": "bf420629bb58",
-"league": "ufc",
-"source": "Yahoo Sports",
-"title": "Ex-UFC champ says it's 'a little premature' for Navajo Stirling to fight Jiri Prochazka",
-"url": "https://sports.yahoo.com/articles/ex-ufc-champ-says-little-003042414.html",
-"summary": "Kamaru Usman thinks Jiri Prochazka may prove to be too stern of a test for Navajo Stirling at UFC Qatar.",
-"image": null,
-"published": "2026-11-20T00:30:42Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"light-heavyweight"
-],
-"img_tried": true
-},
-{
-"id": "13efee6e59c8",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Could Gennings Dunker’s return revive the Steelers’ jumbo package?",
-"url": "https://sports.yahoo.com/articles/could-gennings-dunker-return-revive-003000041.html",
-"summary": "The rookie third-rounder may not start, but he could still help keep the Pittsburgh run game rolling.",
-"image": "https://s.yimg.com/lo/mysterio/api/674b68c3c67bf3fdb57e3691a8ecd94a2301bd2d3996ab8b7d31564173827d81/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F8a0bed3eac580296154e0be5df5c15c5.jpg",
-"published": "2026-11-20T00:30:00Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"pit"
-],
-"img_tried": true
-},
-{
-"id": "777580e9958b",
-"league": "nba",
-"source": "Yahoo Sports",
-"title": "It’s time for Basketball: San Antonio Spurs vs Los Angeles Clippers",
-"url": "https://sports.yahoo.com/articles/time-basketball-san-antonio-spurs-003000885.html",
-"summary": "The Spurs look to start another win streak as they face the Clippers at home",
-"image": "https://s.yimg.com/lo/mysterio/api/fbf53e65022c581ae09f8fbbcdcbee2ee7145b02f405bee0c4409910184d2506/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fad8d247c0d3a501c8e4707f4b6e5e9f3.jpg",
-"published": "2026-11-20T00:30:00Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"lac",
-"sa"
-],
-"img_tried": true
-},
-{
-"id": "bd51e6df2ff0",
-"league": "nba",
-"source": "Yahoo Sports",
-"title": "Game Discussion Thread: Knicks at Timberwolves, November 19, 2026",
-"url": "https://sports.yahoo.com/articles/game-discussion-thread-knicks-timberwolves-003000978.html",
-"summary": "Another big test with a foe from the west.",
-"image": "https://s.yimg.com/lo/mysterio/api/a4cf01c1aae08c062afe9ce4341a0245a2758a276e98fbdef4baac9b8a264785/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fb6357cfe5b75b4649bf71065c6c41078.jpg",
-"published": "2026-11-20T00:30:00Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"min",
-"ny"
-],
-"img_tried": true
-},
-{
-"id": "b2aee40c344a",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Another limited practice for Carnell Tate",
-"url": "https://sports.yahoo.com/articles/another-limited-practice-carnell-tate-002901810.html",
-"summary": "Titans WR Carnell Tate posts back-to-back limited practices ahead of Week 11 game",
-"image": "https://s.yimg.com/lo/mysterio/api/66b84c965216099048f311bf032fae4dff6bc4e880c2581c1be313c273d3c165/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F02747448498a50f231efbc70f0cc205f.jpg",
-"published": "2026-11-20T00:29:01Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"ten"
-],
-"img_tried": true
-},
-{
-"id": "fa91f2cb9ae9",
-"league": "mlb",
-"source": "Yahoo Sports",
-"title": "Brewers manager still basking in World Series glory, takes another shot at Dodgers",
-"url": "https://sports.yahoo.com/articles/brewers-manager-still-basking-world-002802884.html",
-"summary": "After being eliminated in the National League Championship Series, the Dodgers quickly moved on to their offseason plans. Between free agency and the expiring Collective Bargaining Agreement, the Los Angeles...",
-"image": "https://s.yimg.com/lo/mysterio/api/3f7d9c87e76b09b9dbd38669af45be511956e98999b5ff0dc4648999841b09b1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2F905869e197381b09b7b86e861685d902.jpg",
-"published": "2026-11-20T00:28:02Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"lad",
-"mil"
-],
-"img_tried": true
-},
-{
-"id": "1f9703783bcf",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Brock Purdy’s embarrassing viral moment resurfaces with Vikings twist",
-"url": "https://sports.yahoo.com/articles/brock-purdy-embarrassing-viral-moment-001915862.html",
-"summary": "Brock Purdy this week was reminded of an embarrassing viral moment from the last time he and the San Francisco 49ers played in Mexico City.",
-"image": "https://s.yimg.com/lo/mysterio/api/92b97fa958f28b932861d1a938fe832ef6cd2f9d2922c29820234c5beabb32ba/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2Fb1b5d9267a461d42e4189c2c106c0b23.jpg",
-"published": "2026-11-20T00:19:15Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"min"
-],
-"img_tried": true
-},
-{
-"id": "bb161a1ae9fa",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Cardinals’ Carson Beck pops up on injury report in latest QB setback",
-"url": "https://sports.yahoo.com/articles/cardinals-carson-beck-pops-injury-001733090.html",
-"summary": "Cardinals fans may be holding their breath going into the weekend over whether Carson Beck will be able to play on Sunday against the Chiefs.",
-"image": "https://s.yimg.com/lo/mysterio/api/115b49cf01a573bb56792ddaa2c579973ce6275716b6c070d252523e8d667c85/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_sports_articles_389%2F6c721346dbb7dc97de8fd6552533ce95.jpg",
-"published": "2026-11-20T00:17:33Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"ari"
-],
-"img_tried": true
-},
-{
-"id": "2d920941b84e",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Thursday Night Football: Indianapolis Colts Vs Houston Texans Discussion & Game Information",
-"url": "https://sports.yahoo.com/articles/thursday-night-football-indianapolis-colts-001500685.html",
-"summary": "Join us live this evening to follow and discuss the TNF game between the Indianpolis Colts and the Houston Texans.",
-"image": "https://s.yimg.com/lo/mysterio/api/6ac584eba848b4b926be861fab5365735f3282266fe74a0328591ee59931a761/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fb7adfe9e5c940bd1e68722d177f47984.jpg",
-"published": "2026-11-20T00:15:00Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"hou",
-"ind"
-],
-"img_tried": true
-},
-{
-"id": "4a5b1be9388a",
-"league": "nhl",
-"source": "Yahoo Sports",
-"title": "The State Of The Opponent: Flyers Showing Signs Of A Turnaround",
-"url": "https://sports.yahoo.com/articles/state-opponent-flyers-showing-signs-001407112.html",
-"summary": "The Philadelphia Flyers have struggled through the opening quarter of the NHL season, but they've split their two games with the Senators and playing a little better of late.",
-"image": "https://s.yimg.com/lo/mysterio/api/80dc734594390cb8c2c215e36ce26c8ea084970246c3f1afe8b914c10c8fe1fe/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_ottawa_senators_articles_596%2Fd2b5d7c56f46952befdd6a0cf03c9282.jpg",
-"published": "2026-11-20T00:14:07Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"phi"
-],
-"img_tried": true
-},
-{
-"id": "1ce8519c41ba",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Packers Roster: Green Bay’s emergency signing board",
-"url": "https://sports.yahoo.com/articles/packers-roster-green-bay-emergency-000426777.html",
-"summary": "Here is who the Packers have worked out this year and how/when they can become available to the team",
-"image": "https://s.yimg.com/lo/mysterio/api/e3e03a837efd4ee626cf367cd8f23dade3ec2a89139b2c335d94b2cf79613ccb/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F58ed0459ef880b74fffcb69164272bf0.jpg",
-"published": "2026-11-20T00:04:26Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"gb"
-],
-"img_tried": true
-},
-{
-"id": "f66fe24482ef",
-"league": "nfl",
-"source": "CBS Sports",
-"title": "Texans vs. Colts odds, prediction, line, betting preview, start time: Thursday Night Football picks, best bets",
-"url": "https://www.cbssports.com/betting/news/texans-vs-colts-odds-prediction-line-betting-preview-start-time-thursday-night-football-picks-best-bets/",
-"summary": "Best bets and betting preview for Colts vs. Texans on Thursday Night Football",
-"image": "https://sportshub.cbsistatic.com/i/2026/10/21/5cdc8bd3-0de6-404e-a477-ffbd6b2ea046/c-j-stroud-houston-texans-imagn-images.jpg",
-"published": "2026-11-20T00:04:12Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"hou",
-"ind"
-]
-},
-{
-"id": "8b22165a0709",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Five reasons why 'Madden' movie fails miserably | Opinion",
-"url": "https://www.yahoo.com/entertainment/movies/articles/five-reasons-why-madden-movie-000409576.html",
-"summary": "Nate Davis watched \"Madden\" - now streaming on Prime Video - so you don't have to. Here's why the movie fails miserably.",
-"image": "https://s.yimg.com/lo/mysterio/api/6880a24b36f78481092c31566ff1e4b15246f00717eda3d721e70030e47c6193/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F3e886ed7e15acf8311ac5d14fa34105c.jpg",
-"published": "2026-11-20T00:04:09Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [],
-"img_tried": true
-},
-{
-"id": "e3398dee96d9",
-"league": "soccer",
-"source": "Yahoo Sports",
-"title": "Arsenal 'have ingredients' but Europe's elite on another level",
-"url": "https://sports.yahoo.com/articles/arsenal-ingredients-europes-elite-another-000021363.html",
-"summary": "In a difficult defeat by French giants Lyon, Arsenal were shown the gap they need to bridge to challenge for the Champions League.",
-"image": "https://s.yimg.com/lo/mysterio/api/bcc6e83171003e9851d5c69ce3eaceee038359d69252700e7316e61d0dc12c53/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F1d69aec1af02949b24063ee8a5c0d6c7.png_up.jpg",
-"published": "2026-11-20T00:00:21Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"arsenal"
-],
-"img_tried": true
-},
-{
-"id": "a4105a599b7c",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Not extending Ja’Quan McMillian would be a mistake",
-"url": "https://sports.yahoo.com/articles/not-extending-ja-quan-mcmillian-000000916.html",
-"summary": "The news breaking of the $67M contract extension for cornerback Riley Moss was well-received by most fans. As it should, he’s been the primary focus of targets with Pat Surtain II opposite him and he has held up as well as any number one guy on any defense. He probably could have gotten close to […]",
-"image": "https://s.yimg.com/lo/mysterio/api/fd54024dd31aa00872ca2d770a7e48ca9b34e92c872ad9e750c5a04933abff41/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F9b0fb104549cc8ec72f2d2df525399f3.jpg",
-"published": "2026-11-20T00:00:00Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [],
-"img_tried": true
-},
-{
-"id": "1e156147f70c",
-"league": "mlb",
-"source": "Yahoo Sports",
-"title": "Offseason open chat and discussion: November 19",
-"url": "https://sports.yahoo.com/articles/offseason-open-chat-discussion-november-000000689.html",
-"summary": "Happy GTA6 day to all who celebrate. I don’t really go here but I’m happy for those of you who are enjoying it and appreciate the memes. We’re a week out from Thanksgiving. What food duty do you have / what’s on the menu? Are you prepping this far out? I’m thankful for Matt Olson’s […]",
-"image": "https://s.yimg.com/lo/mysterio/api/d891644d2d4b073223ffc406e36535e1b0adc2f3efc87f2cbd872fa6271a2d27/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fe9a7bb061c3f417c1967f7cd0b228065.jpg",
-"published": "2026-11-20T00:00:00Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [],
-"img_tried": true
-},
-{
-"id": "16e306af8b9d",
-"league": "nfl",
-"source": "Yahoo Sports",
-"title": "Thursday Night Football: Sauce Gardner is officially inactive vs. Texans",
-"url": "https://sports.yahoo.com/articles/thursday-night-football-sauce-gardner-235927622.html",
-"summary": "It's official: Colts cornerback Sauce Gardner will not play Thursday night.",
-"image": "https://s.yimg.com/lo/mysterio/api/5535d30ae88358bbfa5e185aa3912f0d909cd89d1e6e3ee7ac13bc732cb1969b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2F03234ad2c2c5ffe49ae7f53067498de8.jpg",
-"published": "2026-11-19T23:59:27Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"hou"
-],
-"img_tried": true
-},
-{
-"id": "2c1d4c3862d7",
-"league": "nhl",
-"source": "Yahoo Sports",
-"title": "Ranking Connor Hellebuyck’s 7 Best Starts In His 7-0 Start To Devils Career",
-"url": "https://sports.yahoo.com/articles/ranking-connor-hellebuyck-7-best-235456018.html",
-"summary": "Connor Hellebuyck lost his first game as a Devil with a 3-2 defeat to the Montreal Canadiens. It was a good run, but it eventually came to an end. Let’s look back at his most impressive starts in his 7-0 run.",
-"image": "https://s.yimg.com/lo/mysterio/api/890038ed6ee6e9fafc1ff1d12539d2475b45bdfedacae754284c54dfda72747d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hockey_news_new_jersey_devils_articles_223%2Fef004e8582b9793dad9772014ab25ead.jpg",
-"published": "2026-11-19T23:54:56Z",
-"collected": "2026-11-20T03:12:08Z",
-"teams": [
-"nj"
-],
-"img_tried": true
 }
 ]
