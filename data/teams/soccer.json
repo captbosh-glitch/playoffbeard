@@ -1,6 +1,6 @@
 {
  "sport": "soccer",
- "updated": "2026-12-19T17:38:24+00:00",
+ "updated": "2026-12-20T16:07:57+00:00",
  "teams": [
   {
    "code": "BOU",
@@ -20,7 +20,7 @@
    "competition": "Premier League",
    "division": "Premier League",
    "conference": null,
-   "pattern": "(?<!\\w)(arsenal|gunners)(?!\\w)"
+   "pattern": "(?<!\\w)(gunners|arsenal)(?!\\w)"
   },
   {
    "code": "AVL",
