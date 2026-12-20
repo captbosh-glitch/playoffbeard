@@ -1,5 +1,149 @@
 [
 {
+"id": "Xn48C0RtOcs",
+"league": "nhl",
+"source": "NHL",
+"title": "Sharks vs. Canucks | NHL Highlights | Dec 19, 2026",
+"published": "2026-12-20T06:09:47Z",
+"teams": [
+"sj",
+"van"
+],
+"game": "Sharks vs. Canucks"
+},
+{
+"id": "8t2Hv-fwpyo",
+"league": "nba",
+"source": "NBA",
+"title": "LAKERS at NUGGETS | FULL GAME HIGHLIGHTS | December 19, 2026",
+"published": "2026-12-20T04:55:36Z",
+"teams": [
+"lal",
+"den"
+],
+"game": "Lakers at Nuggets"
+},
+{
+"id": "V1hrKd8DQQU",
+"league": "nfl",
+"source": "NFL",
+"title": "Chicago Bears vs Buffalo Bills Game Highlights | 2026 NFL Season Week 15",
+"published": "2026-12-20T04:54:37Z",
+"teams": [
+"chi",
+"buf"
+],
+"game": "Bears vs. Bills"
+},
+{
+"id": "om1nelgtTUU",
+"league": "nba",
+"source": "NBA",
+"title": "BULLS at MAVERICKS | FULL GAME HIGHLIGHTS | December 19, 2026",
+"published": "2026-12-20T03:57:54Z",
+"teams": [
+"chi",
+"dal"
+],
+"game": "Bulls at Mavericks"
+},
+{
+"id": "2hyJ_eWAmlw",
+"league": "nhl",
+"source": "NHL",
+"title": "Kings vs. Blue Jackets | NHL Highlights | Dec 19, 2026",
+"published": "2026-12-20T03:28:04Z",
+"teams": [
+"la",
+"cbj"
+],
+"game": "Kings vs. Blue Jackets"
+},
+{
+"id": "9oo3SHgYyEo",
+"league": "nhl",
+"source": "NHL",
+"title": "Stars vs. Jets | NHL Highlights | Dec 19, 2026",
+"published": "2026-12-20T03:20:00Z",
+"teams": [
+"dal",
+"wpg"
+],
+"game": "Stars vs. Jets"
+},
+{
+"id": "zHFiKpiyyaQ",
+"league": "nba",
+"source": "NBA",
+"title": "MAGIC at HAWKS | FULL GAME HIGHLIGHTS | December 19, 2026",
+"published": "2026-12-20T03:12:50Z",
+"teams": [
+"orl",
+"atl"
+],
+"game": "Magic at Hawks"
+},
+{
+"id": "ElcAbyqM7ck",
+"league": "nhl",
+"source": "NHL",
+"title": "Canadiens vs. Wild | NHL Highlights | Dec 19, 2026",
+"published": "2026-12-20T03:08:00Z",
+"teams": [
+"mon",
+"min"
+],
+"game": "Canadiens vs. Wild"
+},
+{
+"id": "XFP_lr2eJG8",
+"league": "nhl",
+"source": "NHL",
+"title": "Lightning vs. Maple Leafs | NHL Highlights | Dec 19, 2026",
+"published": "2026-12-20T03:07:39Z",
+"teams": [
+"tb",
+"tor"
+],
+"game": "Lightning vs. Maple Leafs"
+},
+{
+"id": "SzFFSByo9-U",
+"league": "nhl",
+"source": "NHL",
+"title": "Blues vs. Capitals | NHL Highlights | Dec 19, 2026",
+"published": "2026-12-20T02:56:19Z",
+"teams": [
+"stl",
+"wsh"
+],
+"game": "Blues vs. Capitals"
+},
+{
+"id": "MA2sCf1lPzA",
+"league": "nba",
+"source": "NBA",
+"title": "TRAIL BLAZERS at HORNETS | FULL GAME HIGHLIGHTS | December 19, 2026",
+"published": "2026-12-20T02:21:25Z",
+"teams": [
+"por",
+"cha"
+],
+"game": "Trail Blazers at Hornets"
+},
+{
+"id": "NE_wLPHhCcE",
+"league": "nfl",
+"source": "NFL",
+"title": "Seattle Seahawks vs Philadelphia Eagles Game Highlights | 2026 NFL Season Week 15",
+"published": "2026-12-20T01:08:00Z",
+"teams": [
+"sea",
+"phi"
+],
+"game": "Seahawks vs. Eagles"
+},
+{
 "id": "BQbAFtc2xgM",
 "league": "nhl",
 "source": "NHL",
@@ -1930,41 +2074,5 @@
 "ten"
 ],
 "game": "Commanders vs. Titans"
-},
-{
-"id": "LgGY5njqefQ",
-"league": "nhl",
-"source": "NHL",
-"title": "Mammoth vs. Kings | NHL Highlights | Dec 5, 2026",
-"published": "2026-12-06T06:08:40Z",
-"teams": [
-"uta",
-"la"
-],
-"game": "Mammoth vs. Kings"
-},
-{
-"id": "d4u1PckRBNI",
-"league": "nhl",
-"source": "NHL",
-"title": "Stars vs. Canucks | NHL Highlights | Dec 5, 2026",
-"published": "2026-12-06T06:04:04Z",
-"teams": [
-"dal",
-"van"
-],
-"game": "Stars vs. Canucks"
-},
-{
-"id": "Ygn13xWQnp0",
-"league": "nba",
-"source": "NBA",
-"title": "GRIZZLIES at TRAIL BLAZERS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 5, 2026",
-"published": "2026-12-06T05:37:48Z",
-"teams": [
-"mem",
-"por"
-],
-"game": "Grizzlies at Trail Blazers"
 }
 ]
