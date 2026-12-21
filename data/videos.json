@@ -1,5 +1,221 @@
 [
 {
+"id": "y_EQCXt68iE",
+"league": "nfl",
+"source": "NFL",
+"title": "Detroit Lions vs Minnesota Vikings Game Highlights | 2026 NFL Season Week 15",
+"published": "2026-12-21T04:36:18Z",
+"teams": [
+"det",
+"min"
+],
+"game": "Lions vs. Vikings"
+},
+{
+"id": "qsxQoIgJwts",
+"league": "nhl",
+"source": "NHL",
+"title": "Kraken vs. Avalanche | NHL Highlights | Dec 20, 2026",
+"published": "2026-12-21T04:08:45Z",
+"teams": [
+"sea",
+"col"
+],
+"game": "Kraken vs. Avalanche"
+},
+{
+"id": "QIu0yeVk9Kg",
+"league": "nba",
+"source": "NBA",
+"title": "PISTONS at CELTICS | FULL GAME HIGHLIGHTS | December 20, 2026",
+"published": "2026-12-21T03:58:18Z",
+"teams": [
+"det",
+"bos"
+],
+"game": "Pistons at Celtics"
+},
+{
+"id": "dZDXqty6mD8",
+"league": "nba",
+"source": "NBA",
+"title": "WARRIORS at BUCKS | FULL GAME HIGHLIGHTS | December 20, 2026",
+"published": "2026-12-21T03:46:51Z",
+"teams": [
+"gs",
+"mil"
+],
+"game": "Warriors at Bucks"
+},
+{
+"id": "94MV7cjMp4A",
+"league": "nhl",
+"source": "NHL",
+"title": "Rangers vs. Islanders | NHL Highlights | Dec 20, 2026",
+"published": "2026-12-21T03:21:50Z",
+"teams": [
+"nyr",
+"nyi"
+],
+"game": "Rangers vs. Islanders"
+},
+{
+"id": "uHfA4r4G8O8",
+"league": "nba",
+"source": "NBA",
+"title": "THUNDER at HAWKS | FULL GAME HIGHLIGHTS | December 20, 2026",
+"published": "2026-12-21T03:19:46Z",
+"teams": [
+"okc",
+"atl"
+],
+"game": "Thunder at Hawks"
+},
+{
+"id": "gFjOssr28qk",
+"league": "nhl",
+"source": "NHL",
+"title": "Ducks vs. Oilers | NHL Highlights | Dec 20, 2026",
+"published": "2026-12-21T03:15:16Z",
+"teams": [
+"anh",
+"edm"
+],
+"game": "Ducks vs. Oilers"
+},
+{
+"id": "gMa2-VLM0-E",
+"league": "nhl",
+"source": "NHL",
+"title": "Predators vs. Devils | NHL Highlights | Dec 20, 2026",
+"published": "2026-12-21T03:04:42Z",
+"teams": [
+"nsh",
+"nj"
+],
+"game": "Predators vs. Devils"
+},
+{
+"id": "DEgEd0Gkr5w",
+"league": "nba",
+"source": "NBA",
+"title": "SPURS at PELICANS | FULL GAME HIGHLIGHTS | December 20, 2026",
+"published": "2026-12-21T02:42:45Z",
+"teams": [
+"sa",
+"no"
+],
+"game": "Spurs at Pelicans"
+},
+{
+"id": "2iTQmT9q7kc",
+"league": "nhl",
+"source": "NHL",
+"title": "Kings vs. Sabres | NHL Highlights | Dec 20, 2026",
+"published": "2026-12-21T01:56:08Z",
+"teams": [
+"la",
+"buf"
+],
+"game": "Kings vs. Sabres"
+},
+{
+"id": "dWfqDNTc2hQ",
+"league": "nba",
+"source": "NBA",
+"title": "JAZZ at CAVALIERS | FULL GAME HIGHLIGHTS | December 20, 2026",
+"published": "2026-12-21T01:53:37Z",
+"teams": [
+"utah",
+"cle"
+],
+"game": "Jazz at Cavaliers"
+},
+{
+"id": "ec771omkfUM",
+"league": "nba",
+"source": "NBA",
+"title": "KINGS at HEAT | FULL GAME HIGHLIGHTS | December 20, 2026",
+"published": "2026-12-21T01:48:34Z",
+"teams": [
+"sac",
+"mia"
+],
+"game": "Kings at Heat"
+},
+{
+"id": "1j5xSLoM7O4",
+"league": "nhl",
+"source": "NHL",
+"title": "Lightning vs. Red Wings | NHL Highlights | Dec 20, 2026",
+"published": "2026-12-21T01:05:46Z",
+"teams": [
+"tb",
+"det"
+],
+"game": "Lightning vs. Red Wings"
+},
+{
+"id": "Mvfrwk5wvvE",
+"league": "nhl",
+"source": "NHL",
+"title": "Stars vs. Jets | NHL Highlights | Dec 20, 2026",
+"published": "2026-12-21T01:02:20Z",
+"teams": [
+"dal",
+"wpg"
+],
+"game": "Stars vs. Jets"
+},
+{
+"id": "gkGh-ljz17E",
+"league": "nfl",
+"source": "NFL",
+"title": "Denver Broncos vs Las Vegas Raiders Game Highlights | 2026 NFL Season Week 15",
+"published": "2026-12-21T00:55:39Z",
+"teams": [
+"den",
+"lv"
+],
+"game": "Broncos vs. Raiders"
+},
+{
+"id": "T1DK0XWFrQI",
+"league": "nfl",
+"source": "NFL",
+"title": "New York Jets vs Arizona Cardinals Game Highlights | 2026 NFL Season Week 15",
+"published": "2026-12-21T00:35:41Z",
+"teams": [
+"nyj",
+"ari"
+],
+"game": "Jets vs. Cardinals"
+},
+{
+"id": "gPC2OFY3g_s",
+"league": "nfl",
+"source": "NFL",
+"title": "Dallas Cowboys vs. Los Angeles Rams Game Highlights | 2026 NFL Season Week 15",
+"published": "2026-12-21T00:31:26Z",
+"teams": [
+"dal",
+"lar"
+],
+"game": "Cowboys vs. Rams"
+},
+{
+"id": "Cc_jWzZAnJk",
+"league": "nba",
+"source": "NBA",
+"title": "SUNS at GRIZZLIES | FULL GAME HIGHLIGHTS | December 20, 2026",
+"published": "2026-12-20T23:39:55Z",
+"teams": [
+"phx",
+"mem"
+],
+"game": "Suns at Grizzlies"
+},
+{
 "id": "BdfxUHGos1U",
 "league": "nba",
 "source": "NBA",
@@ -1930,185 +2146,5 @@
 "nyi"
 ],
 "game": "Avalanche vs. Islanders"
-},
-{
-"id": "1cYzpBJIACA",
-"league": "nba",
-"source": "NBA",
-"title": "KINGS at NUGGETS | FULL GAME HIGHLIGHTS | December 6, 2026",
-"published": "2026-12-07T04:36:43Z",
-"teams": [
-"sac",
-"den"
-],
-"game": "Kings at Nuggets"
-},
-{
-"id": "RwSes5_Izy8",
-"league": "nfl",
-"source": "NFL",
-"title": "Houston Texans vs Pittsburgh Steelers Game Highlights | 2026 NFL Season Week 13",
-"published": "2026-12-07T04:27:20Z",
-"teams": [
-"hou",
-"pit"
-],
-"game": "Texans vs. Steelers"
-},
-{
-"id": "BydM63XxsL4",
-"league": "nhl",
-"source": "NHL",
-"title": "Jets vs. Ducks | NHL Highlights | Dec 6, 2026",
-"published": "2026-12-07T04:09:49Z",
-"teams": [
-"wpg",
-"anh"
-],
-"game": "Jets vs. Ducks"
-},
-{
-"id": "FL9r5cr-gec",
-"league": "nhl",
-"source": "NHL",
-"title": "Sabres vs. Kraken | NHL Highlights | Dec 6, 2026",
-"published": "2026-12-07T04:06:22Z",
-"teams": [
-"buf",
-"sea"
-],
-"game": "Sabres vs. Kraken"
-},
-{
-"id": "bAbuucamfCk",
-"league": "nhl",
-"source": "NHL",
-"title": "Senators vs. Canadiens | NHL Highlights | Dec 6, 2026",
-"published": "2026-12-07T03:13:04Z",
-"teams": [
-"ott",
-"mon"
-],
-"game": "Senators vs. Canadiens"
-},
-{
-"id": "wSxeehGIQNQ",
-"league": "nba",
-"source": "NBA",
-"title": "LAKERS at THUNDER | FULL GAME HIGHLIGHTS | December 6, 2026",
-"published": "2026-12-07T03:01:53Z",
-"teams": [
-"lal",
-"okc"
-],
-"game": "Lakers at Thunder"
-},
-{
-"id": "s4coioNiXSw",
-"league": "nhl",
-"source": "NHL",
-"title": "Oilers vs. Blackhawks | NHL Highlights | Dec 6, 2026",
-"published": "2026-12-07T03:01:24Z",
-"teams": [
-"edm",
-"chi"
-],
-"game": "Oilers vs. Blackhawks"
-},
-{
-"id": "tLZRkWccOa4",
-"league": "nba",
-"source": "NBA",
-"title": "CLIPPERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 6, 2026",
-"published": "2026-12-07T02:56:45Z",
-"teams": [
-"lac",
-"min"
-],
-"game": "Clippers at Timberwolves"
-},
-{
-"id": "QstK_4blFbs",
-"league": "nba",
-"source": "NBA",
-"title": "WIZARDS at KNICKS | FULL GAME HIGHLIGHTS | December 6, 2026",
-"published": "2026-12-07T02:01:29Z",
-"teams": [
-"wsh",
-"ny"
-],
-"game": "Wizards at Knicks"
-},
-{
-"id": "Ap_XjK9DX3A",
-"league": "nba",
-"source": "NBA",
-"title": "MAGIC at CAVALIERS | FULL GAME HIGHLIGHTS | December 6, 2026",
-"published": "2026-12-07T01:59:03Z",
-"teams": [
-"orl",
-"cle"
-],
-"game": "Magic at Cavaliers"
-},
-{
-"id": "wD-rWbh9NO8",
-"league": "nba",
-"source": "NBA",
-"title": "BUCKS at JAZZ | FULL GAME HIGHLIGHTS | December 6, 2026",
-"published": "2026-12-07T01:56:44Z",
-"teams": [
-"mil",
-"utah"
-],
-"game": "Bucks at Jazz"
-},
-{
-"id": "i4tYnf3BbyY",
-"league": "nfl",
-"source": "NFL",
-"title": "Buffalo Bills vs New England Patriots Game Highlights | 2026 NFL Season Week 13",
-"published": "2026-12-07T01:42:28Z",
-"teams": [
-"buf",
-"ne"
-],
-"game": "Bills vs. Patriots"
-},
-{
-"id": "MiKN3waONRE",
-"league": "nhl",
-"source": "NHL",
-"title": "Predators vs. Blues | NHL Highlights | Dec 6, 2026",
-"published": "2026-12-07T01:11:57Z",
-"teams": [
-"nsh",
-"stl"
-],
-"game": "Predators vs. Blues"
-},
-{
-"id": "1ptu5AHC09w",
-"league": "nfl",
-"source": "NFL",
-"title": "Carolina Panthers vs Minnesota Vikings Game Highlights | 2026 NFL Season Week 13",
-"published": "2026-12-07T00:49:57Z",
-"teams": [
-"car",
-"min"
-],
-"game": "Panthers vs. Vikings"
-},
-{
-"id": "ZI_ud5eIe1c",
-"league": "nfl",
-"source": "NFL",
-"title": "Philadelphia Eagles vs Arizona Cardinals Game Highlights | 2026 NFL Season Week 13",
-"published": "2026-12-07T00:20:56Z",
-"teams": [
-"phi",
-"ari"
-],
-"game": "Eagles vs. Cardinals"
 }
 ]
