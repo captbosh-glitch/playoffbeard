@@ -1,5 +1,125 @@
 [
 {
+"id": "fAbyf-pmx6U",
+"league": "nba",
+"source": "NBA",
+"title": "NUGGETS at CLIPPERS | FULL GAME HIGHLIGHTS | December 21, 2026",
+"published": "2026-12-22T06:09:19Z",
+"teams": [
+"den",
+"lac"
+],
+"game": "Nuggets at Clippers"
+},
+{
+"id": "gVT2hdAPAWg",
+"league": "nhl",
+"source": "NHL",
+"title": "Hurricanes vs. Golden Knights | NHL Highlights | Dec 21, 2026",
+"published": "2026-12-22T06:01:57Z",
+"teams": [
+"car",
+"vgk"
+],
+"game": "Hurricanes vs. Golden Knights"
+},
+{
+"id": "TWp6Wkz9DtE",
+"league": "nba",
+"source": "NBA",
+"title": "PACERS at LAKERS | FULL GAME HIGHLIGHTS | December 21, 2026",
+"published": "2026-12-22T05:53:21Z",
+"teams": [
+"ind",
+"lal"
+],
+"game": "Pacers at Lakers"
+},
+{
+"id": "4viL6BiV6U8",
+"league": "nba",
+"source": "NBA",
+"title": "SUNS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 21, 2026",
+"published": "2026-12-22T05:16:47Z",
+"teams": [
+"phx",
+"min"
+],
+"game": "Suns at Timberwolves"
+},
+{
+"id": "ZAURqqMjVrE",
+"league": "nhl",
+"source": "NHL",
+"title": "Mammoth vs. Canucks | NHL Highlights | Dec 21, 2026",
+"published": "2026-12-22T05:04:09Z",
+"teams": [
+"uta",
+"van"
+],
+"game": "Mammoth vs. Canucks"
+},
+{
+"id": "twapPFezhe0",
+"league": "nfl",
+"source": "NFL",
+"title": "New England Patriots vs Kansas City Chiefs Game Highlights | 2026 NFL Season Week 15",
+"published": "2026-12-22T04:38:57Z",
+"teams": [
+"ne",
+"kc"
+],
+"game": "Patriots vs. Chiefs"
+},
+{
+"id": "SnJzZXpCSDE",
+"league": "nba",
+"source": "NBA",
+"title": "BUCKS at SPURS | FULL GAME HIGHLIGHTS | December 21, 2026",
+"published": "2026-12-22T04:07:32Z",
+"teams": [
+"mil",
+"sa"
+],
+"game": "Bucks at Spurs"
+},
+{
+"id": "EMZZFmwnOYk",
+"league": "nba",
+"source": "NBA",
+"title": "GRIZZLIES at PELICANS | FULL GAME HIGHLIGHTS | December 21, 2026",
+"published": "2026-12-22T03:49:05Z",
+"teams": [
+"mem",
+"no"
+],
+"game": "Grizzlies at Pelicans"
+},
+{
+"id": "FZuuFkyzDjI",
+"league": "nhl",
+"source": "NHL",
+"title": "Blues vs. Panthers | NHL Highlights | Dec 21, 2026",
+"published": "2026-12-22T03:13:44Z",
+"teams": [
+"stl",
+"fla"
+],
+"game": "Blues vs. Panthers"
+},
+{
+"id": "QUFt1tg3Jpw",
+"league": "nhl",
+"source": "NHL",
+"title": "Blue Jackets vs. Flyers | NHL Highlights | Dec 21, 2026",
+"published": "2026-12-22T03:07:15Z",
+"teams": [
+"cbj",
+"phi"
+],
+"game": "Blue Jackets vs. Flyers"
+},
+{
 "id": "9qw1vOZ_TFI",
 "league": "nhl",
 "source": "NHL",
@@ -2062,41 +2182,5 @@
 "atl"
 ],
 "game": "Celtics at Hawks"
-},
-{
-"id": "nxfhQnwfNnY",
-"league": "nhl",
-"source": "NHL",
-"title": "Capitals vs. Canucks | NHL Highlights | Dec 7, 2026",
-"published": "2026-12-08T05:03:57Z",
-"teams": [
-"wsh",
-"van"
-],
-"game": "Capitals vs. Canucks"
-},
-{
-"id": "Oic-NnPrJcU",
-"league": "nfl",
-"source": "NFL",
-"title": "Dallas Cowboys vs Seattle Seahawks Game Highlights | 2026 NFL Season Week 13",
-"published": "2026-12-08T04:18:24Z",
-"teams": [
-"dal",
-"sea"
-],
-"game": "Cowboys vs. Seahawks"
-},
-{
-"id": "oLHYtRWG6XM",
-"league": "nba",
-"source": "NBA",
-"title": "WARRIORS at PELICANS | FULL GAME HIGHLIGHTS | December 7, 2026",
-"published": "2026-12-08T04:05:52Z",
-"teams": [
-"gs",
-"no"
-],
-"game": "Warriors at Pelicans"
 }
 ]
