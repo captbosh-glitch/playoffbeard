@@ -1,5 +1,17 @@
 [
 {
+"id": "73exliMSYmA",
+"league": "nba",
+"source": "NBA",
+"title": "MAVERICKS at WARRIORS | FULL GAME HIGHLIGHTS | December 22, 2026",
+"published": "2026-12-23T06:14:38Z",
+"teams": [
+"dal",
+"gs"
+],
+"game": "Mavericks at Warriors"
+},
+{
 "id": "7tCOknuoBOk",
 "league": "nhl",
 "source": "NHL",
@@ -58,6 +70,18 @@
 "dal"
 ],
 "game": "Flames vs. Stars"
+},
+{
+"id": "L7aSNJB5-ro",
+"league": "nba",
+"source": "NBA",
+"title": "PISTONS at THUNDER | FULL GAME HIGHLIGHTS | December 22, 2026",
+"published": "2026-12-23T03:52:44Z",
+"teams": [
+"det",
+"okc"
+],
+"game": "Pistons at Thunder"
 },
 {
 "id": "vGczlEms8Ns",
@@ -130,6 +154,18 @@
 "pit"
 ],
 "game": "Sabres vs. Penguins"
+},
+{
+"id": "GSw2fMCh63I",
+"league": "nba",
+"source": "NBA",
+"title": "RAPTORS at WIZARDS | FULL GAME HIGHLIGHTS | December 22, 2026",
+"published": "2026-12-23T02:59:15Z",
+"teams": [
+"tor",
+"wsh"
+],
+"game": "Raptors at Wizards"
 },
 {
 "id": "fAbyf-pmx6U",
