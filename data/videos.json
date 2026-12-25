@@ -1,5 +1,41 @@
 [
 {
+"id": "NNoLVwN4LG4",
+"league": "nba",
+"source": "NBA",
+"title": "HEAT at CELTICS | FULL GAME HIGHLIGHTS | December 25, 2026",
+"published": "2026-12-25T22:18:39Z",
+"teams": [
+"mia",
+"bos"
+],
+"game": "Heat at Celtics"
+},
+{
+"id": "Axi2ZDD1OlE",
+"league": "nfl",
+"source": "NFL",
+"title": "Green Bay Packers vs. Chicago Bears Game Highlights | 2026 NFL Season Week 16",
+"published": "2026-12-25T21:24:53Z",
+"teams": [
+"gb",
+"chi"
+],
+"game": "Packers vs. Bears"
+},
+{
+"id": "71V-iwNKNsQ",
+"league": "nba",
+"source": "NBA",
+"title": "SPURS at KNICKS | FULL GAME HIGHLIGHTS | December 25, 2026",
+"published": "2026-12-25T20:16:10Z",
+"teams": [
+"sa",
+"ny"
+],
+"game": "Spurs at Knicks"
+},
+{
 "id": "RgYkDUNpU20",
 "league": "nfl",
 "source": "NFL",
