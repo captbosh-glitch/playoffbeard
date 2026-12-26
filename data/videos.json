@@ -1,5 +1,41 @@
 [
 {
+"id": "IScVljQGVzg",
+"league": "nba",
+"source": "NBA",
+"title": "NUGGETS at WARRIORS | FULL GAME HIGHLIGHTS | December 25, 2026",
+"published": "2026-12-26T06:20:37Z",
+"teams": [
+"den",
+"gs"
+],
+"game": "Nuggets at Warriors"
+},
+{
+"id": "4S-OBlE3pSU",
+"league": "nfl",
+"source": "NFL",
+"title": "Los Angeles Rams vs Seattle Seahawks Game Highlights | 2026 NFL Season Week 16 Christmas Day",
+"published": "2026-12-26T04:45:21Z",
+"teams": [
+"lar",
+"sea"
+],
+"game": "Rams vs. Seahawks"
+},
+{
+"id": "z2m7bPGC6eE",
+"league": "nba",
+"source": "NBA",
+"title": "THUNDER at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 25, 2026",
+"published": "2026-12-26T03:53:49Z",
+"teams": [
+"okc",
+"min"
+],
+"game": "Thunder at Timberwolves"
+},
+{
 "id": "QKiTnGirLyQ",
 "league": "nba",
 "source": "NBA",
@@ -2014,53 +2050,5 @@
 "cbj"
 ],
 "game": "Canadiens vs. Blue Jackets"
-},
-{
-"id": "mTNwxtSePzI",
-"league": "nhl",
-"source": "NHL",
-"title": "Kings vs. Sharks | NHL Highlights | Dec 11, 2026",
-"published": "2026-12-12T06:11:47Z",
-"teams": [
-"la",
-"sj"
-],
-"game": "Kings vs. Sharks"
-},
-{
-"id": "Z_S-ZyedNdc",
-"league": "nba",
-"source": "NBA",
-"title": "SPURS vs CELTICS | EMIRATES NBA CUP CHAMPIONSHIP 🏆 | FULL GAME HIGHLIGHTS | December 11, 2026",
-"published": "2026-12-12T04:05:39Z",
-"teams": [
-"sa",
-"bos"
-],
-"game": "Spurs vs. Celtics"
-},
-{
-"id": "Z9K_z3xRJ9I",
-"league": "nhl",
-"source": "NHL",
-"title": "Islanders vs. Hurricanes | NHL Highlights | Dec 11, 2026",
-"published": "2026-12-12T03:18:11Z",
-"teams": [
-"nyi",
-"car"
-],
-"game": "Islanders vs. Hurricanes"
-},
-{
-"id": "5YlVQ0b1IqU",
-"league": "nhl",
-"source": "NHL",
-"title": "Rangers vs. Red Wings | NHL Highlights | Dec 11, 2026",
-"published": "2026-12-12T03:12:23Z",
-"teams": [
-"nyr",
-"det"
-],
-"game": "Rangers vs. Red Wings"
 }
 ]
