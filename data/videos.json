@@ -1,5 +1,77 @@
 [
 {
+"id": "ThtkkfVwkDA",
+"league": "nfl",
+"source": "NFL",
+"title": "Los Angeles Chargers vs Miami Dolphins Game Highlights | 2026 NFL Season Week 16",
+"published": "2026-12-27T23:23:36Z",
+"teams": [
+"lac",
+"mia"
+],
+"game": "Chargers vs. Dolphins"
+},
+{
+"id": "HZxiPq0oLX0",
+"league": "nba",
+"source": "NBA",
+"title": "THUNDER at ROCKETS | FULL GAME HIGHLIGHTS | December 27, 2026",
+"published": "2026-12-27T23:14:39Z",
+"teams": [
+"okc",
+"hou"
+],
+"game": "Thunder at Rockets"
+},
+{
+"id": "cpKW_7809bU",
+"league": "nhl",
+"source": "NHL",
+"title": "Flyers vs. Blackhawks | NHL Highlights | Dec 27, 2026",
+"published": "2026-12-27T22:59:09Z",
+"teams": [
+"phi",
+"chi"
+],
+"game": "Flyers vs. Blackhawks"
+},
+{
+"id": "j6oY1qLPcr4",
+"league": "nfl",
+"source": "NFL",
+"title": "Cleveland Browns vs Baltimore Ravens Game Highlights | 2026 NFL Season Week 16",
+"published": "2026-12-27T21:55:45Z",
+"teams": [
+"cle",
+"bal"
+],
+"game": "Browns vs. Ravens"
+},
+{
+"id": "LbO2p8FhA5I",
+"league": "nfl",
+"source": "NFL",
+"title": "Carolina Panthers vs. Pittsburgh Steelers Game Highlights | 2026 NFL Season Week 16",
+"published": "2026-12-27T21:27:16Z",
+"teams": [
+"car",
+"pit"
+],
+"game": "Panthers vs. Steelers"
+},
+{
+"id": "YRPa8wMpGJ8",
+"league": "nfl",
+"source": "NFL",
+"title": "New England Patriots vs. New York Jets Game Highlights | 2026 NFL Season Week 16",
+"published": "2026-12-27T21:11:43Z",
+"teams": [
+"ne",
+"nyj"
+],
+"game": "Patriots vs. Jets"
+},
+{
 "id": "IwC7gVRl1Zg",
 "league": "nba",
 "source": "NBA",
@@ -2026,41 +2098,5 @@
 "lv"
 ],
 "game": "Chargers vs. Raiders"
-},
-{
-"id": "BR3-PHbyNZw",
-"league": "nba",
-"source": "NBA",
-"title": "RAPTORS at THUNDER | FULL GAME HIGHLIGHTS | December 13, 2026",
-"published": "2026-12-13T23:26:51Z",
-"teams": [
-"tor",
-"okc"
-],
-"game": "Raptors at Thunder"
-},
-{
-"id": "kUCPP_FOoz0",
-"league": "nba",
-"source": "NBA",
-"title": "CELTICS at NETS | FULL GAME HIGHLIGHTS | December 13, 2026",
-"published": "2026-12-13T23:01:12Z",
-"teams": [
-"bos",
-"bkn"
-],
-"game": "Celtics at Nets"
-},
-{
-"id": "XMvKDrv1xqE",
-"league": "nhl",
-"source": "NHL",
-"title": "Bruins vs. Hurricanes | NHL Highlights | Dec 13, 2026",
-"published": "2026-12-13T21:06:31Z",
-"teams": [
-"bos",
-"car"
-],
-"game": "Bruins vs. Hurricanes"
 }
 ]
