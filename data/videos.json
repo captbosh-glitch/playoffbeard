@@ -1,5 +1,17 @@
 [
 {
+"id": "_NIMNsVU-Xg",
+"league": "nhl",
+"source": "NHL",
+"title": "Golden Knights vs. Wild | NHL Highlights | Dec 28, 2026",
+"published": "2026-12-28T21:59:34Z",
+"teams": [
+"vgk",
+"min"
+],
+"game": "Golden Knights vs. Wild"
+},
+{
 "id": "NedkF2zVDsE",
 "league": "nfl",
 "source": "NFL",
@@ -2122,17 +2134,5 @@
 "phi"
 ],
 "game": "Panthers vs. Flyers"
-},
-{
-"id": "pSV4qoFK7r0",
-"league": "nhl",
-"source": "NHL",
-"title": "Sabres vs. Senators | NHL Highlights | Dec 14, 2026",
-"published": "2026-12-14T22:06:50Z",
-"teams": [
-"buf",
-"ott"
-],
-"game": "Sabres vs. Senators"
 }
 ]
