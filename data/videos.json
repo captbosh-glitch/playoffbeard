@@ -1,5 +1,137 @@
 [
 {
+"id": "2gYxDCWaUQs",
+"league": "nba",
+"source": "NBA",
+"title": "TIMBERWOLVES at NUGGETS | FULL GAME HIGHLIGHTS | December 28, 2026",
+"published": "2026-12-29T06:25:52Z",
+"teams": [
+"min",
+"den"
+],
+"game": "Timberwolves at Nuggets"
+},
+{
+"id": "en6JFAJAReI",
+"league": "nhl",
+"source": "NHL",
+"title": "Kings vs. Canucks | NHL Highlights | Dec 28, 2026",
+"published": "2026-12-29T05:41:49Z",
+"teams": [
+"la",
+"van"
+],
+"game": "Kings vs. Canucks"
+},
+{
+"id": "jdubmMyv2v4",
+"league": "nba",
+"source": "NBA",
+"title": "WARRIORS at SUNS | FULL GAME HIGHLIGHTS | December 28, 2026",
+"published": "2026-12-29T04:51:31Z",
+"teams": [
+"gs",
+"phx"
+],
+"game": "Warriors at Suns"
+},
+{
+"id": "rx1GOtYjOzI",
+"league": "nfl",
+"source": "NFL",
+"title": "New York Giants vs Detroit Lions Game Highlights | 2026 NFL Season Week 16",
+"published": "2026-12-29T04:39:00Z",
+"teams": [
+"nyg",
+"det"
+],
+"game": "Giants vs. Lions"
+},
+{
+"id": "OQNqbLw-ufE",
+"league": "nba",
+"source": "NBA",
+"title": "CAVALIERS at CELTICS | FULL GAME HIGHLIGHTS | December 28, 2026",
+"published": "2026-12-29T03:57:24Z",
+"teams": [
+"cle",
+"bos"
+],
+"game": "Cavaliers at Celtics"
+},
+{
+"id": "0szT-wQFxF8",
+"league": "nhl",
+"source": "NHL",
+"title": "Oilers vs. Capitals | NHL Highlights | Dec 28, 2026",
+"published": "2026-12-29T03:18:46Z",
+"teams": [
+"edm",
+"wsh"
+],
+"game": "Oilers vs. Capitals"
+},
+{
+"id": "FBU8gL_wagc",
+"league": "nba",
+"source": "NBA",
+"title": "PELICANS at RAPTORS | FULL GAME HIGHLIGHTS | December 28, 2026",
+"published": "2026-12-29T03:17:54Z",
+"teams": [
+"no",
+"tor"
+],
+"game": "Pelicans at Raptors"
+},
+{
+"id": "HTaaoqWyKtI",
+"league": "nhl",
+"source": "NHL",
+"title": "Predators vs. Panthers | NHL Highlights | Dec 28, 2026",
+"published": "2026-12-29T03:14:40Z",
+"teams": [
+"nsh",
+"fla"
+],
+"game": "Predators vs. Panthers"
+},
+{
+"id": "_XFuIYjQcEY",
+"league": "nhl",
+"source": "NHL",
+"title": "Lightning vs. Hurricanes | NHL Highlights | Dec 28, 2026",
+"published": "2026-12-29T03:11:01Z",
+"teams": [
+"tb",
+"car"
+],
+"game": "Lightning vs. Hurricanes"
+},
+{
+"id": "smUVaenvoV0",
+"league": "nhl",
+"source": "NHL",
+"title": "Red Wings vs. Sabres | NHL Highlights | Dec 28, 2026",
+"published": "2026-12-29T03:07:00Z",
+"teams": [
+"det",
+"buf"
+],
+"game": "Red Wings vs. Sabres"
+},
+{
+"id": "WqfcA3iyWwc",
+"league": "nhl",
+"source": "NHL",
+"title": "Sharks vs. Jets | NHL Highlights | Dec 28, 2026",
+"published": "2026-12-29T03:01:02Z",
+"teams": [
+"sj",
+"wpg"
+],
+"game": "Sharks vs. Jets"
+},
+{
 "id": "_NIMNsVU-Xg",
 "league": "nhl",
 "source": "NHL",
@@ -2014,125 +2146,5 @@
 "cbj"
 ],
 "game": "Hurricanes vs. Blue Jackets"
-},
-{
-"id": "qsQ-AYFPs0M",
-"league": "nhl",
-"source": "NHL",
-"title": "Canucks vs. Sharks | NHL Highlights | Dec 14, 2026",
-"published": "2026-12-15T06:06:02Z",
-"teams": [
-"van",
-"sj"
-],
-"game": "Canucks vs. Sharks"
-},
-{
-"id": "oCJ2zlMeXH8",
-"league": "nba",
-"source": "NBA",
-"title": "PELICANS at LAKERS | FULL GAME HIGHLIGHTS | December 14, 2026",
-"published": "2026-12-15T05:51:33Z",
-"teams": [
-"no",
-"lal"
-],
-"game": "Pelicans at Lakers"
-},
-{
-"id": "3QARoOlPbj4",
-"league": "nhl",
-"source": "NHL",
-"title": "Mammoth vs. Avalanche | NHL Highlights | Dec 14, 2026",
-"published": "2026-12-15T05:06:33Z",
-"teams": [
-"uta",
-"col"
-],
-"game": "Mammoth vs. Avalanche"
-},
-{
-"id": "c2tB-88kGOI",
-"league": "nba",
-"source": "NBA",
-"title": "HAWKS at SUNS | FULL GAME HIGHLIGHTS | December 14, 2026",
-"published": "2026-12-15T04:49:15Z",
-"teams": [
-"atl",
-"phx"
-],
-"game": "Hawks at Suns"
-},
-{
-"id": "bMEBRLfAhIA",
-"league": "nba",
-"source": "NBA",
-"title": "TIMBERWOLVES at JAZZ | FULL GAME HIGHLIGHTS | December 14, 2026",
-"published": "2026-12-15T04:36:28Z",
-"teams": [
-"min",
-"utah"
-],
-"game": "Timberwolves at Jazz"
-},
-{
-"id": "6G8pZ_RmFJI",
-"league": "nfl",
-"source": "NFL",
-"title": "Pittsburgh Steelers vs Jacksonville Jaguars Game Highlights | 2026 NFL Season Week 14",
-"published": "2026-12-15T04:24:02Z",
-"teams": [
-"pit",
-"jax"
-],
-"game": "Steelers vs. Jaguars"
-},
-{
-"id": "6IaLF_36zWU",
-"league": "nba",
-"source": "NBA",
-"title": "KNICKS at ROCKETS | FULL GAME HIGHLIGHTS | December 14, 2026",
-"published": "2026-12-15T04:14:49Z",
-"teams": [
-"ny",
-"hou"
-],
-"game": "Knicks at Rockets"
-},
-{
-"id": "2-a9nkQI-Co",
-"league": "nba",
-"source": "NBA",
-"title": "WARRIORS at GRIZZLIES | FULL GAME HIGHLIGHTS | December 14, 2026",
-"published": "2026-12-15T04:10:21Z",
-"teams": [
-"gs",
-"mem"
-],
-"game": "Warriors at Grizzlies"
-},
-{
-"id": "LTBNZsj0mfU",
-"league": "nhl",
-"source": "NHL",
-"title": "Oilers vs. Canadiens | NHL Highlights | Dec 14, 2026",
-"published": "2026-12-15T03:29:59Z",
-"teams": [
-"edm",
-"mon"
-],
-"game": "Oilers vs. Canadiens"
-},
-{
-"id": "FVUtpoBWaPc",
-"league": "nhl",
-"source": "NHL",
-"title": "Panthers vs. Flyers | NHL Highlights | Dec 14, 2026",
-"published": "2026-12-15T03:21:34Z",
-"teams": [
-"fla",
-"phi"
-],
-"game": "Panthers vs. Flyers"
 }
 ]
