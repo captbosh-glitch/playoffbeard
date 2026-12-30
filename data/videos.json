@@ -1,5 +1,209 @@
 [
 {
+"id": "4G3BT_HMTNs",
+"league": "nba",
+"source": "NBA",
+"title": "ROCKETS at LAKERS | FULL GAME HIGHLIGHTS | December 29, 2026",
+"published": "2026-12-30T06:25:37Z",
+"teams": [
+"hou",
+"lal"
+],
+"game": "Rockets at Lakers"
+},
+{
+"id": "aaoWBzOMOA4",
+"league": "nhl",
+"source": "NHL",
+"title": "Maple Leafs vs. Ducks | NHL Highlights | Dec 29, 2026",
+"published": "2026-12-30T06:01:29Z",
+"teams": [
+"tor",
+"anh"
+],
+"game": "Maple Leafs vs. Ducks"
+},
+{
+"id": "DWuukpjQWaQ",
+"league": "nba",
+"source": "NBA",
+"title": "76ERS at KINGS | FULL GAME HIGHLIGHTS | December 29, 2026",
+"published": "2026-12-30T05:52:06Z",
+"teams": [
+"phi",
+"sac"
+],
+"game": "76ers at Kings"
+},
+{
+"id": "Igk2zBxQPgw",
+"league": "nba",
+"source": "NBA",
+"title": "NETS at TRAIL BLAZERS | FULL GAME HIGHLIGHTS | December 29, 2026",
+"published": "2026-12-30T05:45:12Z",
+"teams": [
+"bkn",
+"por"
+],
+"game": "Nets at Trail Blazers"
+},
+{
+"id": "bBBYQU-Ey_Y",
+"league": "nhl",
+"source": "NHL",
+"title": "Flyers vs. Kraken | NHL Highlights | Dec 29, 2026",
+"published": "2026-12-30T05:31:37Z",
+"teams": [
+"phi",
+"sea"
+],
+"game": "Flyers vs. Kraken"
+},
+{
+"id": "i3lfnNXKxac",
+"league": "nhl",
+"source": "NHL",
+"title": "Devils vs. Mammoth | NHL Highlights | Dec 29, 2026",
+"published": "2026-12-30T05:04:02Z",
+"teams": [
+"nj",
+"uta"
+],
+"game": "Devils vs. Mammoth"
+},
+{
+"id": "dqK-CmhyrWI",
+"league": "nhl",
+"source": "NHL",
+"title": "Blues vs. Avalanche | NHL Highlights | Dec 29, 2026",
+"published": "2026-12-30T04:59:23Z",
+"teams": [
+"stl",
+"col"
+],
+"game": "Blues vs. Avalanche"
+},
+{
+"id": "-hwzvFwwwss",
+"league": "nhl",
+"source": "NHL",
+"title": "Sharks vs. Flames | NHL Highlights | Dec 29, 2026",
+"published": "2026-12-30T04:11:56Z",
+"teams": [
+"sj",
+"cgy"
+],
+"game": "Sharks vs. Flames"
+},
+{
+"id": "5SHSHMKjrSw",
+"league": "nba",
+"source": "NBA",
+"title": "SPURS at GRIZZLIES | FULL GAME HIGHLIGHTS | December 29, 2026",
+"published": "2026-12-30T04:01:26Z",
+"teams": [
+"sa",
+"mem"
+],
+"game": "Spurs at Grizzlies"
+},
+{
+"id": "Rhvhyjy2BzE",
+"league": "nba",
+"source": "NBA",
+"title": "HEAT at MAVERICKS | FULL GAME HIGHLIGHTS | December 29, 2026",
+"published": "2026-12-30T03:59:20Z",
+"teams": [
+"mia",
+"dal"
+],
+"game": "Heat at Mavericks"
+},
+{
+"id": "LzfcjoWXcjE",
+"league": "nhl",
+"source": "NHL",
+"title": "Golden Knights vs. Blackhawks | NHL Highlights | Dec 29, 2026",
+"published": "2026-12-30T03:49:03Z",
+"teams": [
+"vgk",
+"chi"
+],
+"game": "Golden Knights vs. Blackhawks"
+},
+{
+"id": "WYnvjIrU5BE",
+"league": "nba",
+"source": "NBA",
+"title": "CLIPPERS at PACERS | FULL GAME HIGHLIGHTS | December 29, 2026",
+"published": "2026-12-30T03:48:09Z",
+"teams": [
+"lac",
+"ind"
+],
+"game": "Clippers at Pacers"
+},
+{
+"id": "zRrIDZfXsG4",
+"league": "nhl",
+"source": "NHL",
+"title": "Predators vs. Lightning | NHL Highlights | Dec 29, 2026",
+"published": "2026-12-30T03:46:36Z",
+"teams": [
+"nsh",
+"tb"
+],
+"game": "Predators vs. Lightning"
+},
+{
+"id": "LhN-RN8uLW4",
+"league": "nhl",
+"source": "NHL",
+"title": "Blue Jackets vs. Canadiens | NHL Highlights | Dec 29, 2026",
+"published": "2026-12-30T03:33:00Z",
+"teams": [
+"cbj",
+"mon"
+],
+"game": "Blue Jackets vs. Canadiens"
+},
+{
+"id": "V_Iw4Kz_9GQ",
+"league": "nhl",
+"source": "NHL",
+"title": "Stars vs. Senators | NHL Highlights | Dec 29, 2026",
+"published": "2026-12-30T03:23:41Z",
+"teams": [
+"dal",
+"ott"
+],
+"game": "Stars vs. Senators"
+},
+{
+"id": "9GPBp2hdjik",
+"league": "nhl",
+"source": "NHL",
+"title": "Hurricanes vs. Penguins | NHL Highlights | Dec 29, 2026",
+"published": "2026-12-30T03:11:24Z",
+"teams": [
+"car",
+"pit"
+],
+"game": "Hurricanes vs. Penguins"
+},
+{
+"id": "fjMIXcJqHxU",
+"league": "nhl",
+"source": "NHL",
+"title": "Red Wings vs. Rangers | NHL Highlights | Dec 29, 2026",
+"published": "2026-12-30T03:10:39Z",
+"teams": [
+"det",
+"nyr"
+],
+"game": "Red Wings vs. Rangers"
+},
+{
 "id": "2gYxDCWaUQs",
 "league": "nba",
 "source": "NBA",
@@ -1990,17 +2194,5 @@
 "phi"
 ],
 "game": "Rangers vs. Flyers"
-},
-{
-"id": "pUZyUhQgXNI",
-"league": "nba",
-"source": "NBA",
-"title": "NUGGETS at TRAIL BLAZERS | FULL GAME HIGHLIGHTS | December 15, 2026",
-"published": "2026-12-16T07:19:21Z",
-"teams": [
-"den",
-"por"
-],
-"game": "Nuggets at Trail Blazers"
 }
 ]
