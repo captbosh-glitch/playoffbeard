@@ -1,6 +1,6 @@
 {
  "sport": "soccer",
- "updated": "2026-12-30T15:05:42+00:00",
+ "updated": "2026-12-31T18:42:49+00:00",
  "teams": [
   {
    "code": "BOU",
@@ -230,7 +230,7 @@
    "competition": "MLS",
    "division": "MLS",
    "conference": "Eastern Conference",
-   "pattern": "(?<!\\w)(cf\\ montreal|cf\\ montréal)(?!\\w)"
+   "pattern": "(?<!\\w)(cf\\ montréal|cf\\ montreal)(?!\\w)"
   },
   {
    "code": "CLT",
