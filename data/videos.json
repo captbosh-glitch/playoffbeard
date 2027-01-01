@@ -1,5 +1,17 @@
 [
 {
+"id": "TsChrd50ZTo",
+"league": "nhl",
+"source": "NHL",
+"title": "Panthers vs. Predators | NHL Highlights | Jan 1, 2027",
+"published": "2027-01-01T22:31:52Z",
+"teams": [
+"fla",
+"nsh"
+],
+"game": "Panthers vs. Predators"
+},
+{
 "id": "gHRX_kkJCtE",
 "league": "nfl",
 "source": "NFL",
@@ -2278,17 +2290,5 @@
 "phi"
 ],
 "game": "Red Wings vs. Flyers"
-},
-{
-"id": "kiL80Pjh3bM",
-"league": "nhl",
-"source": "NHL",
-"title": "Blackhawks vs. Senators | Global Series Germany | NHL Highlights | Dec 18, 2026",
-"published": "2026-12-18T21:26:23Z",
-"teams": [
-"chi",
-"ott"
-],
-"game": "Blackhawks vs. Senators"
 }
 ]
