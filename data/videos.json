@@ -1,5 +1,89 @@
 [
 {
+"id": "gHRX_kkJCtE",
+"league": "nfl",
+"source": "NFL",
+"title": "Baltimore Ravens vs Cincinnati Bengals Game Highlights | 2026 NFL Season Week 17",
+"published": "2027-01-01T05:10:16Z",
+"teams": [
+"bal",
+"cin"
+],
+"game": "Ravens vs. Bengals"
+},
+{
+"id": "qIK1OXaz9Kw",
+"league": "nba",
+"source": "NBA",
+"title": "KNICKS at SUNS | FULL GAME HIGHLIGHTS | December 31, 2026",
+"published": "2027-01-01T04:59:28Z",
+"teams": [
+"ny",
+"phx"
+],
+"game": "Knicks at Suns"
+},
+{
+"id": "pqDhSuzjUOY",
+"league": "nhl",
+"source": "NHL",
+"title": "Rangers vs. Stars | NHL Highlights | Dec 31, 2027",
+"published": "2027-01-01T04:56:38Z",
+"teams": [
+"nyr",
+"dal"
+],
+"game": "Rangers vs. Stars"
+},
+{
+"id": "41ILWtIry6g",
+"league": "nba",
+"source": "NBA",
+"title": "HEAT at THUNDER | FULL GAME HIGHLIGHTS | December 31, 2026",
+"published": "2027-01-01T03:57:37Z",
+"teams": [
+"mia",
+"okc"
+],
+"game": "Heat at Thunder"
+},
+{
+"id": "Noj5aer_8a0",
+"league": "nhl",
+"source": "NHL",
+"title": "Jets vs. Flames | NHL Highlights | Dec 31, 2027",
+"published": "2027-01-01T03:51:37Z",
+"teams": [
+"wpg",
+"cgy"
+],
+"game": "Jets vs. Flames"
+},
+{
+"id": "tA9avSXDVsw",
+"league": "nba",
+"source": "NBA",
+"title": "LAKERS at PELICANS | FULL GAME HIGHLIGHTS | December 31, 2026",
+"published": "2027-01-01T03:50:03Z",
+"teams": [
+"lal",
+"no"
+],
+"game": "Lakers at Pelicans"
+},
+{
+"id": "HAVCUI_CBn8",
+"league": "nba",
+"source": "NBA",
+"title": "NETS at KINGS | FULL GAME HIGHLIGHTS | December 31, 2026",
+"published": "2027-01-01T01:48:20Z",
+"teams": [
+"bkn",
+"sac"
+],
+"game": "Nets at Kings"
+},
+{
 "id": "esloJAdDv8s",
 "league": "nba",
 "source": "NBA",
@@ -2206,137 +2290,5 @@
 "ott"
 ],
 "game": "Blackhawks vs. Senators"
-},
-{
-"id": "OFSK1zNsDn0",
-"league": "nhl",
-"source": "NHL",
-"title": "Hurricanes vs. Mammoth | NHL Highlights | Dec 17, 2026",
-"published": "2026-12-18T05:03:30Z",
-"teams": [
-"car",
-"uta"
-],
-"game": "Hurricanes vs. Mammoth"
-},
-{
-"id": "Afk2edhAvBk",
-"league": "nba",
-"source": "NBA",
-"title": "HAWKS at NUGGETS | FULL GAME HIGHLIGHTS | December 17, 2026",
-"published": "2026-12-18T04:39:47Z",
-"teams": [
-"atl",
-"den"
-],
-"game": "Hawks at Nuggets"
-},
-{
-"id": "Xd5Cj7z1JgM",
-"league": "nhl",
-"source": "NHL",
-"title": "Stars vs. Oilers | NHL Highlights | Dec 17, 2026",
-"published": "2026-12-18T04:02:25Z",
-"teams": [
-"dal",
-"edm"
-],
-"game": "Stars vs. Oilers"
-},
-{
-"id": "zd34rIUaoao",
-"league": "nhl",
-"source": "NHL",
-"title": "Maple Leafs vs. Devils | NHL Highlights | Dec 17, 2026",
-"published": "2026-12-18T03:30:01Z",
-"teams": [
-"tor",
-"nj"
-],
-"game": "Maple Leafs vs. Devils"
-},
-{
-"id": "j5GVZbWp7q4",
-"league": "nhl",
-"source": "NHL",
-"title": "Kings vs. Penguins | NHL Highlights | Dec 17, 2026",
-"published": "2026-12-18T03:24:08Z",
-"teams": [
-"la",
-"pit"
-],
-"game": "Kings vs. Penguins"
-},
-{
-"id": "K45nw0ojsx8",
-"league": "nhl",
-"source": "NHL",
-"title": "Flames vs. Lightning | NHL Highlights | Dec 17, 2026",
-"published": "2026-12-18T03:17:32Z",
-"teams": [
-"cgy",
-"tb"
-],
-"game": "Flames vs. Lightning"
-},
-{
-"id": "FkoPDaxFlZA",
-"league": "nhl",
-"source": "NHL",
-"title": "Blues vs. Bruins | NHL Highlights | Dec 17, 2026",
-"published": "2026-12-18T03:02:49Z",
-"teams": [
-"stl",
-"bos"
-],
-"game": "Blues vs. Bruins"
-},
-{
-"id": "RjrYDC9QN4Q",
-"league": "nhl",
-"source": "NHL",
-"title": "Kraken vs. Blue Jackets | NHL Highlights | Dec 17, 2026",
-"published": "2026-12-18T03:02:42Z",
-"teams": [
-"sea",
-"cbj"
-],
-"game": "Kraken vs. Blue Jackets"
-},
-{
-"id": "CoR4XSjEI_8",
-"league": "nba",
-"source": "NBA",
-"title": "TRAIL BLAZERS at PACERS | FULL GAME HIGHLIGHTS | December 17, 2026",
-"published": "2026-12-18T03:00:48Z",
-"teams": [
-"por",
-"ind"
-],
-"game": "Trail Blazers at Pacers"
-},
-{
-"id": "bIH2SwDdHLM",
-"league": "nhl",
-"source": "NHL",
-"title": "Red Wings vs. Capitals | NHL Highlights | Dec 17, 2026",
-"published": "2026-12-18T02:57:22Z",
-"teams": [
-"det",
-"wsh"
-],
-"game": "Red Wings vs. Capitals"
-},
-{
-"id": "cIuKr3mjvdw",
-"league": "nba",
-"source": "NBA",
-"title": "MAVERICKS at 76ERS | FULL GAME HIGHLIGHTS | December 17, 2026",
-"published": "2026-12-18T02:50:29Z",
-"teams": [
-"dal",
-"phi"
-],
-"game": "Mavericks at 76ers"
 }
 ]
