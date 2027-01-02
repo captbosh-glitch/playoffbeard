@@ -1,5 +1,125 @@
 [
 {
+"id": "egd-JF1C89I",
+"league": "nba",
+"source": "NBA",
+"title": "CELTICS at JAZZ | FULL GAME HIGHLIGHTS | January 1, 2027",
+"published": "2027-01-02T05:15:31Z",
+"teams": [
+"bos",
+"utah"
+],
+"game": "Celtics at Jazz"
+},
+{
+"id": "HcPyl-yiZl4",
+"league": "nba",
+"source": "NBA",
+"title": "MAVERICKS at ROCKETS | FULL GAME HIGHLIGHTS | January 1, 2027",
+"published": "2027-01-02T04:43:10Z",
+"teams": [
+"dal",
+"hou"
+],
+"game": "Mavericks at Rockets"
+},
+{
+"id": "-1zQTCTua4U",
+"league": "nba",
+"source": "NBA",
+"title": "76ERS at BUCKS | FULL GAME HIGHLIGHTS | January 1, 2027",
+"published": "2027-01-02T03:42:11Z",
+"teams": [
+"phi",
+"mil"
+],
+"game": "76ers at Bucks"
+},
+{
+"id": "n4ATz6njdwI",
+"league": "nba",
+"source": "NBA",
+"title": "MAGIC at PISTONS | FULL GAME HIGHLIGHTS | January 1, 2027",
+"published": "2027-01-02T03:26:04Z",
+"teams": [
+"orl",
+"det"
+],
+"game": "Magic at Pistons"
+},
+{
+"id": "UqLUqdkWj9c",
+"league": "nba",
+"source": "NBA",
+"title": "CLIPPERS at RAPTORS | FULL GAME HIGHLIGHTS | January 1, 2027",
+"published": "2027-01-02T03:17:07Z",
+"teams": [
+"lac",
+"tor"
+],
+"game": "Clippers at Raptors"
+},
+{
+"id": "NmXSfLkoEUQ",
+"league": "nhl",
+"source": "NHL",
+"title": "Wild vs. Penguins | NHL Highlights | Jan 1, 2027",
+"published": "2027-01-02T02:02:42Z",
+"teams": [
+"min",
+"pit"
+],
+"game": "Wild vs. Penguins"
+},
+{
+"id": "JXFEXD3R8-M",
+"league": "nba",
+"source": "NBA",
+"title": "SPURS at WIZARDS | FULL GAME HIGHLIGHTS | January 1, 2027",
+"published": "2027-01-02T00:44:54Z",
+"teams": [
+"sa",
+"wsh"
+],
+"game": "Spurs at Wizards"
+},
+{
+"id": "twoUb68ZuMo",
+"league": "nhl",
+"source": "NHL",
+"title": "Devils vs. Ducks | NHL Highlights | Jan 1, 2027",
+"published": "2027-01-02T00:17:17Z",
+"teams": [
+"nj",
+"anh"
+],
+"game": "Devils vs. Ducks"
+},
+{
+"id": "WkblC8DHMO8",
+"league": "nhl",
+"source": "NHL",
+"title": "Flyers vs. Sharks | NHL Highlights | Jan 1, 2027",
+"published": "2027-01-02T00:09:37Z",
+"teams": [
+"phi",
+"sj"
+],
+"game": "Flyers vs. Sharks"
+},
+{
+"id": "qV70UvvfmyA",
+"league": "nhl",
+"source": "NHL",
+"title": "Bruins vs. Blackhawks | NHL Highlights | Jan 1, 2027",
+"published": "2027-01-01T23:09:22Z",
+"teams": [
+"bos",
+"chi"
+],
+"game": "Bruins vs. Blackhawks"
+},
+{
 "id": "TsChrd50ZTo",
 "league": "nhl",
 "source": "NHL",
@@ -2122,125 +2242,5 @@
 "nj"
 ],
 "game": "Bruins vs. Devils"
-},
-{
-"id": "Ps3DD7u-I_s",
-"league": "nhl",
-"source": "NHL",
-"title": "Islanders vs. Golden Knights | NHL Highlights | Dec 18, 2026",
-"published": "2026-12-19T06:18:10Z",
-"teams": [
-"nyi",
-"vgk"
-],
-"game": "Islanders vs. Golden Knights"
-},
-{
-"id": "BO_tEXBoKYc",
-"league": "nhl",
-"source": "NHL",
-"title": "Hurricanes vs. Avalanche | NHL Highlights | Dec 18, 2026",
-"published": "2026-12-19T05:22:50Z",
-"teams": [
-"car",
-"col"
-],
-"game": "Hurricanes vs. Avalanche"
-},
-{
-"id": "E8yDow2nKbo",
-"league": "nhl",
-"source": "NHL",
-"title": "Ducks vs. Wild | NHL Highlights | Dec 18, 2026",
-"published": "2026-12-19T04:04:21Z",
-"teams": [
-"anh",
-"min"
-],
-"game": "Ducks vs. Wild"
-},
-{
-"id": "tHjn2MHZifU",
-"league": "nba",
-"source": "NBA",
-"title": "CLIPPERS at HEAT | FULL GAME HIGHLIGHTS | December 18, 2026",
-"published": "2026-12-19T04:03:04Z",
-"teams": [
-"lac",
-"mia"
-],
-"game": "Clippers at Heat"
-},
-{
-"id": "XzUtZmJJd64",
-"league": "nba",
-"source": "NBA",
-"title": "KINGS at PELICANS | FULL GAME HIGHLIGHTS | December 18, 2026",
-"published": "2026-12-19T04:02:27Z",
-"teams": [
-"sac",
-"no"
-],
-"game": "Kings at Pelicans"
-},
-{
-"id": "fDm9HPvflnI",
-"league": "nba",
-"source": "NBA",
-"title": "BULLS at SPURS | FULL GAME HIGHLIGHTS | December 18, 2026",
-"published": "2026-12-19T04:01:43Z",
-"teams": [
-"chi",
-"sa"
-],
-"game": "Bulls at Spurs"
-},
-{
-"id": "zdv4bOtKs5w",
-"league": "nba",
-"source": "NBA",
-"title": "SUNS at BUCKS | FULL GAME HIGHLIGHTS | December 18, 2026",
-"published": "2026-12-19T03:46:42Z",
-"teams": [
-"phx",
-"mil"
-],
-"game": "Suns at Bucks"
-},
-{
-"id": "Jk4svU6SwFE",
-"league": "nba",
-"source": "NBA",
-"title": "ROCKETS at GRIZZLIES | FULL GAME HIGHLIGHTS | December 18, 2026",
-"published": "2026-12-19T03:46:15Z",
-"teams": [
-"hou",
-"mem"
-],
-"game": "Rockets at Grizzlies"
-},
-{
-"id": "Rw7leM81txk",
-"league": "nba",
-"source": "NBA",
-"title": "LAKERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 18, 2026",
-"published": "2026-12-19T03:45:51Z",
-"teams": [
-"lal",
-"min"
-],
-"game": "Lakers at Timberwolves"
-},
-{
-"id": "KCUWuOgZdZ0",
-"league": "nhl",
-"source": "NHL",
-"title": "Canadiens vs. Sabres | NHL Highlights | Dec 18, 2026",
-"published": "2026-12-19T03:35:16Z",
-"teams": [
-"mon",
-"buf"
-],
-"game": "Canadiens vs. Sabres"
 }
 ]
